@@ -2,8 +2,7 @@ RAVI PRINTER WEBSITE - STARTER PACKAGE
 
 Files:
 - index.html: responsive website
-- assets/raviprinter-logo.png: uploaded logo
-
+<img src="assets/raviprinter-logo.png" alt="Ravi Printer Logo">
 Preview:
 Open index.html in a modern web browser.
 
