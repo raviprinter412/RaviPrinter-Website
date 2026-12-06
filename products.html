@@ -3,15 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Products - Ravi Printers</title>
+<title>Our Products - Ravi Printers ISB</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#f7f7f7;color:#222}
-header{background:#111;color:#fff;padding:18px 20px;text-align:center;position:sticky;top:0;z-index:10}
-header a{color:#ffcc00;text-decoration:none;font-weight:bold}
-h1{font-size:26px}
-h1 span{color:#ffcc00}
-p.sub{color:#ccc;font-size:14px;margin-top:5px}
+header{background:#fff;color:#111;padding:12px 20px;text-align:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+header img{width:190px;max-width:80%;height:auto}
+header p{font-size:13px;color:#555;margin-top:2px;font-weight:bold;letter-spacing:1px}
+header a{color:#111;text-decoration:none;font-weight:bold;font-size:14px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 12px}
 .filters button{border:1px solid #111;background:#fff;padding:9px 16px;border-radius:30px;cursor:pointer;font-weight:600}
 .filters button.active,.filters button:hover{background:#111;color:#fff}
@@ -22,16 +21,15 @@ p.sub{color:#ccc;font-size:14px;margin-top:5px}
 .card p{font-size:12px;color:#777;margin:0 8px}
 .card a{display:inline-block;margin-top:10px;background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:bold}
 footer{background:#111;color:#fff;text-align:center;padding:20px;font-size:13px}
+footer img{width:130px;height:auto;background:#fff;padding:6px;border-radius:8px;margin-bottom:8px}
 </style>
 </head>
 <body>
-
 <header>
-<h1>RAVI <span>PRINTERS</span></h1>
-<p class="sub">Original Products - Jo Pic Dekh Rahe Ho, Wahi Mile Ga</p>
+<img src="logo.jpg" alt="Ravi Printers ISB Logo">
+<p>RAVI PRINTERS ISB</p>
 <a href="index.html">← Back to Home</a>
 </header>
-
 <div class="filters">
 <button class="active" onclick="filterP('all',this)">All Products</button>
 <button onclick="filterP('mugs',this)">Mugs</button>
@@ -44,60 +42,41 @@ footer{background:#111;color:#fff;text-align:center;padding:20px;font-size:13px}
 <button onclick="filterP('tech',this)">Tech</button>
 <button onclick="filterP('apparel',this)">Apparel & Bags</button>
 </div>
-
 <div class="grid" id="grid">
-
-<!-- MUGS -->
-<div class="card mugs"><img src="mug-colors.jpg"><h3>Mugs - All Colors</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-cork.jpg"><h3>White Cork Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-logo.jpg"><h3>Your Company Logo Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-gold.jpg"><h3>Gold Rim Mug</h3><p>Premium Ceramic Mug</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-lid.jpg"><h3>Ceramic Mug With Lid</h3><p>Lid + Cork Base - Perfect for Gifting</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-matte.jpg"><h3>Matte Mugs - 4 Colors</h3><p>Black, Red, Green, Blue - Matte Finish</p><a href="#">Order Now</a></div>
-
-<!-- BOTTLES -->
-<div class="card bottles"><img src="bottle.jpg"><h3>Sport Bottle</h3><p>Water Bottles & Sports Bottles</p><a href="#">Order Now</a></div>
-<div class="card bottles"><img src="bottle2.jpg"><h3>Glass Bottle</h3><p>650ML / 550ML - With Black Cover</p><a href="#">Order Now</a></div>
-
-<!-- TRAVEL -->
-<div class="card travel"><img src="travel-mug.jpg"><h3>Travel Mug</h3><p>Travel Mugs & Tumblers</p><a href="#">Order Now</a></div>
-<div class="card travel"><img src="tumbler.jpg"><h3>Tumbler - 3 Colors</h3><p>Pink, White, Black - With Handle & Straw</p><a href="#">Order Now</a></div>
-<div class="card travel"><img src="travel-mug2.jpg"><h3>Travel Mug - 5 Colors</h3><p>Blue, Red, Black, White, Green</p><a href="#">Order Now</a></div>
-
-<!-- KEYCHAINS -->
-<div class="card keychain"><img src="keychain.jpg"><h3>Black Gold Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
-<div class="card keychain"><img src="keychain2.jpg"><h3>Premium Round Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
-
-<!-- DIARIES -->
-<div class="card diary"><img src="diary.jpg"><h3>Premium Diary</h3><p>Notepads, Diaries & Notebooks</p><a href="#">Order Now</a></div>
-<div class="card diary"><img src="diary2.jpg"><h3>Diary - 5 Colors</h3><p>Green, Blue, Maroon, Grey, Red</p><a href="#">Order Now</a></div>
-
-<!-- GIFT BOXES -->
-<div class="card giftbox"><img src="giftbox.jpg"><h3>Luxury Gift Box</h3><p>Customized Gift Boxes</p><a href="#">Order Now</a></div>
-<div class="card giftbox"><img src="giftbox2.jpg"><h3>Lion Gift Set</h3><p>Diary + Pen + Keychain + Bottle + Trophy</p><a href="#">Order Now</a></div>
-<div class="card giftbox"><img src="giftbox3.jpg"><h3>Diary + Pen Gift Set</h3><p>Best Wishes - Leather Diary + Pen</p><a href="#">Order Now</a></div>
-
-<!-- OFFICE -->
-<div class="card office"><img src="pen.jpg"><h3>Premium Pens</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="pen2.jpg"><h3>Custom Big Metal Pen</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="pen3.jpg"><h3>Stylus Pen - Colors</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="cardholder.jpg"><h3>Business Card Holder</h3><p>Premium Black Card Holder</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="folder.jpg"><h3>Wireless Charging Folder</h3><p>Office Supplies - Premium Folder</p><a href="#">Order Now</a></div>
-
-<!-- TECH -->
-<div class="card tech"><img src="cable.jpg"><h3>3-in-1 Charging Cable</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
-<div class="card tech"><img src="wireless-notepad.jpg"><h3>Wireless Notepad</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
-<div class="card tech"><img src="usb.jpg"><h3>Leather USB Keychain</h3><p>USB + Keychain - 5 Colors</p><a href="#">Order Now</a></div>
-
-<!-- APPAREL -->
-<div class="card apparel"><img src="caps.jpg"><h3>Caps - All Colors</h3><p>Custom Caps & Apparel</p><a href="#">Order Now</a></div>
-<div class="card apparel"><img src="tshirt.jpg"><h3>Black T-Shirt</h3><p>Custom T-Shirts & Apparel</p><a href="#">Order Now</a></div>
-<div class="card apparel"><img src="paper-bag.jpg"><h3>Paper Bag</h3><p>Custom Paper Bags & Packaging</p><a href="#">Order Now</a></div>
-
+<div class="card mugs"><img src="mug-colors.jpg" alt="Mugs - All Colors"><h3>Mugs - All Colors</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-cork.jpg" alt="White Cork Mug"><h3>White Cork Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-logo.jpg" alt="Your Company Logo Mug"><h3>Your Company Logo Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-gold.jpg" alt="Gold Rim Mug"><h3>Gold Rim Mug</h3><p>Premium Ceramic Mug</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-lid.jpg" alt="Ceramic Mug With Lid"><h3>Ceramic Mug With Lid</h3><p>Lid + Cork Base - Perfect for Gifting</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-matte.jpg" alt="Matte Mugs - 4 Colors"><h3>Matte Mugs - 4 Colors</h3><p>Black, Red, Green, Blue - Matte Finish</p><a href="#">Order Now</a></div>
+<div class="card bottles"><img src="bottle.jpg" alt="Sport Bottle"><h3>Sport Bottle</h3><p>Water Bottles & Sports Bottles</p><a href="#">Order Now</a></div>
+<div class="card bottles"><img src="bottle2.jpg" alt="Glass Bottle"><h3>Glass Bottle</h3><p>650ML / 550ML - With Black Cover</p><a href="#">Order Now</a></div>
+<div class="card travel"><img src="travel-mug.jpg" alt="Travel Mug"><h3>Travel Mug</h3><p>Travel Mugs & Tumblers</p><a href="#">Order Now</a></div>
+<div class="card travel"><img src="tumbler.jpg" alt="Tumbler - 3 Colors"><h3>Tumbler - 3 Colors</h3><p>Pink, White, Black - With Handle & Straw</p><a href="#">Order Now</a></div>
+<div class="card travel"><img src="travel-mug2.jpg" alt="Travel Mug - 5 Colors"><h3>Travel Mug - 5 Colors</h3><p>Blue, Red, Black, White, Green</p><a href="#">Order Now</a></div>
+<div class="card keychain"><img src="keychain.jpg" alt="Black Gold Keychain"><h3>Black Gold Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
+<div class="card keychain"><img src="keychain2.jpg" alt="Premium Round Keychain"><h3>Premium Round Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
+<div class="card diary"><img src="diary.jpg" alt="Premium Diary"><h3>Premium Diary</h3><p>Notepads, Diaries & Notebooks</p><a href="#">Order Now</a></div>
+<div class="card diary"><img src="diary2.jpg" alt="Diary - 5 Colors"><h3>Diary - 5 Colors</h3><p>Green, Blue, Maroon, Grey, Red</p><a href="#">Order Now</a></div>
+<div class="card giftbox"><img src="giftbox.jpg" alt="Luxury Gift Box"><h3>Luxury Gift Box</h3><p>Customized Gift Boxes</p><a href="#">Order Now</a></div>
+<div class="card giftbox"><img src="giftbox2.jpg" alt="Lion Gift Set"><h3>Lion Gift Set</h3><p>Diary + Pen + Keychain + Bottle + Trophy</p><a href="#">Order Now</a></div>
+<div class="card giftbox"><img src="giftbox3.jpg" alt="Diary + Pen Gift Set"><h3>Diary + Pen Gift Set</h3><p>Best Wishes - Leather Diary + Pen</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="pen.jpg" alt="Premium Pens"><h3>Premium Pens</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="pen2.jpg" alt="Custom Big Metal Pen"><h3>Custom Big Metal Pen</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="pen3.jpg" alt="Stylus Pen - Colors"><h3>Stylus Pen - Colors</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="cardholder.jpg" alt="Business Card Holder"><h3>Business Card Holder</h3><p>Premium Black Card Holder</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="folder.jpg" alt="Wireless Charging Folder"><h3>Wireless Charging Folder</h3><p>Office Supplies - Premium Folder</p><a href="#">Order Now</a></div>
+<div class="card tech"><img src="cable.jpg" alt="3-in-1 Charging Cable"><h3>3-in-1 Charging Cable</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
+<div class="card tech"><img src="wireless-notepad.jpg" alt="Wireless Notepad"><h3>Wireless Notepad</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
+<div class="card tech"><img src="usb.jpg" alt="Leather USB Keychain"><h3>Leather USB Keychain</h3><p>USB + Keychain - 5 Colors</p><a href="#">Order Now</a></div>
+<div class="card apparel"><img src="caps.jpg" alt="Caps - All Colors"><h3>Caps - All Colors</h3><p>Custom Caps & Apparel</p><a href="#">Order Now</a></div>
+<div class="card apparel"><img src="tshirt.jpg" alt="Black T-Shirt"><h3>Black T-Shirt</h3><p>Custom T-Shirts & Apparel</p><a href="#">Order Now</a></div>
+<div class="card apparel"><img src="paper-bag.jpg" alt="Paper Bag"><h3>Paper Bag</h3><p>Custom Paper Bags & Packaging</p><a href="#">Order Now</a></div>
 </div>
-
-<footer>Ravi Printers - Lahore</footer>
-
+<footer>
+<img src="logo.jpg" alt="Ravi Printers ISB"><br>
+Ravi Printers ISB
+</footer>
 <script>
 function filterP(cat,btn){
 document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
