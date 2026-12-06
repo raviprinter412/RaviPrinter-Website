@@ -7,84 +7,66 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#f7f7f7;color:#222}
-header{background:#fff;color:#111;padding:12px 20px;text-align:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+header{background:#fff;padding:12px 20px;text-align:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.1)}
 header img{width:190px;max-width:80%;height:auto}
 header p{font-size:13px;color:#555;margin-top:2px;font-weight:bold;letter-spacing:1px}
 header a{color:#111;text-decoration:none;font-weight:bold;font-size:14px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 12px}
-.filters button{border:1px solid #111;background:#fff;padding:9px 16px;border-radius:30px;cursor:pointer;font-weight:600}
-.filters button.active,.filters button:hover{background:#111;color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:0 16px 40px;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:20px;max-width:1200px;margin:auto}
 .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08);text-align:center;padding-bottom:12px}
 .card img{width:100%;height:190px;object-fit:cover;background:#eee}
 .card h3{font-size:15px;margin:10px 8px 4px}
 .card p{font-size:12px;color:#777;margin:0 8px}
 .card a{display:inline-block;margin-top:10px;background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:bold}
 footer{background:#111;color:#fff;text-align:center;padding:20px;font-size:13px}
-footer img{width:130px;height:auto;background:#fff;padding:6px;border-radius:8px;margin-bottom:8px}
+footer img{width:130px;background:#fff;padding:6px;border-radius:8px;margin-bottom:8px}
 </style>
 </head>
 <body>
 <header>
-<img src="logo.jpg" alt="Ravi Printers ISB Logo">
+<img src="IMG-20260128-WA0012.jpg" alt="Ravi Printers ISB Logo">
 <p>RAVI PRINTERS ISB</p>
 <a href="index.html">← Back to Home</a>
 </header>
-<div class="filters">
-<button class="active" onclick="filterP('all',this)">All Products</button>
-<button onclick="filterP('mugs',this)">Mugs</button>
-<button onclick="filterP('bottles',this)">Bottles</button>
-<button onclick="filterP('travel',this)">Travel Mugs</button>
-<button onclick="filterP('keychain',this)">Keychains</button>
-<button onclick="filterP('diary',this)">Diaries</button>
-<button onclick="filterP('giftbox',this)">Gift Boxes</button>
-<button onclick="filterP('office',this)">Office / Pens</button>
-<button onclick="filterP('tech',this)">Tech</button>
-<button onclick="filterP('apparel',this)">Apparel & Bags</button>
-</div>
-<div class="grid" id="grid">
-<div class="card mugs"><img src="mug-colors.jpg" alt="Mugs - All Colors"><h3>Mugs - All Colors</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-cork.jpg" alt="White Cork Mug"><h3>White Cork Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-logo.jpg" alt="Your Company Logo Mug"><h3>Your Company Logo Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-gold.jpg" alt="Gold Rim Mug"><h3>Gold Rim Mug</h3><p>Premium Ceramic Mug</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-lid.jpg" alt="Ceramic Mug With Lid"><h3>Ceramic Mug With Lid</h3><p>Lid + Cork Base - Perfect for Gifting</p><a href="#">Order Now</a></div>
-<div class="card mugs"><img src="mug-matte.jpg" alt="Matte Mugs - 4 Colors"><h3>Matte Mugs - 4 Colors</h3><p>Black, Red, Green, Blue - Matte Finish</p><a href="#">Order Now</a></div>
-<div class="card bottles"><img src="bottle.jpg" alt="Sport Bottle"><h3>Sport Bottle</h3><p>Water Bottles & Sports Bottles</p><a href="#">Order Now</a></div>
-<div class="card bottles"><img src="bottle2.jpg" alt="Glass Bottle"><h3>Glass Bottle</h3><p>650ML / 550ML - With Black Cover</p><a href="#">Order Now</a></div>
-<div class="card travel"><img src="travel-mug.jpg" alt="Travel Mug"><h3>Travel Mug</h3><p>Travel Mugs & Tumblers</p><a href="#">Order Now</a></div>
-<div class="card travel"><img src="tumbler.jpg" alt="Tumbler - 3 Colors"><h3>Tumbler - 3 Colors</h3><p>Pink, White, Black - With Handle & Straw</p><a href="#">Order Now</a></div>
-<div class="card travel"><img src="travel-mug2.jpg" alt="Travel Mug - 5 Colors"><h3>Travel Mug - 5 Colors</h3><p>Blue, Red, Black, White, Green</p><a href="#">Order Now</a></div>
-<div class="card keychain"><img src="keychain.jpg" alt="Black Gold Keychain"><h3>Black Gold Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
-<div class="card keychain"><img src="keychain2.jpg" alt="Premium Round Keychain"><h3>Premium Round Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
-<div class="card diary"><img src="diary.jpg" alt="Premium Diary"><h3>Premium Diary</h3><p>Notepads, Diaries & Notebooks</p><a href="#">Order Now</a></div>
-<div class="card diary"><img src="diary2.jpg" alt="Diary - 5 Colors"><h3>Diary - 5 Colors</h3><p>Green, Blue, Maroon, Grey, Red</p><a href="#">Order Now</a></div>
-<div class="card giftbox"><img src="giftbox.jpg" alt="Luxury Gift Box"><h3>Luxury Gift Box</h3><p>Customized Gift Boxes</p><a href="#">Order Now</a></div>
-<div class="card giftbox"><img src="giftbox2.jpg" alt="Lion Gift Set"><h3>Lion Gift Set</h3><p>Diary + Pen + Keychain + Bottle + Trophy</p><a href="#">Order Now</a></div>
-<div class="card giftbox"><img src="giftbox3.jpg" alt="Diary + Pen Gift Set"><h3>Diary + Pen Gift Set</h3><p>Best Wishes - Leather Diary + Pen</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="pen.jpg" alt="Premium Pens"><h3>Premium Pens</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="pen2.jpg" alt="Custom Big Metal Pen"><h3>Custom Big Metal Pen</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="pen3.jpg" alt="Stylus Pen - Colors"><h3>Stylus Pen - Colors</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="cardholder.jpg" alt="Business Card Holder"><h3>Business Card Holder</h3><p>Premium Black Card Holder</p><a href="#">Order Now</a></div>
-<div class="card office"><img src="folder.jpg" alt="Wireless Charging Folder"><h3>Wireless Charging Folder</h3><p>Office Supplies - Premium Folder</p><a href="#">Order Now</a></div>
-<div class="card tech"><img src="cable.jpg" alt="3-in-1 Charging Cable"><h3>3-in-1 Charging Cable</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
-<div class="card tech"><img src="wireless-notepad.jpg" alt="Wireless Notepad"><h3>Wireless Notepad</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
-<div class="card tech"><img src="usb.jpg" alt="Leather USB Keychain"><h3>Leather USB Keychain</h3><p>USB + Keychain - 5 Colors</p><a href="#">Order Now</a></div>
-<div class="card apparel"><img src="caps.jpg" alt="Caps - All Colors"><h3>Caps - All Colors</h3><p>Custom Caps & Apparel</p><a href="#">Order Now</a></div>
-<div class="card apparel"><img src="tshirt.jpg" alt="Black T-Shirt"><h3>Black T-Shirt</h3><p>Custom T-Shirts & Apparel</p><a href="#">Order Now</a></div>
-<div class="card apparel"><img src="paper-bag.jpg" alt="Paper Bag"><h3>Paper Bag</h3><p>Custom Paper Bags & Packaging</p><a href="#">Order Now</a></div>
+<div class="grid">
+<div class="card"><img src="IMG-20260128-WA0012.jpg"><h3>Product 1</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0013.jpg"><h3>Product 2</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0015.jpg"><h3>Product 3</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0016.jpg"><h3>Product 4</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0017.jpg"><h3>Product 5</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0018.jpg"><h3>Product 6</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0019.jpg"><h3>Product 7</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0020.jpg"><h3>Product 8</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0021.jpg"><h3>Product 9</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0022.jpg"><h3>Product 10</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0023.jpg"><h3>Product 11</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0024.jpg"><h3>Product 12</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0025.jpg"><h3>Product 13</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0026.jpg"><h3>Product 14</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0027.jpg"><h3>Product 15</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0028.jpg"><h3>Product 16</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0029.jpg"><h3>Product 17</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0030.jpg"><h3>Product 18</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0031.jpg"><h3>Product 19</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0032.jpg"><h3>Product 20</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0033.jpg"><h3>Product 21</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0034.jpg"><h3>Product 22</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0035.jpg"><h3>Product 23</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0036.jpg"><h3>Product 24</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0037.jpg"><h3>Product 25</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0038.jpg"><h3>Product 26</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0039.jpg"><h3>Product 27</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0040.jpg"><h3>Product 28</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0041.jpg"><h3>Product 29</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0042.jpg"><h3>Product 30</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0043.jpg"><h3>Product 31</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0044.jpg"><h3>Product 32</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0045.jpg"><h3>Product 33</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0046.jpg"><h3>Product 34</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
+<div class="card"><img src="IMG-20260128-WA0047.jpg"><h3>Product 35</h3><p>Ravi Printers ISB</p><a href="#">Order Now</a></div>
 </div>
 <footer>
-<img src="logo.jpg" alt="Ravi Printers ISB"><br>
+<img src="IMG-20260128-WA0012.jpg" alt="Ravi Printers ISB"><br>
 Ravi Printers ISB
 </footer>
-<script>
-function filterP(cat,btn){
-document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
-btn.classList.add('active');
-document.querySelectorAll('.card').forEach(c=>{
-c.style.display=(cat==='all'||c.classList.contains(cat))?'block':'none';
-});
-}
-</script>
 </body>
-</html>
+  </html>
