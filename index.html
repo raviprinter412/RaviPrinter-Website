@@ -3,119 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ravi Printer - Customized corporate gifts, printing, branding and promotional products in Islamabad, Pakistan.">
-<title>Ravi Printer | Customized Gifts & Printing</title>
+<title>Raviprinter - Premium Printing Services</title>
 <style>
-:root{--red:#d62828;--navy:#172554;--ink:#18212f;--muted:#64748b;--line:#e7eaf0;--bg:#f7f8fb}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
-a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 22px}
-.top{background:var(--navy);color:#fff;font-size:13px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:12px;min-width:160px}.logo img{width:145px;height:58px;object-fit:contain}
-nav{display:flex;gap:24px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--red)}
-.btn{display:inline-block;border:0;border-radius:7px;background:var(--red);color:#fff;padding:13px 19px;font-weight:700;cursor:pointer}
-.btn.dark{background:var(--navy)}.btn.light{background:#fff;color:var(--navy);border:1px solid var(--line)}
-.hero{background:linear-gradient(115deg,#f8fafc 0%,#fff 60%,#fff3f3 100%);padding:72px 0}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.eyebrow{color:var(--red);font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:15px 0;color:var(--navy)}
-.hero p{font-size:17px;line-height:1.7;color:var(--muted);max-width:610px}
-.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 16px 50px #17255412}
-.hero-card .mark{height:190px;border-radius:13px;background:linear-gradient(135deg,#172554,#263c7a);display:grid;place-items:center;color:#fff;text-align:center;padding:20px}
-.mark strong{font-size:32px;display:block}.mark span{color:#ffdada;font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.stat{background:var(--bg);padding:15px;border-radius:10px;text-align:center}.stat b{display:block;color:var(--navy);font-size:20px}.stat small{color:var(--muted)}
-section{padding:66px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:32px;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.cat{border:1px solid var(--line);padding:23px 16px;border-radius:12px;text-align:center;background:#fff}.cat .emoji{font-size:31px}.cat h3{font-size:16px;margin:12px 0 5px}.cat p{font-size:13px;color:var(--muted);margin:0}
-.products{background:var(--bg)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
-.toolbar input,.toolbar select,.admin input,.admin textarea,.admin select{border:1px solid var(--line);border-radius:7px;padding:12px;font:inherit;background:#fff}
-.toolbar input{min-width:220px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.product{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.product-art{height:160px;background:linear-gradient(135deg,#eef2ff,#fff0f0);display:grid;place-items:center;font-size:52px}
-.product-body{padding:16px}.product h3{margin:0 0 7px;font-size:17px}.product p{margin:0 0 13px;color:var(--muted);font-size:13px;line-height:1.5}.product-foot{display:flex;justify-content:space-between;align-items:center;gap:8px}.price{font-weight:800;color:var(--navy)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.about-panel{background:var(--navy);color:#fff;padding:34px;border-radius:16px}.about-panel h3{font-size:25px;margin-top:0}.about-panel p{line-height:1.7;color:#dbe4ff}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:14px}.feature{border:1px solid var(--line);border-radius:10px;padding:17px}.feature b{display:block;margin-bottom:6px}.feature span{font-size:13px;color:var(--muted)}
-.contact{background:var(--bg)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:24px}.contact-card p{line-height:1.7;color:var(--muted)}
-footer{background:#101a36;color:#fff;padding:30px 0}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer small{color:#cbd5e1}
-.admin{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:24px}.admin h3{margin-top:0}.admin-form{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.admin textarea{grid-column:span 2;min-height:44px}
-.admin-note{font-size:12px;color:var(--muted);line-height:1.5}.hidden{display:none}
-@media(max-width:850px){nav{gap:12px}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.categories,.product-grid{grid-template-columns:repeat(2,1fr)}.admin-form{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.nav{height:auto;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}.logo img{width:120px}nav{width:100%;overflow:auto;padding:7px 0}.nav>.btn{display:none}.hero{padding:48px 0}.categories,.product-grid,.features{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.admin-form{grid-template-columns:1fr}.admin textarea{grid-column:auto}section{padding:48px 0}}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f6f7f9;color:#222}
+header{background:#0b2a4a;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap}
+header h1{font-size:26px} header h1 span{color:#ff7a00}
+header a{color:#fff;text-decoration:none;margin-left:12px;font-weight:bold;font-size:14px}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=1200');background-size:cover;background-position:center;color:#fff;text-align:center;padding:70px 20px}
+.hero h2{font-size:38px}
+.hero p{margin:15px 0;font-size:18px}
+.btn{background:#25D366;color:#fff;padding:13px 25px;border-radius:30px;text-decoration:none;display:inline-block;font-weight:bold}
+.btn2{background:#ff7a00;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block;font-weight:bold;margin-top:10px}
+.container{max-width:1200px;margin:auto;padding:20px}
+.cat-title{background:#0b2a4a;color:#fff;padding:12px 18px;border-radius:10px;margin:35px 0 15px;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);padding-bottom:15px}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:14px}
+.card-body h3{font-size:18px}
+.card-body p{font-size:14px;color:#555;line-height:1.5}
+.badge{display:inline-block;background:#fff3e6;color:#ff7a00;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:8px 0}
+footer{background:#0b2a4a;color:#fff;text-align:center;padding:25px;margin-top:40px}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
 </style>
 </head>
 <body>
-<div class="top"><div class="wrap"><span>Customized Gifts • Printing • Branding</span><span>Islamabad, Pakistan | WhatsApp: +92 336 1465340</span></div></div>
-<header><div class="wrap nav">
-<a class="logo" href="#"><img src="assets/raviprinter-logo.png" alt="Ravi Printer logo"></a>
-<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="https://wa.me/923361465340" target="_blank">WhatsApp Us</a>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><div class="eyebrow">Your branding partner</div><h1>Make Your Brand<br>Stand Out.</h1>
-<p>Customized corporate gifts, promotional products and professional printing solutions — made to represent your brand with confidence.</p>
-<a class="btn" href="#products">Explore Products</a> <a class="btn dark" href="#contact">Get a Quote</a></div>
-<div class="hero-card"><div class="mark"><div><strong>RAVI PRINTER</strong><span>PRINTING • MARKING • PROMOTIONAL GIFTS</span></div></div>
-<div class="stats"><div class="stat"><b>Custom</b><small>Branding</small></div><div class="stat"><b>Quality</b><small>Finishing</small></div><div class="stat"><b>Bulk</b><small>Orders</small></div></div></div>
-</div></section>
-<section><div class="wrap"><div class="section-head"><h2>Explore Our Categories</h2><p>Promotional and customized products for your business.</p></div>
-<div class="categories">
-<div class="cat"><div class="emoji">☕</div><h3>Mugs & Drinkware</h3><p>Custom mugs and bottles</p></div>
-<div class="cat"><div class="emoji">🔑</div><h3>Keychains</h3><p>Personalized keychains</p></div>
-<div class="cat"><div class="emoji">📔</div><h3>Diaries & Notebooks</h3><p>Corporate stationery</p></div>
-<div class="cat"><div class="emoji">🪪</div><h3>PVC Cards</h3><p>Identity and membership cards</p></div>
-<div class="cat"><div class="emoji">🏆</div><h3>Shields & Awards</h3><p>Recognition products</p></div>
-<div class="cat"><div class="emoji">🖊️</div><h3>Pens</h3><p>Promotional pens with marking</p></div>
-<div class="cat"><div class="emoji">🎁</div><h3>Gift Boxes</h3><p>Premium corporate gift sets</p></div>
-<div class="cat"><div class="emoji">👕</div><h3>Apparel & Bags</h3><p>Branded merchandise</p></div>
-</div></div></section>
-<section class="products" id="products"><div class="wrap"><div class="section-head"><h2>Featured Products</h2><p>Browse our products and request a customized quotation.</p></div>
-<div class="toolbar"><input id="search" placeholder="Search products..." oninput="renderProducts()"><select id="filter" onchange="renderProducts()"><option value="All">All Categories</option><option>Mugs & Drinkware</option><option>Keychains</option><option>Diaries & Notebooks</option><option>PVC Cards</option><option>Gift Boxes</option><option>Pens</option></select></div>
-<div class="product-grid" id="productGrid"></div>
-<div class="admin">
-<h3>Store Admin — Manage Products</h3>
-<p class="admin-note">Demo admin panel: add or remove products in this browser. Changes are saved locally on this device only. For a live multi-device store, secure hosting and a database/admin login must be connected.</p>
-<button class="btn dark" onclick="toggleAdmin()">Show / Hide Product Manager</button>
-<div id="adminPanel" class="hidden"><hr><div class="admin-form">
-<input id="pname" placeholder="Product name"><select id="pcat"><option>Mugs & Drinkware</option><option>Keychains</option><option>Diaries & Notebooks</option><option>PVC Cards</option><option>Gift Boxes</option><option>Pens</option><option>Other</option></select>
-<input id="pprice" placeholder="Price (optional)"><input id="pemoji" placeholder="Product icon (e.g. ☕)">
-<textarea id="pdesc" placeholder="Short description"></textarea><button class="btn" onclick="addProduct()">Add Product</button></div><div id="adminList"></div></div></div>
-</div></section>
-<section id="about"><div class="wrap about-grid"><div><div class="eyebrow">About Ravi Printer</div><h2 style="font-size:32px;color:var(--navy)">Ideas, printing and branding — all in one place.</h2><p style="color:var(--muted);line-height:1.8">Ravi Printer provides customized promotional gifts, corporate merchandise and printing solutions. We help businesses, institutions and organizations present their identity through useful, professionally branded products.</p><div class="features"><div class="feature"><b>Customized Solutions</b><span>Products tailored to your brand.</span></div><div class="feature"><b>Bulk Orders</b><span>Support for corporate requirements.</span></div><div class="feature"><b>Multiple Techniques</b><span>Printing and marking options.</span></div><div class="feature"><b>Customer Support</b><span>Discuss your requirements directly.</span></div></div></div>
-<div class="about-panel"><h3>Build recognition for your brand.</h3><p>From promotional pens and mugs to complete corporate gift boxes, talk to our team about your next project.</p><a class="btn" style="background:#fff;color:var(--navy)" href="https://wa.me/923361465340" target="_blank">Start a WhatsApp Chat</a></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="section-head"><h2>Contact Ravi Printer</h2><p>Tell us what you need — our team will help you with the next step.</p></div>
-<div class="contact-grid"><div class="contact-card"><h3>Visit Our Office</h3><p><b>Address</b><br>18-B Basement, Ittehad Center,<br>Fazal ul Haq Road, Blue Area,<br>Islamabad, Pakistan</p><p><b>Phone / WhatsApp</b><br>+92 336 1465340<br>+92 333 6687443</p><a class="btn" href="https://wa.me/923361465340" target="_blank">Chat on WhatsApp</a></div>
-<div class="contact-card"><h3>Request a Quote</h3><p>Share your product, quantity and branding requirements on WhatsApp.</p><a class="btn" href="https://wa.me/923361465340?text=Hello%20Ravi%20Printer%2C%20I%20would%20like%20a%20quotation." target="_blank">Request Quote on WhatsApp</a><p class="admin-note">Social media links can be added here before launch.</p></div></div></div></section>
-</main>
-<footer><div class="wrap"><div><b>Ravi Printer</b><br><small>Customized Gifts • Printing • Branding</small></div><small>© <span id="year"></span> Ravi Printer. All rights reserved.</small></div></footer>
-<script>
-const starter=[
-{name:"Customized Mug",cat:"Mugs & Drinkware",price:"",emoji:"☕",desc:"Custom mug branding for gifts, promotions and events."},
-{name:"Branded Water Bottle",cat:"Mugs & Drinkware",price:"",emoji:"🥤",desc:"Promotional bottles with customized branding."},
-{name:"Customized Keychain",cat:"Keychains",price:"",emoji:"🔑",desc:"Personalized keychains for events and corporate giveaways."},
-{name:"Executive Diary",cat:"Diaries & Notebooks",price:"",emoji:"📔",desc:"Professional diaries with your company identity."},
-{name:"PVC Identity Card",cat:"PVC Cards",price:"",emoji:"🪪",desc:"PVC cards for staff, membership and identification."},
-{name:"Corporate Gift Box",cat:"Gift Boxes",price:"",emoji:"🎁",desc:"Curated gift sets for employees, clients and events."},
-{name:"Promotional Pen",cat:"Pens",price:"",emoji:"🖊️",desc:"Promotional pens with marking."},
-{name:"Award Shield",cat:"Other",price:"",emoji:"🏆",desc:"Recognition shields and award products."}
-];
-let products=JSON.parse(localStorage.getItem("raviProducts")||"null")||starter;
-function save(){localStorage.setItem("raviProducts",JSON.stringify(products))}
-function renderProducts(){
- const q=(document.getElementById("search").value||"").toLowerCase(),f=document.getElementById("filter").value;
- const list=products.filter(p=>(f==="All"||p.cat===f)&&(`${p.name} ${p.desc} ${p.cat}`).toLowerCase().includes(q));
- document.getElementById("productGrid").innerHTML=list.map(p=>`<article class="product"><div class="product-art">${p.emoji||"🎁"}</div><div class="product-body"><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.desc||"Customized product available on request.")}</p><div class="product-foot"><span class="price">${p.price?escapeHtml(p.price):"Get a quote"}</span><a class="btn" style="padding:9px 11px;font-size:12px" target="_blank" href="https://wa.me/923361465340?text=${encodeURIComponent("Hello Ravi Printer, I am interested in "+p.name+". Please share details.")}">Enquire</a></div></div></article>`).join("")||"<p>No products found.</p>";
- renderAdmin();
-}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function toggleAdmin(){document.getElementById("adminPanel").classList.toggle("hidden")}
-function addProduct(){
- const name=document.getElementById("pname").value.trim();if(!name){alert("Please enter a product name.");return}
- products.push({name,cat:document.getElementById("pcat").value,price:document.getElementById("pprice").value.trim(),emoji:document.getElementById("pemoji").value.trim()||"🎁",desc:document.getElementById("pdesc").value.trim()});
- save();["pname","pprice","pemoji","pdesc"].forEach(id=>document.getElementById(id).value="");renderProducts();
-}
-function removeProduct(i){products.splice(i,1);save();renderProducts()}
-function renderAdmin(){const el=document.getElementById("adminList");if(el)el.innerHTML="<h4>Current products</h4>"+products.map((p,i)=>`<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eee"><span>${escapeHtml(p.name)}</span><button class="btn light" onclick="removeProduct(${i})">Remove</button></div>`).join("")}
-document.getElementById("year").textContent=new Date().getFullYear();renderProducts();
-</script>
-</body></html>
+<header><h1>Ravi<span>printer</span></h1><nav><a href="#marketing">Marketing</a><a href="#stationery">Stationery</a><a href="#packaging">Packaging</a><a href="#signage">Signage</a><a href="#apparel">Apparel</a></nav></header>
+<div class="hero"><h2>Print Karo, Apni Pehchan Banao!</h2><p>Business Cards | Flyers | Banners | Packaging | T-Shirts | Mugs | Stamps - Sab Kuch Aik Jagah</p><a class="btn" href="https://wa.me/923361465340?text=Assalam-o-Alaikum%20Raviprinter,%20Mujhe%20Printing%20Karwani%20Hai">WhatsApp Par Order Karein</a><p style="margin-top:12px">All Pakistan Delivery | Premium Quality | Fast Turnaround</p></div>
+<div class="container">
+<h2 class="cat-title" id="marketing">1. Marketing & Promotional Materials</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=600"><div class="card-body"><h3>Business Cards</h3><span class="badge">Standard | Foil | Spot UV | Velvet | Plastic</span><p><b>Size:</b> 3.5 x 2 inch<br><b>Quality:</b> 400 GSM Premium, Luxury Finish</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Business%20Cards%20Print%20Karwane%20Hain">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600"><div class="card-body"><h3>Flyers & Leaflets</h3><span class="badge">Single Sheet | Folded</span><p><b>Size:</b> A5, A4, DL - Custom<br><b>Quality:</b> 170 GSM Gloss / Matte, HD Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Flyers%20Print%20Karwane%20Hain">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600"><div class="card-body"><h3>Brochures</h3><span class="badge">Bi-Fold | Tri-Fold | Z-Fold</span><p><b>Size:</b> A4 Folded<br><b>Quality:</b> 170-300 GSM Art Paper</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Brochure%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600"><div class="card-body"><h3>Catalogs, Booklets & Magazines</h3><p><b>Size:</b> A4 / A5 - Custom<br><b>Quality:</b> Premium Paper, Full Color</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Catalog%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603484477859-abe6a8e0d3d4?w=600"><div class="card-body"><h3>Postcards, Door Hangers & Rack Cards</h3><p><b>Size:</b> Standard + Custom<br><b>Quality:</b> 300 GSM Thick Card, Double Side Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Postcard%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600"><div class="card-body"><h3>Bookmarks, Calendars & Greeting Cards</h3><p><b>Size:</b> Custom<br><b>Quality:</b> Premium Card, Foil Available</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Calendar%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+</div>
+<h2 class="cat-title" id="stationery">2. Business & Office Stationery</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=600"><div class="card-body"><h3>Letterheads & Envelopes</h3><p><b>Size:</b> A4 Letterhead, C5 / DL Envelope<br><b>Quality:</b> 100 GSM Bond Paper</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Letterhead%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600"><div class="card-body"><h3>Notepads, Diaries & Notebooks</h3><p><b>Size:</b> A5 / A4<br><b>Quality:</b> Custom Cover, Premium Binding</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Notepad%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600"><div class="card-body"><h3>Invoices, Receipts, NCR Forms & Registers</h3><p><b>Size:</b> Custom<br><b>Quality:</b> Carbonless NCR, Numbering Available</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Invoice%20Book%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589330694653-1c2f154d7b74?w=600"><div class="card-body"><h3>ID Cards, Badges & Certificates</h3><p><b>Size:</b> CR80 Standard ID<br><b>Quality:</b> PVC / Paper, Premium Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20ID%20Card%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600"><div class="card-body"><h3>Rubber Stamps & Self-Inking Stamps</h3><p><b>Size:</b> All Sizes<br><b>Quality:</b> Clear Impression, Long Lasting Ink</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Stamp%20Banwani%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=600"><div class="card-body"><h3>Presentation Folders</h3><p><b>Size:</b> A4<br><b>Quality:</b> 350 GSM, Matte / Gloss Lamination</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Folder%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+</div>
+<h2 class="cat-title" id="packaging">3. Packaging, Labels & Stickers</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1605600659908-0ef719419d41?w=600"><div class="card-body"><h3>Product Boxes, Mailers & Pouches</h3><p><b>Size:</b> Custom<br><b>Quality:</b> Kraft / Art Board, HD Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Box%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=600"><div class="card-body"><h3>Shopping Bags, Paper Bags & Tissue Paper</h3><p><b>Size:</b> Small / Medium / Large<br><b>Quality:</b> Premium Paper Bag, Strong Handle</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Shopping%20Bag%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600"><div class="card-body"><h3>Hang Tags, Sleeves & Bottle Labels</h3><p><b>Size:</b> Custom<br><b>Quality:</b> Waterproof Label, Premium Finish</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Label%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600"><div class="card-body"><h3>Stickers & Decals</h3><span class="badge">Die-Cut | Roll | Vinyl | Clear | QR Code</span><p><b>Size:</b> Custom Die-Cut<br><b>Quality:</b> Waterproof Vinyl</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Sticker%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+</div>
+<h2 class="cat-title" id="signage">4. Signage, Banners & Displays</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=600"><div class="card-body"><h3>Flex, Vinyl & Mesh Banners</h3><p><b>Size:</b> Custom<br><b>Quality:</b> HD Print, Waterproof, 13oz Flex</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Banner%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600"><div class="card-body"><h3>Roll-up Standees & Feather Flags</h3><p><b>Size:</b> 33 x 78 inch<br><b>Quality:</b> Premium Stand, HD Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Standee%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"><div class="card-body"><h3>Posters, Backlit Displays & Light Boxes</h3><p><b>Size:</b> A3 / A2 / Custom<br><b>Quality:</b> Backlit Film, Bright Colors</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Poster%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600"><div class="card-body"><h3>Rigid Boards & Signage</h3><span class="badge">Acrylic | Foam Board | Corrugated | Aluminum</span><p><b>Size:</b> Custom<br><b>Quality:</b> Outdoor Durable</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Board%20Banwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"><div class="card-body"><h3>Event Backdrops & Table Covers</h3><p><b>Size:</b> 8x8 ft / 10x10 ft<br><b>Quality:</b> Fabric / Flex, HD Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Backdrop%20Banwana%20Hai">Price Maloom Karein</a></div></div>
+</div>
+<h2 class="cat-title" id="apparel">5. Apparel & Merchandise</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"><div class="card-body"><h3>T-Shirts, Polo, Hoodies & Caps</h3><p><b>Size:</b> S, M, L, XL, XXL<br><b>Quality:</b> 100% Cotton, 180 GSM</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20T-Shirt%20Print%20Karwani%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600"><div class="card-body"><h3>Mugs, Tumblers & Water Bottles</h3><p><b>Size:</b> 11oz Standard Mug<br><b>Quality:</b> Ceramic, Dishwasher Safe Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Mug%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600"><div class="card-body"><h3>Pens, Tote Bags, Keychains & Mouse Pads</h3><p><b>Size:</b> Standard<br><b>Quality:</b> Premium Material, HD Logo Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Merchandise%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1616627981431-8b0b1e0e0e0a?w=600"><div class="card-body"><h3>Coasters & Magnets</h3><p><b>Size:</b> Custom<br><b>Quality:</b> Premium Finish, Long Lasting Print</p><a class="btn2" href="https://wa.me/923361465340?text=Mujhe%20Coaster%20Print%20Karwana%20Hai">Price Maloom Karein</a></div></div>
+</div>
+<div style="background:#fff;padding:25px;border-radius:14px;margin-top:35px;text-align:center"><h2>Apni Design Bhejein, Hum Print Kar Dein!</h2><p style="margin:10px 0">Apna Logo, Naam ya Photo WhatsApp par bhejein.</p><a class="btn" href="https://wa.me/923361465340?text=Assalam-o-Alaikum,%20Mujhe%20Custom%20Design%20Print%20Karwana%20Hai">WhatsApp Par Design Bhejein</a></div>
+</div>
+<footer><h3>Raviprinter</h3><p>Premium Printing Services | All Pakistan Delivery</p><p>WhatsApp: 0336-1465340 | Location: Rawalpindi, Pakistan</p><p style="margin-top:10px;font-size:13px">© 2026 Raviprinter. All Rights Reserved.</p></footer>
+<a class="whatsapp-float" href="https://wa.me/923361465340">WhatsApp</a>
+</body>
+</html>
