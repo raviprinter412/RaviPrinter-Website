@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us - Ravi Printer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px #0002;position:sticky;top:0}
+.logo{font-size:26px;font-weight:900}.logo span{color:#e31e24}.logo b{color:#1a2a6c}
+nav a{margin:0 8px;text-decoration:none;color:#1a2a6c;font-weight:700}
+nav a.active{color:#e31e24}
+.hero{background:#1a2a6c;color:#fff;text-align:center;padding:35px 20px}.hero h1{font-size:32px}
+.box{max-width:700px;margin:auto;padding:25px 15px;text-align:center}
+.card{background:#f0f3ff;padding:20px;border-radius:15px;margin:15px 0}
+.card h3{color:#1a2a6c;margin-bottom:8px}.card p{color:#444;font-size:17px;line-height:1.6}
+.btn{display:block;background:#25D366;color:#fff;padding:15px;border-radius:30px;font-weight:800;text-decoration:none;margin:15px 0;font-size:18px}
+.btn2{display:block;background:#1a2a6c;color:#fff;padding:15px;border-radius:30px;font-weight:800;text-decoration:none;margin:15px 0}
+input,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:16px}
+@media(max-width:600px){nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="logo"><span>RAVi</span> <b>PRINTER</b></div><nav><a href="index.html">HOME</a><a href="products.html">PRODUCTS</a><a href="about.html">ABOUT US</a><a href="contact.html" class="active">CONTACT</a></nav></header>
+<div class="hero"><h1>CONTACT US</h1><p>Get Your Free Quote Today</p></div>
+<div class="box">
+<div class="card"><h3>📍 Our Location</h3><p>Islamabad, Pakistan<br>Delivery All Over Pakistan</p></div>
+<div class="card"><h3>📞 Phone / WhatsApp</h3><p>0336-1465340<br>Available 9 AM - 9 PM</p></div>
+<a class="btn" href="https://wa.me/923361465340?text=Hi Ravi Printer, I want a Quote">💬 Chat on WhatsApp</a>
+<a class="btn2" href="tel:+923361465340">📞 Call Now</a>
+<h3 style="margin-top:25px;color:#1a2a6c">Send Us A Message</h3>
+<form action="https://wa.me/923361465340" method="get">
+<input type="text" placeholder="Your Name" required>
+<input type="text" placeholder="What do you want to print? e.g. Gift Box">
+<textarea rows="3" placeholder="Your Message"></textarea>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form>
+</div>
+</body>
+</html>
