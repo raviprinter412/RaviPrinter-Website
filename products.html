@@ -1,74 +1,111 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Products - Ravi Printer Islamabad</title>
-<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}header{display:flex;justify-content:space-between;padding:14px;align-items:center;position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid #eee}header a{text-decoration:none;color:#1a2a6c;font-weight:700;font-size:13px;margin:0 5px}.logo{font-size:22px;font-weight:900}.logo span{color:#e31e24}.cart{background:#000;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800}.hero2{background:#1a2452;color:#fff;padding:20px;border-radius:14px;margin:10px}.hero2 h1{font-size:26px}.hero2 p{font-size:12px;opacity:.8;margin:8px 0}.search{margin:10px;padding:0 10px}.search input{width:100%;padding:12px;border:1px solid #ddd;border-radius:20px;font-size:13px;outline:none}.cat-tabs{display:flex;gap:6px;overflow-x:auto;padding:5px 10px;white-space:nowrap;scrollbar-width:none}.ctab{padding:7px 14px;border-radius:20px;border:1px solid #ddd;background:#fff;font-size:12px;font-weight:700;cursor:pointer}.ctab.on{background:#1a2a6c;color:#fff}.filter{display:flex;gap:6px;flex-wrap:wrap;padding:10px;align-items:center;background:#f8f8f8;margin:10px;border-radius:12px}.fbtn{padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;font-size:12px;font-weight:700;cursor:pointer}.fbtn.on{background:#000;color:#fff}.cat{color:#1a2a6c;margin:22px 10px 8px;font-size:19px;border-left:5px solid #e31e24;padding-left:8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}.mcard{background:#fff;border:1px solid #eee;border-radius:12px;overflow:hidden}.mcard img{width:100%;height:150px;object-fit:cover}.mcard .info{padding:8px}.mcard h4{font-size:12px;line-height:1.3;min-height:32px}.stock{font-size:11px;color:green}.moq{font-size:11px;color:#e31e24;font-weight:700}.add{width:100%;margin-top:6px;padding:7px;background:#fff;border:1px solid #eee;border-radius:8px;font-weight:700;display:block;text-align:center;text-decoration:none;color:#000;font-size:12px;cursor:pointer}.add.done{background:#25D366;color:#fff;border-color:#25D366}select{padding:6px;border-radius:10px;border:1px solid #ddd;font-size:12px;font-weight:700}.no-result{display:none;text-align:center;padding:30px;color:#888;font-size:13px}</style></head>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Products - Ravi Printers</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#f7f7f7;color:#222}
+header{background:#111;color:#fff;padding:18px 20px;text-align:center;position:sticky;top:0;z-index:10}
+header a{color:#ffcc00;text-decoration:none;font-weight:bold}
+h1{font-size:26px}
+h1 span{color:#ffcc00}
+p.sub{color:#ccc;font-size:14px;margin-top:5px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 12px}
+.filters button{border:1px solid #111;background:#fff;padding:9px 16px;border-radius:30px;cursor:pointer;font-weight:600}
+.filters button.active,.filters button:hover{background:#111;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:0 16px 40px;max-width:1200px;margin:auto}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08);text-align:center;padding-bottom:12px}
+.card img{width:100%;height:190px;object-fit:cover;background:#eee}
+.card h3{font-size:15px;margin:10px 8px 4px}
+.card p{font-size:12px;color:#777;margin:0 8px}
+.card a{display:inline-block;margin-top:10px;background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;text-decoration:none;font-size:13px;font-weight:bold}
+footer{background:#111;color:#fff;text-align:center;padding:20px;font-size:13px}
+</style>
+</head>
 <body>
-<header><div class="logo"><span>RAVi</span> <b>PRINTER</b></div><div><a href="index.html">HOME</a><a href="products.html">PRODUCTS</a><a href="contact.html">CONTACT</a><span class="cart">🛒 Cart (<span id="cartCount">0</span>)</span></div></header>
-<div class="hero2"><h1>Printing That People Remember.</h1><p>35 Products - Custom Printed With Your Logo - Islamabad</p><div style="background:#ff3b30;display:inline-block;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-top:8px">🔥 10% OFF On 100+ Bulk Orders</div></div>
 
-<div class="search"><input id="searchBox" placeholder="🔍 Search products... e.g. Mug, Card, Bag, T-Shirt"></div>
+<header>
+<h1>RAVI <span>PRINTERS</span></h1>
+<p class="sub">Original Products - Jo Pic Dekh Rahe Ho, Wahi Mile Ga</p>
+<a href="index.html">← Back to Home</a>
+</header>
 
-<div class="cat-tabs"><button class="ctab on" onclick="filterCat('all',this)">All</button><button class="ctab" onclick="filterCat('marketing',this)">Marketing</button><button class="ctab" onclick="filterCat('office',this)">Office</button><button class="ctab" onclick="filterCat('packaging',this)">Packaging</button><button class="ctab" onclick="filterCat('signage',this)">Signage</button><button class="ctab" onclick="filterCat('apparel',this)">Apparel</button><button class="ctab" onclick="filterCat('premium',this)">Premium Gifts</button></div>
+<div class="filters">
+<button class="active" onclick="filterP('all',this)">All Products</button>
+<button onclick="filterP('mugs',this)">Mugs</button>
+<button onclick="filterP('bottles',this)">Bottles</button>
+<button onclick="filterP('travel',this)">Travel Mugs</button>
+<button onclick="filterP('keychain',this)">Keychains</button>
+<button onclick="filterP('diary',this)">Diaries</button>
+<button onclick="filterP('giftbox',this)">Gift Boxes</button>
+<button onclick="filterP('office',this)">Office / Pens</button>
+<button onclick="filterP('tech',this)">Tech</button>
+<button onclick="filterP('apparel',this)">Apparel & Bags</button>
+</div>
 
-<div class="filter"><span style="font-size:12px;font-weight:700">I need:</span><button class="fbtn on" onclick="filterQty(0,this)">Any</button><button class="fbtn" onclick="filterQty(50,this)">50+</button><button class="fbtn" onclick="filterQty(100,this)">100+</button><button class="fbtn" onclick="filterQty(250,this)">250+</button><button class="fbtn" onclick="filterQty(500,this)">500+</button><span style="margin-left:auto;font-size:12px">Sort: <select id="sortSelect" onchange="doSort()"><option value="default">Most in stock</option><option value="az">Name A-Z</option><option value="za">Name Z-A</option><option value="low">Min Qty Low to High</option><option value="high">Min Qty High to Low</option></select></span></div>
+<div class="grid" id="grid">
 
-<div id="allGrid">
-<h2 class="cat">1. Marketing & Promotional</h2><div class="grid" data-cat="marketing">
-<div class="mcard" data-min="100" data-name="business cards"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><div class="info"><h4>1. Business Cards - Standard / Foil / Spot UV</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="100" data-name="flyers leaflets"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><div class="info"><h4>2. Flyers & Leaflets - A4 / A5 / DL</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="100" data-name="brochures"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><div class="info"><h4>3. Brochures - Bi / Tri / Z-Fold</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="catalogs booklets magazines"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400"><div class="info"><h4>4. Catalogs, Booklets & Magazines</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="100" data-name="postcards door hangers"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><div class="info"><h4>5. Postcards, Door Hangers & Rack Cards</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="bookmarks calendars greeting cards"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=400"><div class="info"><h4>6. Bookmarks, Calendars & Greeting Cards</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
+<!-- MUGS -->
+<div class="card mugs"><img src="mug-colors.jpg"><h3>Mugs - All Colors</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-cork.jpg"><h3>White Cork Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-logo.jpg"><h3>Your Company Logo Mug</h3><p>Custom Mugs & Ceramic Mugs</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-gold.jpg"><h3>Gold Rim Mug</h3><p>Premium Ceramic Mug</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-lid.jpg"><h3>Ceramic Mug With Lid</h3><p>Lid + Cork Base - Perfect for Gifting</p><a href="#">Order Now</a></div>
+<div class="card mugs"><img src="mug-matte.jpg"><h3>Matte Mugs - 4 Colors</h3><p>Black, Red, Green, Blue - Matte Finish</p><a href="#">Order Now</a></div>
+
+<!-- BOTTLES -->
+<div class="card bottles"><img src="bottle.jpg"><h3>Sport Bottle</h3><p>Water Bottles & Sports Bottles</p><a href="#">Order Now</a></div>
+<div class="card bottles"><img src="bottle2.jpg"><h3>Glass Bottle</h3><p>650ML / 550ML - With Black Cover</p><a href="#">Order Now</a></div>
+
+<!-- TRAVEL -->
+<div class="card travel"><img src="travel-mug.jpg"><h3>Travel Mug</h3><p>Travel Mugs & Tumblers</p><a href="#">Order Now</a></div>
+<div class="card travel"><img src="tumbler.jpg"><h3>Tumbler - 3 Colors</h3><p>Pink, White, Black - With Handle & Straw</p><a href="#">Order Now</a></div>
+<div class="card travel"><img src="travel-mug2.jpg"><h3>Travel Mug - 5 Colors</h3><p>Blue, Red, Black, White, Green</p><a href="#">Order Now</a></div>
+
+<!-- KEYCHAINS -->
+<div class="card keychain"><img src="keychain.jpg"><h3>Black Gold Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
+<div class="card keychain"><img src="keychain2.jpg"><h3>Premium Round Keychain</h3><p>Premium Keychains</p><a href="#">Order Now</a></div>
+
+<!-- DIARIES -->
+<div class="card diary"><img src="diary.jpg"><h3>Premium Diary</h3><p>Notepads, Diaries & Notebooks</p><a href="#">Order Now</a></div>
+<div class="card diary"><img src="diary2.jpg"><h3>Diary - 5 Colors</h3><p>Green, Blue, Maroon, Grey, Red</p><a href="#">Order Now</a></div>
+
+<!-- GIFT BOXES -->
+<div class="card giftbox"><img src="giftbox.jpg"><h3>Luxury Gift Box</h3><p>Customized Gift Boxes</p><a href="#">Order Now</a></div>
+<div class="card giftbox"><img src="giftbox2.jpg"><h3>Lion Gift Set</h3><p>Diary + Pen + Keychain + Bottle + Trophy</p><a href="#">Order Now</a></div>
+<div class="card giftbox"><img src="giftbox3.jpg"><h3>Diary + Pen Gift Set</h3><p>Best Wishes - Leather Diary + Pen</p><a href="#">Order Now</a></div>
+
+<!-- OFFICE -->
+<div class="card office"><img src="pen.jpg"><h3>Premium Pens</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="pen2.jpg"><h3>Custom Big Metal Pen</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="pen3.jpg"><h3>Stylus Pen - Colors</h3><p>Office Supplies & Stationery</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="cardholder.jpg"><h3>Business Card Holder</h3><p>Premium Black Card Holder</p><a href="#">Order Now</a></div>
+<div class="card office"><img src="folder.jpg"><h3>Wireless Charging Folder</h3><p>Office Supplies - Premium Folder</p><a href="#">Order Now</a></div>
+
+<!-- TECH -->
+<div class="card tech"><img src="cable.jpg"><h3>3-in-1 Charging Cable</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
+<div class="card tech"><img src="wireless-notepad.jpg"><h3>Wireless Notepad</h3><p>Tech Accessories & Gadgets</p><a href="#">Order Now</a></div>
+<div class="card tech"><img src="usb.jpg"><h3>Leather USB Keychain</h3><p>USB + Keychain - 5 Colors</p><a href="#">Order Now</a></div>
+
+<!-- APPAREL -->
+<div class="card apparel"><img src="caps.jpg"><h3>Caps - All Colors</h3><p>Custom Caps & Apparel</p><a href="#">Order Now</a></div>
+<div class="card apparel"><img src="tshirt.jpg"><h3>Black T-Shirt</h3><p>Custom T-Shirts & Apparel</p><a href="#">Order Now</a></div>
+<div class="card apparel"><img src="paper-bag.jpg"><h3>Paper Bag</h3><p>Custom Paper Bags & Packaging</p><a href="#">Order Now</a></div>
+
 </div>
-<h2 class="cat">2. Business & Office Stationery</h2><div class="grid" data-cat="office">
-<div class="mcard" data-min="100" data-name="letterheads envelopes"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><div class="info"><h4>7. Letterheads & Envelopes</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="notepads diaries notebooks"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"><div class="info"><h4>8. Notepads, Diaries & Notebooks</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="100" data-name="presentation folders"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"><div class="info"><h4>9. Presentation Folders</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="invoices receipts ncr forms"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400"><div class="info"><h4>10. Invoices, Receipts, NCR Forms</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Books</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="20" data-name="id cards badges certificates"><img src="https://images.unsplash.com/photo-1589330694653-1aeca7d8a8f4?w=400"><div class="info"><h4>11. ID Cards, Badges & Certificates</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 20 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="1" data-name="rubber stamps"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><div class="info"><h4>12. Rubber Stamps & Self-Inking</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 1 Pc</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-</div>
-<h2 class="cat">3. Packaging, Labels & Stickers</h2><div class="grid" data-cat="packaging">
-<div class="mcard" data-min="20" data-name="product boxes mailers pouches"><img src="https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=400"><div class="info"><h4>13. Product Boxes, Mailers & Pouches</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 20 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="card bags paper bags tissue"><img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400"><div class="info"><h4>14. Card Bags, Paper Bags & Tissue</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="tote bags canvas cotton"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><div class="info"><h4>15. Tote Bags - Canvas / Cotton</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="200" data-name="hang tags sleeves bottle labels"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400"><div class="info"><h4>16. Hang Tags, Sleeves & Bottle Labels</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 200 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="100" data-name="stickers decals"><img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400"><div class="info"><h4>17. Stickers & Decals</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 100 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-</div>
-<h2 class="cat">4. Signage, Banners & Displays</h2><div class="grid" data-cat="signage">
-<div class="mcard" data-min="1" data-name="flex vinyl mesh banners"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><div class="info"><h4>18. Flex, Vinyl & Mesh Banners</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 1 Pc</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="1" data-name="rollup standees flags"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400"><div class="info"><h4>19. Roll-up Standees & Flags</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 1 Pc</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="posters backlit light boxes"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><div class="info"><h4>20. Posters, Backlit & Light Boxes</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="1" data-name="rigid boards signage"><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=400"><div class="info"><h4>21. Rigid Boards & Signage</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 1 Pc</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="1" data-name="event backdrops table covers"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400"><div class="info"><h4>22. Event Backdrops & Table Covers</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 1 Pc</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-</div>
-<h2 class="cat">5. Apparel & Merchandise</h2><div class="grid" data-cat="apparel">
-<div class="mcard" data-min="10" data-name="tshirts polo hoodies caps"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"><div class="info"><h4>23. T-Shirts, Polo, Hoodies & Caps</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="mugs tumblers water bottles"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><div class="info"><h4>24. Mugs, Tumblers & Water Bottles</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="50" data-name="pens keychains mouse pads"><img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=400"><div class="info"><h4>25. Pens, Keychains & Mouse Pads</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 50 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="20" data-name="coasters magnets"><img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400"><div class="info"><h4>26. Coasters & Magnets</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 20 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-</div>
-<h2 class="cat">6. Premium Gifts & Merchandise</h2><div class="grid" data-cat="premium">
-<div class="mcard" data-min="20" data-name="usb pen drive"><img src="https://images.unsplash.com/photo-1618410320928-25228d811631?w=400"><div class="info"><h4>27. USB / Pen Drive - Custom Printed</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 20 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="coffee mug"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><div class="info"><h4>28. Coffee Mug</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="temperature bottle led"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><div class="info"><h4>29. Temperature Bottle - LED Display</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="power bank"><img src="https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400"><div class="info"><h4>30. Power Bank - 10000 / 20000mAh</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="20" data-name="card holder leather metal"><img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"><div class="info"><h4>31. Card Holder - Leather / Metal</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 20 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="sublimation mug full print"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><div class="info"><h4>32. Sublimation Mug - Full Print</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="matt mug matt finish"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><div class="info"><h4>33. Matt Mug - Matt Finish Premium</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="ceramic mug"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><div class="info"><h4>34. Ceramic Mug</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-<div class="mcard" data-min="10" data-name="travel tumbler lid"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><div class="info"><h4>35. Travel Tumbler - With Lid</h4><div class="stock">● In stock</div><div class="moq">Min Qty: 10 Pcs</div><button class="add" onclick="addCart(this)">☆ Add</button></div></div>
-</div>
-</div>
-<div class="no-result" id="noResult">😕 No products found. Try another search.</div>
-<center><a href="https://wa.me/923361465340?text=Hi, I want Quote" style="display:inline-block;background:#25D366;color:#fff;padding:12px 25px;border-radius:20px;text-decoration:none;font-weight:800;margin:15px">Chat on WhatsApp For Price</a></center>
+
+<footer>Ravi Printers - Lahore</footer>
+
 <script>
-let cart=0, curQty=0, curCat='all';
-function addCart(btn){cart++;document.getElementById('cartCount').innerText=cart;btn.innerText='✓ Added';btn.classList.add('done');}
-function filterQty(n,btn){curQty=n;document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));btn.classList.add('on');applyFilter();}
-function filterCat(c,btn){curCat=c;document.querySelectorAll('.ctab').forEach(b=>b.classList.remove('on'));btn.classList.add('on');applyFilter();}
-function applyFilter(){let q=document.getElementById('searchBox').value.toLowerCase();let shown=0;document.querySelectorAll('.mcard').forEach(card=>{let min=parseInt(card.dataset.min);let name=card.dataset.name;let grid=card.closest('.grid');let cat=grid.dataset.cat;let okQty=(curQty==0||min>=curQty);let okCat=(curCat=='all'||cat==curCat);let okSearch=(name.includes(q)||q=='');if(okQty&&okCat&&okSearch){card.style.display='block';shown++;}else{card.style.display='none';}});document.querySelectorAll('.grid').forEach(g=>{let any=[...g.querySelectorAll('.mcard')].some(c=>c.style.display!='none');g.style.display=any?'grid':'none';g.previousElementSibling.style.display=any?'block':'none';});document.getElementById('noResult').style.display=shown==0?'block':'none';}
-document.getElementById('searchBox').addEventListener('input',applyFilter);
-function doSort(){let v=document.getElementById('sortSelect').value;document.querySelectorAll('.grid').forEach(grid=>{let cards=[...grid.querySelectorAll('.mcard')];cards.sort((a,b)=>{if(v=='az')return a.dataset.name.localeCompare(b.dataset.name);if(v=='za')return b.dataset.name.localeCompare(a.dataset.name);if(v=='low')return parseInt(a.dataset.min)-parseInt(b.dataset.min);if(v=='high')return parseInt(b.dataset.min)-parseInt(a.dataset.min);return 0;});cards.forEach(c=>grid.appendChild(c));});}
+function filterP(cat,btn){
+document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+document.querySelectorAll('.card').forEach(c=>{
+c.style.display=(cat==='all'||c.classList.contains(cat))?'block':'none';
+});
+}
 </script>
-</body></html>
+</body>
+</html>
