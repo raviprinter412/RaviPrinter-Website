@@ -10,15 +10,16 @@ header{background:#fff;padding:15px 20px;display:flex;justify-content:space-betw
 .logo{font-size:26px;font-weight:900}.logo span{color:#e31e24}.logo b{color:#1a2a6c}
 nav a{margin:0 8px;text-decoration:none;color:#1a2a6c;font-weight:700}
 nav a.active{color:#e31e24}
-.hero{background:linear-gradient(135deg,#1a2a6c,#e31e24);color:#fff;text-align:center;padding:35px 20px}.hero h1{font-size:30px}
+.hero{background:linear-gradient(135deg,#1a2a6c,#e31e24);color:#fff;text-align:center;padding:35px 20px}
 .box{max-width:900px;margin:auto;padding:20px 15px}
 .box h2{color:#1a2a6c;margin:30px 0 10px;font-size:22px;border-left:5px solid #e31e24;padding-left:10px}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.card{background:#f0f3ff;padding:16px;border-radius:12px;text-align:center}
-.card b{color:#1a2a6c;font-size:15px;display:block;margin-bottom:6px}
-.card p{font-size:13px;color:#555;line-height:1.5}
-.btn{display:inline-block;background:#25D366;color:#fff;padding:8px 15px;border-radius:20px;font-weight:800;text-decoration:none;margin-top:10px;font-size:13px}
-@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}header{flex-direction:column;gap:10px}nav{display:flex;flex-wrap:wrap;justify-content:center}nav a{font-size:13px;margin:4px}}
+.card{background:#fff;border:1px solid #eee;border-radius:12px;overflow:hidden;text-align:center;box-shadow:0 2px 8px #0001}
+.card img{width:100%;height:130px;object-fit:cover}
+.card b{color:#1a2a6c;font-size:15px;display:block;margin:8px 5px 3px}
+.card p{font-size:13px;color:#555;padding:0 8px}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:8px 15px;border-radius:20px;font-weight:800;text-decoration:none;margin:10px 0;font-size:13px}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}header{flex-direction:column;gap:10px}nav{display:flex;flex-wrap:wrap;justify-content:center}nav a{font-size:13px;margin:4px}.card img{height:100px}}
 </style>
 </head>
 <body>
@@ -28,47 +29,47 @@ nav a.active{color:#e31e24}
 
 <h2>1. Marketing & Promotional</h2>
 <div class="grid">
-<div class="card"><b>Business Cards</b><p>Standard, Foil, Spot UV, Velvet, Plastic</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Business Cards">Order</a></div>
-<div class="card"><b>Flyers & Leaflets</b><p>Single Sheet or Folded</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Flyers">Order</a></div>
-<div class="card"><b>Brochures</b><p>Bi-Fold, Tri-Fold, Z-Fold</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Brochures">Order</a></div>
-<div class="card"><b>Catalogs & Magazines</b><p>Booklets & Magazines</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Catalog">Order</a></div>
-<div class="card"><b>Postcards & Rack Cards</b><p>Door Hangers Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Postcards">Order</a></div>
-<div class="card"><b>Bookmarks & Calendars</b><p>Greeting & Invitation Cards</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Calendars">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><b>Business Cards</b><p>Standard, Foil, Spot UV, Velvet</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Business Cards">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><b>Flyers & Leaflets</b><p>Single Sheet or Folded</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Flyers">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><b>Brochures</b><p>Bi-Fold, Tri-Fold, Z-Fold</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Brochures">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400"><b>Catalogs & Magazines</b><p>Booklets & Magazines</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Catalog">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><b>Postcards & Rack Cards</b><p>Door Hangers Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Postcards">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=400"><b>Calendars & Cards</b><p>Greeting & Invitation Cards</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Calendars">Order</a></div>
 </div>
 
 <h2>2. Business & Office Stationery</h2>
 <div class="grid">
-<div class="card"><b>Letterheads & Envelopes</b><p>Company Branding</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Letterheads">Order</a></div>
-<div class="card"><b>Notepads & Diaries</b><p>Notebooks Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Diaries">Order</a></div>
-<div class="card"><b>Presentation Folders</b><p>Premium Folders</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Folders">Order</a></div>
-<div class="card"><b>Invoices & Receipts</b><p>NCR Forms & Registers</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Invoices">Order</a></div>
-<div class="card"><b>ID Cards & Badges</b><p>Certificates Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want ID Cards">Order</a></div>
-<div class="card"><b>Rubber Stamps</b><p>Self-Inking Stamps</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Stamps">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><b>Letterheads & Envelopes</b><p>Company Branding</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Letterheads">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"><b>Notepads & Diaries</b><p>Notebooks Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Diaries">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"><b>Presentation Folders</b><p>Premium Folders</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Folders">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400"><b>Invoices & Receipts</b><p>NCR Forms & Registers</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Invoices">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589330694653-1aeca7d8a8f4?w=400"><b>ID Cards & Badges</b><p>Certificates Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want ID Cards">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><b>Rubber Stamps</b><p>Self-Inking Stamps</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Stamps">Order</a></div>
 </div>
 
 <h2>3. Packaging, Labels & Stickers</h2>
 <div class="grid">
-<div class="card"><b>Product Boxes</b><p>Mailers & Pouches</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Boxes">Order</a></div>
-<div class="card"><b>Shopping Bags</b><p>Paper Bags & Tissue Paper</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Bags">Order</a></div>
-<div class="card"><b>Hang Tags & Sleeves</b><p>Bottle / Jar Labels</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Hang Tags">Order</a></div>
-<div class="card"><b>Stickers & Decals</b><p>Die-Cut, Roll, Vinyl, Clear, QR Code</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Stickers">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=400"><b>Product Boxes</b><p>Mailers & Pouches</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Boxes">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400"><b>Shopping Bags</b><p>Paper Bags & Tissue Paper</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Bags">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400"><b>Hang Tags & Labels</b><p>Bottle / Jar Labels</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Hang Tags">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400"><b>Stickers & Decals</b><p>Die-Cut, Vinyl, Clear, QR Code</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Stickers">Order</a></div>
 </div>
 
 <h2>4. Signage, Banners & Displays</h2>
 <div class="grid">
-<div class="card"><b>Flex & Vinyl Banners</b><p>Mesh Banners Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Banner">Order</a></div>
-<div class="card"><b>Roll-up Standees</b><p>Feather / Teardrop Flags</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Standee">Order</a></div>
-<div class="card"><b>Posters & Light Boxes</b><p>Backlit Displays</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Posters">Order</a></div>
-<div class="card"><b>Rigid Boards & Signage</b><p>Acrylic, Foam Board, Aluminum</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Sign Board">Order</a></div>
-<div class="card"><b>Event Backdrops</b><p>Table Covers Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Backdrop">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><b>Flex & Vinyl Banners</b><p>Mesh Banners Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Banner">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400"><b>Roll-up Standees</b><p>Feather / Teardrop Flags</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Standee">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><b>Posters & Light Boxes</b><p>Backlit Displays</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Posters">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=400"><b>Rigid Boards & Signage</b><p>Acrylic, Foam Board, Aluminum</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Sign Board">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400"><b>Event Backdrops</b><p>Table Covers Also</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Backdrop">Order</a></div>
 </div>
 
 <h2>5. Apparel & Merchandise</h2>
 <div class="grid">
-<div class="card"><b>T-Shirts & Hoodies</b><p>Polo Shirts & Caps</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want T-Shirts">Order</a></div>
-<div class="card"><b>Mugs & Bottles</b><p>Tumblers & Water Bottles</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Mugs">Order</a></div>
-<div class="card"><b>Pens & Tote Bags</b><p>Keychains & Mouse Pads</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Pens">Order</a></div>
-<div class="card"><b>Coasters & Magnets</b><p>Custom Printed</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Coasters">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"><b>T-Shirts & Hoodies</b><p>Polo Shirts & Caps</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want T-Shirts">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><b>Mugs & Bottles</b><p>Tumblers & Water Bottles</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Mugs">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><b>Pens & Tote Bags</b><p>Keychains & Mouse Pads</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Pens">Order</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400"><b>Coasters & Magnets</b><p>Custom Printed</p><a class="btn" href="https://wa.me/923361465340?text=Hi, I want Coasters">Order</a></div>
 </div>
 
 <center><a class="btn" style="padding:13px 30px;font-size:16px;margin-top:25px" href="https://wa.me/923361465340?text=Hi Ravi Printer, I want a Quote">Chat on WhatsApp For Price</a></center>
