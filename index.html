@@ -3,60 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ravi Printers ISB - Custom Printing & Corporate Gifts</title>
+<title>RAVI PRINTER ISB - Printing & Merchandise</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f7f7f7;color:#222;text-align:center}
-header{background:#fff;padding:14px 16px;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.1)}
-header img{width:190px;max-width:80%;height:auto}
-header p{font-size:13px;font-weight:bold;letter-spacing:1px;color:#555;margin-top:2px}
-nav{margin-top:10px}
-nav a{margin:0 10px;color:#111;text-decoration:none;font-weight:bold;font-size:14px}
-.hero{background:#111;color:#fff;padding:45px 20px}
-.hero h1{font-size:30px;line-height:1.3}
-.hero h1 span{color:#ffcc00}
-.hero p{color:#ddd;margin-top:10px;font-size:15px}
-.hero a{display:inline-block;margin-top:18px;background:#ffcc00;color:#111;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:bold}
-.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:20px;max-width:1000px;margin:auto}
-.cat{background:#fff;border-radius:14px;padding:16px;box-shadow:0 4px 12px rgba(0,0,0,.07);text-decoration:none;color:#111}
-.cat b{font-size:15px}
-.cat p{font-size:12px;color:#777;margin-top:4px}
-.btn{display:inline-block;background:#111;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 0 30px}
-footer{background:#111;color:#fff;padding:20px;font-size:13px}
-footer img{width:130px;background:#fff;padding:6px;border-radius:8px;margin-bottom:8px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f7f7f7;color:#222}
+header{background:#111;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+header h1{font-size:22px;letter-spacing:1px}
+header h1 span{color:#ffcc00}
+header a{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{background:#111;color:#fff;padding:40px 20px;text-align:center}
+.hero h2{font-size:32px;margin-bottom:10px}
+.hero h2 span{color:#ffcc00}
+.hero p{color:#ccc;margin-bottom:20px}
+.hero button{background:#ffcc00;border:none;padding:12px 22px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:16px}
+.search{max-width:800px;margin:20px auto;padding:0 15px}
+.search input{width:100%;padding:14px;border-radius:30px;border:1px solid #ddd;font-size:16px;outline:none}
+.cats{display:flex;gap:10px;overflow-x:auto;padding:10px 15px;max-width:1100px;margin:auto;scrollbar-width:none}
+.cats button{white-space:nowrap;padding:10px 18px;border-radius:25px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:bold}
+.cats button.active{background:#111;color:#ffcc00}
+.count{max-width:1100px;margin:5px auto;padding:0 15px;color:#666;font-size:14px}
+.grid{max-width:1100px;margin:15px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:15px;padding:0 15px 40px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center;padding-bottom:12px}
+.card img{width:100%;height:160px;object-fit:cover}
+.card h3{font-size:15px;margin:10px 5px 3px}
+.card p{font-size:13px;color:#888;margin-bottom:8px}
+.card b{color:#111}
+.card button{background:#111;color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;margin-top:8px}
+.cat-title{max-width:1100px;margin:25px auto 5px;padding:0 15px;font-size:20px}
+.cat-title span{color:#e6a800}
+footer{background:#111;color:#fff;text-align:center;padding:25px 15px}
+footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
+@media(max-width:600px){.hero h2{font-size:26px}}
 </style>
 </head>
 <body>
+
 <header>
-<img src="logo.jpg" alt="Ravi Printers ISB Logo">
-<p>RAVI PRINTERS ISB</p>
-<nav>
-<a href="index.html">Home</a>
-<a href="products.html">Products</a>
-</nav>
+<h1>RAVI <span>PRINTER</span> ISB</h1>
+<a href="https://wa.me/923361465340">WhatsApp Order</a>
 </header>
+
 <div class="hero">
-<h1>Custom Printing &<br><span>Corporate Gifts</span></h1>
-<p>Ravi Printers ISB - Mugs, Bottles, Diaries, Gift Boxes & More<br>Jo Pic Dekh Rahe Ho, Wahi Mile Ga</p>
-<a href="products.html">View All Products →</a>
+<h2>Premium Printing <span>& Merchandise</span></h2>
+<p>Business Cards • Packaging • Banners • Apparel • Office Stationery - Sab Kuch Ek Jagah</p>
+<button onclick="showAll()">Shop All Products ↓</button>
 </div>
-<h2 style="margin-top:22px">Our Categories</h2>
-<div class="cats">
-<a class="cat" href="products.html"><b>Mugs</b><p>Custom & Ceramic Mugs</p></a>
-<a class="cat" href="products.html"><b>Bottles</b><p>Sport & Glass Bottles</p></a>
-<a class="cat" href="products.html"><b>Travel Mugs</b><p>Tumblers & Travel Mugs</p></a>
-<a class="cat" href="products.html"><b>Keychains</b><p>Premium Keychains</p></a>
-<a class="cat" href="products.html"><b>Diaries</b><p>Diaries & Notebooks</p></a>
-<a class="cat" href="products.html"><b>Gift Boxes</b><p>Luxury Gift Sets</p></a>
-<a class="cat" href="products.html"><b>Pens & Office</b><p>Pens, Folder & More</p></a>
-<a class="cat" href="products.html"><b>Tech</b><p>Cables, USB & Gadgets</p></a>
-<a class="cat" href="products.html"><b>Apparel</b><p>Caps, T-Shirts & Bags</p></a>
+
+<div class="search">
+<input type="text" id="searchInput" placeholder="Search products... e.g. Business Card, Mug, Banner" onkeyup="filterProducts()">
 </div>
-<a class="btn" href="products.html">Shop Now - All 29 Products</a>
-<footer>
-<img src="logo.jpg" alt="Ravi Printers ISB"><br>
-Ravi Printers ISB<br>
-Original Products - Best Quality Printing
-</footer>
-</body>
-</html>
+
+<div class="cats" id="catBar">
+<button class="active" onclick="filterCat('all',this)">All Products</button>
+<button onclick="filterCat('marketing',this)">1. Marketing Print</button>
+<button onclick="filterCat('stationery',this)">2. Office Stationery</button>
+<button onclick="filterCat('packaging',this)">3. Packaging & Labels</button>
+<button onclick="filterCat('signage',this)">4. Signage & Banners</button>
+<button onclick="filterCat('apparel',this)">5. Apparel & Merchandise</button>
+</div>
+
+<div class="count" id="countText">Showing all products</div>
+
+<!-- 1. MARKETING -->
+<h2 class="cat-title" data-cat="marketing">1. Business Cards & <span>Marketing Print</span></h2>
+<div class="grid">
+<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><h3>Business Cards</h3><p>Premium Matt / Glossy</p><b>From Rs 1,500</b><br><button onclick="order('Business Cards')">Order Now</button></div>
+<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><h3>Flyers & Leaflets</h3><p>A5 / A4 / DL Size</p><b>From Rs 2,500</b><br><button onclick="order('Flyers & Leaflets')">Order Now</button></div>
+<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><h3>Brochures</h3><p>Bi-fold / Tri-fold</p><b>From Rs 3,500</b><br><button onclick="order('Brochures')">Order Now</button></div>
+<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400"><h3>Catalogs</h3><p>Product Catalog</p><b
