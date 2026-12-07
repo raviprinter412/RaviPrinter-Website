@@ -10,34 +10,55 @@ body{background:#f7f7f7;color:#222}
 header{background:#111;color:#fff;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:10px}
 .logo-area{display:flex;align-items:center;gap:10px}
 .logo-area img{height:50px;width:50px;object-fit:cover;border-radius:50%;border:2px solid #ffcc00;background:#fff}
-.logo-area h1{font-size:20px;letter-spacing:1px}
+.logo-area h1{font-size:20px}
 .logo-area h1 span{color:#ffcc00}
 nav{display:flex;gap:12px;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:#ffcc00}
 header .wa{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px}
-.hero{background:#111;color:#fff;padding:35px 20px;text-align:center}
-.hero h2{font-size:30px;margin-bottom:10px}
+.offer{background:#ffcc00;text-align:center;padding:10px;font-weight:bold;font-size:14px}
+.offer span{background:#111;color:#ffcc00;padding:2px 8px;border-radius:10px}
+.hero{background:#111;color:#fff;padding:30px 20px;text-align:center}
+.hero h2{font-size:28px}
 .hero h2 span{color:#ffcc00}
-.hero p{color:#ccc;margin-bottom:20px}
-.hero button{background:#ffcc00;border:none;padding:12px 22px;border-radius:25px;font-weight:bold;cursor:pointer;font-size:16px}
-.search{max-width:800px;margin:20px auto;padding:0 15px}
+.hero p{color:#ccc;margin-top:8px}
+.search{max-width:800px;margin:15px auto;padding:0 15px}
 .search input{width:100%;padding:14px;border-radius:30px;border:1px solid #ddd;font-size:16px;outline:none}
 .cats{display:flex;gap:10px;overflow-x:auto;padding:10px 15px;max-width:1100px;margin:auto}
 .cats button{white-space:nowrap;padding:10px 18px;border-radius:25px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:bold}
 .cats button.active{background:#111;color:#ffcc00}
 .count{max-width:1100px;margin:5px auto;padding:0 15px;color:#666;font-size:14px}
-.grid{max-width:1100px;margin:15px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:15px;padding:0 15px 40px}
-.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center;padding-bottom:12px}
-.card img{width:100%;height:160px;object-fit:cover}
+.grid{max-width:1100px;margin:15px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:15px;padding:0 15px 40px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);text-align:center;padding-bottom:12px;position:relative}
+.card img{width:100%;height:160px;object-fit:cover;cursor:pointer}
+.badge{position:absolute;top:8px;left:8px;background:#e60000;color:#fff;padding:4px 8px;border-radius:10px;font-size:12px;font-weight:bold}
 .card h3{font-size:15px;margin:10px 5px 3px}
-.card p{font-size:13px;color:#888;margin-bottom:8px}
-.card b{color:#111}
-.card button{background:#111;color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;margin-top:8px}
+.card p{font-size:12px;color:#888;margin-bottom:5px}
+.old{color:#999;text-decoration:line-through;font-size:13px}
+.new{color:#e60000;font-weight:bold;font-size:15px}
+.minqty{font-size:11px;background:#fff3cd;padding:3px 8px;border-radius:10px;display:inline-block;margin-top:5px}
+.card button{background:#111;color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer;margin-top:8px;width:85%}
+.card button.view{background:#ffcc00;color:#111}
 .cat-title{max-width:1100px;margin:25px auto 5px;padding:0 15px;font-size:20px}
 .cat-title span{color:#e6a800}
 footer{background:#111;color:#fff;text-align:center;padding:25px 15px}
 footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
+/* POPUP */
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:center;padding:15px}
+.modal.open{display:flex}
+.modal-box{background:#fff;width:100%;max-width:450px;border-radius:20px;padding:20px;max-height:90vh;overflow-y:auto}
+.modal-box img{width:100%;height:200px;object-fit:cover;border-radius:15px}
+.modal-box h2{margin:12px 0 5px}
+.modal-box p{color:#666;font-size:14px}
+.opt{border:1px solid #ddd;padding:12px;border-radius:12px;margin:8px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.opt.selected{border:2px solid #111;background:#fffbe6}
+.opt b{font-size:14px}
+.opt span{font-size:12px;color:#e60000;font-weight:bold}
+.qty-box{display:flex;gap:10px;align-items:center;margin:12px 0}
+.qty-box button{width:35px;height:35px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px;cursor:pointer}
+.qty-box input{width:80px;text-align:center;padding:8px;border:1px solid #ddd;border-radius:10px;font-size:16px}
+.total{background:#f7f7f7;padding:12px;border-radius:12px;margin:10px 0;font-size:14px;line-height:22px}
+.order-btn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer}
+.close-btn{background:#eee;border:none;width:100%;padding:10px;border-radius:20px;margin-top:8px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -56,14 +77,15 @@ footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
 <a class="wa" href="https://wa.me/923361465340">WhatsApp Order</a>
 </header>
 
+<div class="offer">🔥 GRAND OFFER: Har Product Par <span>10% OFF</span> | Minimum Order Qty: 50 Pcs</div>
+
 <div class="hero">
 <h2>Premium Printing <span>& Merchandise</span></h2>
-<p>Business Cards • Packaging • Banners • Apparel • Office Stationery - Sab Kuch Ek Jagah</p>
-<button onclick="showAll()">Shop All Products ↓</button>
+<p>Business Cards • Packaging • Banners • Apparel • Office Stationery</p>
 </div>
 
 <div class="search">
-<input type="text" id="searchInput" placeholder="Search products... e.g. Business Card, Mug, Banner" onkeyup="filterProducts()">
+<input type="text" id="searchInput" placeholder="Search... e.g. Business Card, Mug, Banner" onkeyup="filterProducts()">
 </div>
 
 <div class="cats">
@@ -75,84 +97,177 @@ footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
 <button onclick="filterCat('apparel',this)">5. Apparel & Merchandise</button>
 </div>
 
-<div class="count" id="countText">Showing all products</div>
+<div class="count" id="countText">Showing all products | 10% Discount Applied | Min Qty 50</div>
 
+<!-- BUSINESS CARD SPECIAL -->
 <h2 class="cat-title" data-cat="marketing">1. Business Cards & <span>Marketing Print</span></h2>
 <div class="grid">
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400"><h3>Business Cards</h3><p>Premium Matt / Glossy</p><b>From Rs 1,500</b><br><button onclick="order('Business Cards')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><h3>Flyers & Leaflets</h3><p>A5 / A4 / DL Size</p><b>From Rs 2,500</b><br><button onclick="order('Flyers & Leaflets')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><h3>Brochures</h3><p>Bi-fold / Tri-fold</p><b>From Rs 3,500</b><br><button onclick="order('Brochures')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400"><h3>Catalogs</h3><p>Product Catalog</p><b>From Rs 5,000</b><br><button onclick="order('Catalogs')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400"><h3>Postcards</h3><p>Custom Design</p><b>From Rs 2,000</b><br><button onclick="order('Postcards')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400"><h3>Bookmarks</h3><p>Custom Print</p><b>From Rs 1,200</b><br><button onclick="order('Bookmarks')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=400"><h3>Calendars</h3><p>Wall / Desk Calendar</p><b>From Rs 1,800</b><br><button onclick="order('Calendars')">Order Now</button></div>
-<div class="card" data-cat="marketing"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400"><h3>Invitation Cards</h3><p>Wedding / Event</p><b>From Rs 2,500</b><br><button onclick="order('Invitation Cards')">Order Now</button></div>
+<div class="card" data-cat="marketing">
+<span class="badge">10% OFF</span>
+<img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400" onclick="openBusinessCard()">
+<h3>Business Cards ⭐ Best Seller</h3><p>7 Types Available - Click To Select</p>
+<span class="old">Rs 2,000 / 100 pcs</span><br><span class="new">Rs 1,800 / 100 pcs</span><br>
+<span class="minqty">Min Qty: 50 Pcs</span><br>
+<button class="view" onclick="openBusinessCard()">View Card Types →</button>
+<button onclick="openBusinessCard()">Order Now</button>
+</div>
+
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><h3>Flyers & Leaflets</h3><p>A5 / A4 / DL Size</p><span class="old">Rs 2,800</span><br><span class="new">Rs 2,520</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Flyers & Leaflets',2520)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><h3>Brochures</h3><p>Bi-fold / Tri-fold</p><span class="old">Rs 3,900</span><br><span class="new">Rs 3,510</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Brochures',3510)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400"><h3>Catalogs</h3><p>Product Catalog</p><span class="old">Rs 5,500</span><br><span class="new">Rs 4,950</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Catalogs',4950)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400"><h3>Postcards</h3><p>Custom Design</p><span class="old">Rs 2,200</span><br><span class="new">Rs 1,980</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Postcards',1980)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400"><h3>Bookmarks</h3><p>Custom Print</p><span class="old">Rs 1,300</span><br><span class="new">Rs 1,170</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Bookmarks',1170)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=400"><h3>Calendars</h3><p>Wall / Desk Calendar</p><span class="old">Rs 2,000</span><br><span class="new">Rs 1,800</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Calendars',1800)">Order Now</button></div>
+<div class="card" data-cat="marketing"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400"><h3>Invitation Cards</h3><p>Wedding / Event</p><span class="old">Rs 2,800</span><br><span class="new">Rs 2,520</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Invitation Cards',2520)">Order Now</button></div>
 </div>
 
 <h2 class="cat-title" data-cat="stationery">2. Business & <span>Office Stationery</span></h2>
 <div class="grid">
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><h3>Letterheads</h3><p>With Envelope</p><b>From Rs 2,200</b><br><button onclick="order('Letterheads')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=400"><h3>Envelopes</h3><p>Custom Size</p><b>From Rs 1,500</b><br><button onclick="order('Envelopes')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"><h3>Notepads</h3><p>Custom Logo</p><b>From Rs 1,200</b><br><button onclick="order('Notepads')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><h3>Diaries</h3><p>2026 Diary</p><b>From Rs 1,500</b><br><button onclick="order('Diaries')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=400"><h3>Notebooks</h3><p>Spiral / Hard Cover</p><b>From Rs 900</b><br><button onclick="order('Notebooks')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"><h3>Presentation Folders</h3><p>Company Folder</p><b>From Rs 3,000</b><br><button onclick="order('Presentation Folders')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400"><h3>Invoices & Receipts</h3><p>NCR / Carbonless</p><b>From Rs 2,800</b><br><button onclick="order('Invoices & Receipts')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1589330694653-1f2a6c8d8b5e?w=400"><h3>Registers</h3><p>Custom Register</p><b>From Rs 1,800</b><br><button onclick="order('Registers')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1580584126903-c17d41830450?w=400"><h3>ID Cards & Badges</h3><p>PVC Card + Lanyard</p><b>From Rs 350</b><br><button onclick="order('ID Cards & Badges')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400"><h3>Certificates</h3><p>Award Certificate</p><b>From Rs 500</b><br><button onclick="order('Certificates')">Order Now</button></div>
-<div class="card" data-cat="stationery"><img src="https://images.unsplash.com/photo-1586339949916-3e9457bef6d3?w=400"><h3>Rubber Stamps</h3><p>Self Ink / Normal</p><b>From Rs 800</b><br><button onclick="order('Rubber Stamps')">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400"><h3>Letterheads</h3><p>With Envelope</p><span class="old">Rs 2,400</span><br><span class="new">Rs 2,160</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Letterheads',2160)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=400"><h3>Envelopes</h3><p>Custom Size</p><span class="old">Rs 1,700</span><br><span class="new">Rs 1,530</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Envelopes',1530)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400"><h3>Notepads</h3><p>Custom Logo</p><span class="old">Rs 1,300</span><br><span class="new">Rs 1,170</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Notepads',1170)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400"><h3>Diaries</h3><p>2026 Diary</p><span class="old">Rs 1,700</span><br><span class="new">Rs 1,530</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Diaries',1530)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=400"><h3>Notebooks</h3><p>Spiral / Hard Cover</p><span class="old">Rs 1,000</span><br><span class="new">Rs 900</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Notebooks',900)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400"><h3>Presentation Folders</h3><p>Company Folder</p><span class="old">Rs 3,300</span><br><span class="new">Rs 2,970</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Presentation Folders',2970)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400"><h3>Invoices & Receipts</h3><p>NCR / Carbonless</p><span class="old">Rs 3,100</span><br><span class="new">Rs 2,790</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Invoices & Receipts',2790)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1589330694653-1f2a6c8d8b5e?w=400"><h3>Registers</h3><p>Custom Register</p><span class="old">Rs 2,000</span><br><span class="new">Rs 1,800</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Registers',1800)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1580584126903-c17d41830450?w=400"><h3>ID Cards & Badges</h3><p>PVC Card + Lanyard</p><span class="old">Rs 390</span><br><span class="new">Rs 351</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('ID Cards & Badges',351)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=400"><h3>Certificates</h3><p>Award Certificate</p><span class="old">Rs 550</span><br><span class="new">Rs 495</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Certificates',495)">Order Now</button></div>
+<div class="card" data-cat="stationery"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1586339949916-3e9457bef6d3?w=400"><h3>Rubber Stamps</h3><p>Self Ink / Normal</p><span class="old">Rs 900</span><br><span class="new">Rs 810</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Rubber Stamps',810)">Order Now</button></div>
 </div>
 
 <h2 class="cat-title" data-cat="packaging">3. Packaging, <span>Labels & Stickers</span></h2>
 <div class="grid">
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=400"><h3>Product Boxes</h3><p>Custom Box</p><b>From Rs 4,500</b><br><button onclick="order('Product Boxes')">Order Now</button></div>
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=400"><h3>Shopping Bags</h3><p>Paper / Kraft Bag</p><b>From Rs 3,500</b><br><button onclick="order('Shopping Bags')">Order Now</button></div>
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400"><h3>Hang Tags</h3><p>Clothing Tag</p><b>From Rs 1,500</b><br><button onclick="order('Hang Tags')">Order Now</button></div>
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400"><h3>Packaging Sleeves</h3><p>Box Sleeve</p><b>From Rs 2,000</b><br><button onclick="order('Packaging Sleeves')">Order Now</button></div>
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400"><h3>Bottle / Jar Labels</h3><p>Waterproof Label</p><b>From Rs 1,800</b><br><button onclick="order('Bottle / Jar Labels')">Order Now</button></div>
-<div class="card" data-cat="packaging"><img src="https://images.unsplash.com/photo-1607920591413-4a8e8b0b1b0a?w=400"><h3>Custom Tissue Paper</h3><p>Logo Tissue</p><b>From Rs 2,500</b><br><button onclick="order('Custom Tissue Paper')">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=400"><h3>Product Boxes</h3><p>Custom Box</p><span class="old">Rs 5,000</span><br><span class="new">Rs 4,500</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Product Boxes',4500)">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=400"><h3>Shopping Bags</h3><p>Paper / Kraft Bag</p><span class="old">Rs 3,900</span><br><span class="new">Rs 3,510</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Shopping Bags',3510)">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400"><h3>Hang Tags</h3><p>Clothing Tag</p><span class="old">Rs 1,700</span><br><span class="new">Rs 1,530</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Hang Tags',1530)">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=400"><h3>Packaging Sleeves</h3><p>Box Sleeve</p><span class="old">Rs 2,200</span><br><span class="new">Rs 1,980</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Packaging Sleeves',1980)">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400"><h3>Bottle / Jar Labels</h3><p>Waterproof Label</p><span class="old">Rs 2,000</span><br><span class="new">Rs 1,800</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Bottle / Jar Labels',1800)">Order Now</button></div>
+<div class="card" data-cat="packaging"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1607920591413-4a8e8b0b1b0a?w=400"><h3>Custom Tissue Paper</h3><p>Logo Tissue</p><span class="old">Rs 2,800</span><br><span class="new">Rs 2,520</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Custom Tissue Paper',2520)">Order Now</button></div>
 </div>
 
 <h2 class="cat-title" data-cat="signage">4. Signage, <span>Banners & Displays</span></h2>
 <div class="grid">
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><h3>Flex Banners</h3><p>All Sizes</p><b>From Rs 120 / sqft</b><br><button onclick="order('Flex Banners')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400"><h3>Vinyl Banners</h3><p>Outdoor Vinyl</p><b>From Rs 150 / sqft</b><br><button onclick="order('Vinyl Banners')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=400"><h3>Mesh Banners</h3><p>Wind Proof</p><b>From Rs 180 / sqft</b><br><button onclick="order('Mesh Banners')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400"><h3>Roll-up Standees</h3><p>With Stand</p><b>From Rs 3,500</b><br><button onclick="order('Roll-up Standees')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400"><h3>Feather / Teardrop Flags</h3><p>Event Flag</p><b>From Rs 4,500</b><br><button onclick="order('Feather Flags')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><h3>Posters</h3><p>A3 / A2 / A1</p><b>From Rs 800</b><br><button onclick="order('Posters')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><h3>Backlit Displays</h3><p>Light Box</p><b>From Rs 6,500</b><br><button onclick="order('Backlit Displays')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=400"><h3>Rigid Boards</h3><p>Acrylic / Foam / ACP</p><b>From Rs 2,500</b><br><button onclick="order('Rigid Boards')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=400"><h3>Event Backdrops</h3><p>Stage Backdrop</p><b>From Rs 5,500</b><br><button onclick="order('Event Backdrops')">Order Now</button></div>
-<div class="card" data-cat="signage"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400"><h3>Table Covers</h3><p>Branded Table Cloth</p><b>From Rs 3,800</b><br><button onclick="order('Table Covers')">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><h3>Flex Banners</h3><p>All Sizes</p><span class="old">Rs 130 / sqft</span><br><span class="new">Rs 117 / sqft</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Flex Banners',117)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400"><h3>Vinyl Banners</h3><p>Outdoor Vinyl</p><span class="old">Rs 165 / sqft</span><br><span class="new">Rs 149 / sqft</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Vinyl Banners',149)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=400"><h3>Mesh Banners</h3><p>Wind Proof</p><span class="old">Rs 200 / sqft</span><br><span class="new">Rs 180 / sqft</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Mesh Banners',180)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=400"><h3>Roll-up Standees</h3><p>With Stand</p><span class="old">Rs 3,900</span><br><span class="new">Rs 3,510</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Roll-up Standees',3510)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=400"><h3>Feather / Teardrop Flags</h3><p>Event Flag</p><span class="old">Rs 5,000</span><br><span class="new">Rs 4,500</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Feather Flags',4500)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"><h3>Posters</h3><p>A3 / A2 / A1</p><span class="old">Rs 900</span><br><span class="new">Rs 810</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Posters',810)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1567095761054-7a02e69e5c43?w=400"><h3>Backlit Displays</h3><p>Light Box</p><span class="old">Rs 7,200</span><br><span class="new">Rs 6,480</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Backlit Displays',6480)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=400"><h3>Rigid Boards</h3><p>Acrylic / Foam / ACP</p><span class="old">Rs 2,800</span><br><span class="new">Rs 2,520</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Rigid Boards',2520)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=400"><h3>Event Backdrops</h3><p>Stage Backdrop</p><span class="old">Rs 6,100</span><br><span class="new">Rs 5,490</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Event Backdrops',5490)">Order Now</button></div>
+<div class="card" data-cat="signage"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400"><h3>Table Covers</h3><p>Branded Table Cloth</p><span class="old">Rs 4,200</span><br><span class="new">Rs 3,780</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Table Covers',3780)">Order Now</button></div>
 </div>
 
 <h2 class="cat-title" data-cat="apparel">5. Apparel & <span>Merchandise</span></h2>
 <div class="grid">
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"><h3>T-Shirts</h3><p>Custom Print</p><b>From Rs 1,200</b><br><button onclick="order('T-Shirts')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400"><h3>Polo Shirts</h3><p>Embroidery / Print</p><b>From Rs 1,500</b><br><button onclick="order('Polo Shirts')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400"><h3>Hoodies</h3><p>Custom Hoodie</p><b>From Rs 2,500</b><br><button onclick="order('Hoodies')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400"><h3>Caps</h3><p>Logo Cap</p><b>From Rs 800</b><br><button onclick="order('Caps')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><h3>Mugs</h3><p>Custom Mug</p><b>From Rs 750</b><br><button onclick="order('Mugs')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><h3>Tumblers</h3><p>Steel Tumbler</p><b>From Rs 1,200</b><br><button onclick="order('Tumblers')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><h3>Water Bottles</h3><p>Custom Bottle</p><b>From Rs 1,000</b><br><button onclick="order('Water Bottles')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=400"><h3>Pens</h3><p>Logo Pen</p><b>From Rs 250</b><br><button onclick="order('Pens')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1597484661643-2f5fef640dd1?w=400"><h3>Tote Bags</h3><p>Canvas Bag</p><b>From Rs 900</b><br><button onclick="order('Tote Bags')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=400"><h3>Keychains</h3><p>Metal / Acrylic</p><b>From Rs 300</b><br><button onclick="order('Keychains')">Order Now</button></div>
-<div class="card" data-cat="apparel"><img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400"><h3>Mouse Pads</h3><p>Custom Print</p><b>From Rs 600</b><br><button onclick="order('Mouse Pads')">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"><h3>T-Shirts</h3><p>Custom Print</p><span class="old">Rs 1,330</span><br><span class="new">Rs 1,197</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('T-Shirts',1197)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400"><h3>Polo Shirts</h3><p>Embroidery / Print</p><span class="old">Rs 1,670</span><br><span class="new">Rs 1,503</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Polo Shirts',1503)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400"><h3>Hoodies</h3><p>Custom Hoodie</p><span class="old">Rs 2,780</span><br><span class="new">Rs 2,502</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Hoodies',2502)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400"><h3>Caps</h3><p>Logo Cap</p><span class="old">Rs 890</span><br><span class="new">Rs 801</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Caps',801)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400"><h3>Mugs</h3><p>Custom Mug</p><span class="old">Rs 830</span><br><span class="new">Rs 747</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Mugs',747)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><h3>Tumblers</h3><p>Steel Tumbler</p><span class="old">Rs 1,330</span><br><span class="new">Rs 1,197</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Tumblers',1197)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400"><h3>Water Bottles</h3><p>Custom Bottle</p><span class="old">Rs 1,110</span><br><span class="new">Rs 999</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Water Bottles',999)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=400"><h3>Pens</h3><p>Logo Pen</p><span class="old">Rs 280</span><br><span class="new">Rs 252</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Pens',252)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1597484661643-2f5fef640dd1?w=400"><h3>Tote Bags</h3><p>Canvas Bag</p><span class="old">Rs 1,000</span><br><span class="new">Rs 900</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Tote Bags',900)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=400"><h3>Keychains</h3><p>Metal / Acrylic</p><span class="old">Rs 330</span><br><span class="new">Rs 297</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Keychains',297)">Order Now</button></div>
+<div class="card" data-cat="apparel"><span class="badge">10% OFF</span><img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400"><h3>Mouse Pads</h3><p>Custom Print</p><span class="old">Rs 670</span><br><span class="new">Rs 603</span><br><span class="minqty">Min Qty: 50 Pcs</span><br><button onclick="order('Mouse Pads',603)">Order Now</button></div>
 </div>
 
 <footer>
 <h3>RAVI PRINTER ISB</h3>
-<p>Rawalpindi / Islamabad - All Pakistan Delivery Available</p>
-<p><a href="https://wa.me/923361465340">WhatsApp Par Order Karein - +923361465340</a></p>
-<p style="margin-top:10px;color:#888;font-size:13px">© 2026 Ravi Printer ISB</p>
+<p>Rawalpindi / Islamabad - All Pakistan Delivery</p>
+<p><a href="https://wa.me/923361465340">WhatsApp - +923361465340</a></p>
+<p style="margin-top:10px;color:#888;font-size:13px">© 2026 Ravi Printer ISB | 10% OFF on All Products | Min Qty 50</p>
 </footer>
 
+<!-- BUSINESS CARD POPUP -->
+<div class="modal" id="bcModal">
+<div class="modal-box">
+<img src="https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=600">
+<h2>Business Cards - Select Type</h2>
+<p>Apna card type select karein. Price 10% Discount ke saath hai.</p>
+
+<div class="opt" onclick="selectCard(this,'UV Card',18)"><div><b>✨ UV Card</b><br><small>Shiny Spot UV - Premium Look</small></div><span>Rs 18 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Embossed Card',22)"><div><b>🔲 Embossed Card</b><br><small>Raised / 3D Texture</small></div><span>Rs 22 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Die Cutting Card',25)"><div><b>✂️ Die Cutting Card</b><br><small>Custom Shape Cutting</small></div><span>Rs 25 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Foil Card',28)"><div><b>🌟 Foil Card - Gold / Silver</b><br><small>Metallic Foil - Luxury</small></div><span>Rs 28 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Double Pasting Card',20)"><div><b>📄 Double Pasting Card</b><br><small>Double Thick - 800 GSM</small></div><span>Rs 20 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Matt Card',15)"><div><b>🖤 Matt Card</b><br><small>Soft Matt Lamination</small></div><span>Rs 15 / pc</span></div>
+<div class="opt" onclick="selectCard(this,'Glossy Card',12)"><div><b>💎 Glossy Card</b><br><small>Shiny Gloss Lamination</small></div><span>Rs 12 / pc</span></div>
+
+<div class="qty-box">
+<button onclick="changeQty(-50)">-</button>
+<input type="number" id="bcQty" value="100" min="50" step="50" oninput="updateTotal()">
+<button onclick="changeQty(50)">+</button>
+<span style="font-size:12px;color:#888">Min 50</span>
+</div>
+
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<button onclick="setQty(50)" style="padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;cursor:pointer">50 Pcs</button>
+<button onclick="setQty(100)" style="padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;cursor:pointer">100 Pcs</button>
+<button onclick="setQty(250)" style="padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;cursor:pointer">250 Pcs</button>
+<button onclick="setQty(500)" style="padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;cursor:pointer">500 Pcs</button>
+<button onclick="setQty(1000)" style="padding:6px 12px;border-radius:15px;border:1px solid #ddd;background:#fff;cursor:pointer">1000 Pcs</button>
+</div>
+
+<div class="total" id="bcTotal">Please card type select karein</div>
+
+<button class="order-btn" onclick="orderBusinessCard()">WhatsApp Par Order Karein →</button>
+<button class="close-btn" onclick="closeBusinessCard()">Band Karein</button>
+</div>
+</div>
+
 <script>
-function order(name){
-let msg = "Assalam-o-Alaikum Ravi Printer! Mujhe " + name + " order karna hai. Please price aur details bata dein.";
+let selectedCard = "";
+let selectedPrice = 0;
+function openBusinessCard(){
+document.getElementById('bcModal').classList.add('open');
+}
+function closeBusinessCard(){
+document.getElementById('bcModal').classList.remove('open');
+}
+function selectCard(el,name,price){
+document.querySelectorAll('.opt').forEach(o=>o.classList.remove('selected'));
+el.classList.add('selected');
+selectedCard = name;
+selectedPrice = price;
+updateTotal();
+}
+function changeQty(n){
+let q = document.getElementById('bcQty');
+let v = parseInt(q.value || 50) + n;
+if(v < 50) v = 50;
+q.value = v;
+updateTotal();
+}
+function setQty(v){
+document.getElementById('bcQty').value = v;
+updateTotal();
+}
+function updateTotal(){
+let qty = parseInt(document.getElementById('bcQty').value || 50);
+if(qty < 50){ qty = 50; document.getElementById('bcQty').value = 50; }
+if(!selectedCard){
+document.getElementById('bcTotal').innerHTML = "Please pehle card type select karein 👆<br>Qty: " + qty + " Pcs";
+return;
+}
+let total = qty * selectedPrice;
+let discount = total * 0.10;
+let final = total - discount;
+document.getElementById('bcTotal').innerHTML = "Selected: <b>"+selectedCard+"</b><br>Qty: "+qty+" Pcs x Rs "+selectedPrice+" = Rs "+total+"<br>10% Discount: - Rs "+discount.toFixed(0)+"<br><b>Final Price: Rs "+final.toFixed(0)+"</b>";
+}
+function orderBusinessCard(){
+if(!selectedCard){ alert("Please pehle card type select karein!"); return; }
+let qty = document.getElementById('bcQty').value;
+let total = qty * selectedPrice;
+let final = total * 0.90;
+let msg = "Assalam-o-Alaikum Ravi Printer! Mujhe Business Card order karna hai.\n\nCard Type: " + selectedCard + "\nQty: " + qty + " Pcs\nPrice Per Card: Rs " + selectedPrice + "\nTotal: Rs " + total + "\n10% Discount ke baad: Rs " + final.toFixed(0) + "\n\nPlease confirm karein.";
+window.open("https://wa.me/923361465340?text=" + encodeURIComponent(msg), "_blank");
+}
+function order(name,price){
+let msg = "Assalam-o-Alaikum Ravi Printer! Mujhe " + name + " order karna hai.\n\nPrice (10% OFF): Rs " + price + "\nMin Qty: 50 Pcs\nPlease details bata dein.";
 window.open("https://wa.me/923361465340?text=" + encodeURIComponent(msg), "_blank");
 }
 function filterCat(cat,btn){
@@ -167,10 +282,8 @@ if(cat==='all'||c.dataset.cat===cat){c.style.display='block';shown++}else{c.styl
 titles.forEach(t=>{
 if(cat==='all'||t.dataset.cat===cat){t.style.display='block'}else{t.style.display='none'}
 });
-document.getElementById('countText').innerText = cat==='all' ? 'Showing all products' : 'Showing '+shown+' products';
-window.scrollTo({top:350,behavior:'smooth'});
+document.getElementById('countText').innerText = cat==='all' ? 'Showing all products | 10% Discount Applied | Min Qty 50' : 'Showing '+shown+' products';
 }
-function showAll(){filterCat('all',document.querySelector('.cats button'))}
 function filterProducts(){
 let q=document.getElementById('searchInput').value.toLowerCase();
 document.querySelectorAll('.card').forEach(c=>{
