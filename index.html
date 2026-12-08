@@ -6,35 +6,29 @@
 <title>RAVI PRINTER ISB - Premium Printing</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f8f8f8;color:#222}
-header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:10px}
+body{background:#f8f8f8}
+header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100}
 .logo-area{display:flex;align-items:center;gap:10px}
 .logo-area img{height:48px;border-radius:8px;border:2px solid #ffcc00;background:#fff;padding:2px}
 .logo-area h1{font-size:20px}.logo-area h1 span{color:#ffcc00}.logo-area small{font-size:11px;color:#aaa}
-nav{display:flex;gap:15px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
-.header-btns{display:flex;gap:8px}.wa-btn{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}
-.cart-btn{background:#fff;color:#111;border:none;padding:8px 14px;border-radius:20px;font-weight:bold;cursor:pointer;position:relative}
-.cart-count{position:absolute;top:-6px;right:-6px;background:#e60000;color:#fff;font-size:11px;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.hero{background:#111;color:#fff;text-align:center;padding:35px 15px}.hero h2{font-size:28px}.hero h2 span{color:#ffcc00}.hero p{margin:10px 0;color:#ccc;font-size:14px}
-.hero input{width:90%;max-width:500px;padding:12px;border-radius:25px;border:none;outline:none;margin-top:10px;text-align:center}
-.cats{display:flex;gap:8px;overflow-x:auto;padding:15px;justify-content:center;flex-wrap:wrap}
-.cats button{padding:8px 16px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:600}
-.cats button.active{background:#111;color:#fff}
-.grid{max-width:1100px;margin:5px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:15px;padding:0 15px 30px}
+nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.wa-btn{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}
+.cart-btn{background:#fff;color:#111;border:none;padding:8px 14px;border-radius:20px;font-weight:bold}
+.hero{background:#111;color:#fff;text-align:center;padding:35px 15px}.hero h2{font-size:28px}.hero h2 span{color:#ffcc00}.hero p{margin:10px 0;color:#ccc}
+.hero input{width:90%;max-width:500px;padding:12px;border-radius:25px;border:none;outline:none;text-align:center}
+.grid{max-width:1100px;margin:15px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:15px;padding:0 15px 30px}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);text-align:center;padding-bottom:12px;position:relative}
-.card img{width:100%;height:160px;object-fit:cover;cursor:pointer;background:#eee}
+.card img{width:100%;height:160px;object-fit:cover;background:#eee}
 .badge{position:absolute;top:8px;left:8px;background:#e60000;color:#fff;padding:4px 8px;border-radius:10px;font-size:11px;font-weight:bold}
 .card h3{font-size:15px;margin:10px 5px 3px}.card p{font-size:12px;color:#888}.stars{color:#ffaa00;font-size:12px;margin:4px 0}
 .old{color:#999;text-decoration:line-through;font-size:13px}.new{color:#e60000;font-weight:bold;font-size:15px}
 .minqty{font-size:11px;background:#fff3cd;padding:3px 8px;border-radius:10px;display:inline-block;margin-top:5px}
 .card button{border:none;padding:8px 12px;border-radius:20px;cursor:pointer;margin-top:8px;width:85%;font-size:13px}
-.card button.view{background:#ffcc00;color:#111;font-weight:bold}.card button.add-cart{background:#fff;color:#111;border:1.5px solid #111}
+.view{background:#ffcc00;color:#111;font-weight:bold}.add-cart{background:#fff;color:#111;border:1.5px solid #111}
 .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:center;padding:15px}
-.modal.open{display:flex}.modal-box{background:#fff;width:100%;max-width:480px;border-radius:20px;padding:20px;max-height:92vh;overflow-y:auto;text-align:center}
+.modal.open{display:flex}.modal-box{background:#fff;width:100%;max-width:480px;border-radius:20px;padding:20px;text-align:center}
 .modal-box img{width:100%;height:220px;object-fit:cover;border-radius:12px}
-.qty-box{display:flex;gap:10px;align-items:center;justify-content:center;margin:12px 0}.qty-box button{width:35px;height:35px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px;cursor:pointer}
-.qty-box input{width:90px;text-align:center;padding:8px;border:1px solid #ddd;border-radius:10px}
-.order-btn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer}
+.order-btn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer;margin-top:10px}
 .close-btn{background:#eee;border:none;width:100%;padding:10px;border-radius:20px;margin-top:8px;cursor:pointer}
 footer{background:#0f0f0f;color:#fff;text-align:center;padding:25px 15px}footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
 </style>
@@ -42,42 +36,127 @@ footer{background:#0f0f0f;color:#fff;text-align:center;padding:25px 15px}footer 
 <body>
 
 <header>
-  <div class="logo-area"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div>
-  <nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-  <div class="header-btns"><button class="cart-btn">🛒 Cart <span class="cart-count" id="cartCount">0</span></button><a class="wa-btn" href="https://wa.me/923361465340">WhatsApp</a></div>
+<div class="logo-area"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div>
+<nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<div><button class="cart-btn">🛒 Cart 0</button> <a class="wa-btn" href="https://wa.me/923361465340">WhatsApp</a></div>
 </header>
 
-<div class="hero">
-  <h2>Premium Printing <span>Delivered Fast</span></h2>
-  <p>50+ Products - Business Cards, Flyers, Banners, Stamps & More</p>
-  <input type="text" id="searchInput" placeholder="Search 50 products... e.g. Flyer" onkeyup="render()">
+<div class="hero"><h2>Premium Printing <span>Delivered Fast</span></h2><p>50+ Products - Business Cards, Flyers, Banners, Stamps & More</p><input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProduct()"></div>
+
+<div class="grid" id="productGrid">
+
+<div class="card"><span class="badge">10% OFF</span><img src="business-card.png" onclick="openProduct('Business Cards','business-card.png','Rs 1,800 / 100')"><h3>Business Cards ⭐</h3><p>7 Types - UV, Foil, Embossed</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 2,000 / 100</span><br><span class="new">Rs 1,800 / 100</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Business Cards','business-card.png','Rs 1,800 / 100')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="Flyer.png" onclick="openProduct('Flyers','Flyer.png','Rs 3,500 / 500')"><h3>Flyers / Pamphlets ⭐</h3><p>A5 / A4 - Gloss / Matte</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 4,000 / 500</span><br><span class="new">Rs 3,500 / 500</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Flyers','Flyer.png','Rs 3,500 / 500')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/brochure/500/400" onclick="openProduct('Brochures','https://picsum.photos/seed/brochure/500/400','Rs 8,000 / 500')"><h3>Brochures ⭐</h3><p>Tri-Fold / Bi-Fold</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 9,000 / 500</span><br><span class="new">Rs 8,000 / 500</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Brochures','https://picsum.photos/seed/brochure/500/400','Rs 8,000 / 500')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/letterhead/500/400" onclick="openProduct('Letterheads','https://picsum.photos/seed/letterhead/500/400','Rs 2,500 / 100')"><h3>Letterheads ⭐</h3><p>100gsm Premium Paper</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 2,800 / 100</span><br><span class="new">Rs 2,500 / 100</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Letterheads','https://picsum.photos/seed/letterhead/500/400','Rs 2,500 / 100')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/envelope/500/400" onclick="openProduct('Envelopes','https://picsum.photos/seed/envelope/500/400','Rs 1,500 / 100')"><h3>Envelopes ⭐</h3><p>Custom Printed</p><div class="stars">⭐⭐⭐⭐⭐ (4.7)</div><span class="old">Rs 1,800 / 100</span><br><span class="new">Rs 1,500 / 100</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Envelopes','https://picsum.photos/seed/envelope/500/400','Rs 1,500 / 100')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">BEST</span><img src="https://picsum.photos/seed/stamp/500/400" onclick="openProduct('Rubber Stamp','https://picsum.photos/seed/stamp/500/400','Rs 800')"><h3>Rubber Stamp ⭐</h3><p>Self Ink / Wooden</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 1,000</span><br><span class="new">Rs 800</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Rubber Stamp','https://picsum.photos/seed/stamp/500/400','Rs 800')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">20% OFF</span><img src="https://picsum.photos/seed/banner/500/400" onclick="openProduct('Flex Banner','https://picsum.photos/seed/banner/500/400','Rs 120 / sqft')"><h3>Flex Banner ⭐</h3><p>Panaflex - Any Size</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 150 / sqft</span><br><span class="new">Rs 120 / sqft</span><br><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Flex Banner','https://picsum.photos/seed/banner/500/400','Rs 120 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/sticker/500/400" onclick="openProduct('Stickers','https://picsum.photos/seed/sticker/500/400','Rs 2,000 / 500')"><h3>Stickers / Labels ⭐</h3><p>Vinyl / Paper</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 2,500 / 500</span><br><span class="new">Rs 2,000 / 500</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Stickers','https://picsum.photos/seed/sticker/500/400','Rs 2,000 / 500')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">15% OFF</span><img src="https://picsum.photos/seed/box/500/400" onclick="openProduct('Product Boxes','https://picsum.photos/seed/box/500/400','Rs 25 / pc')"><h3>Product Boxes ⭐</h3><p>Custom Packaging</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 30 / pc</span><br><span class="new">Rs 25 / pc</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Product Boxes','https://picsum.photos/seed/box/500/400','Rs 25 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/poster/500/400" onclick="openProduct('Posters','https://picsum.photos/seed/poster/500/400','Rs 300 / pc')"><h3>Posters ⭐</h3><p>A3 / A2 - Gloss</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 350 / pc</span><br><span class="new">Rs 300 / pc</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Posters','https://picsum.photos/seed/poster/500/400','Rs 300 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/bill/500/400" onclick="openProduct('Bill Books','https://picsum.photos/seed/bill/500/400','Rs 400 / book')"><h3>Bill Books ⭐</h3><p>Invoice / Cash Memo</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 450 / book</span><br><span class="new">Rs 400 / book</span><br><span class="minqty">Min Qty: 5</span><br><button class="view" onclick="openProduct('Bill Books','https://picsum.photos/seed/bill/500/400','Rs 400 / book')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/mug/500/400" onclick="openProduct('Mugs','https://picsum.photos/seed/mug/500/400','Rs 600 / pc')"><h3>Mugs Printing ⭐</h3><p>Custom Photo Mug</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 700 / pc</span><br><span class="new">Rs 600 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Mugs','https://picsum.photos/seed/mug/500/400','Rs 600 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/tshirt/500/400" onclick="openProduct('T-Shirt','https://picsum.photos/seed/tshirt/500/400','Rs 999 / pc')"><h3>T-Shirt Printing ⭐</h3><p>Custom T-Shirt Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 1,200 / pc</span><br><span class="new">Rs 999 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('T-Shirt','https://picsum.photos/seed/tshirt/500/400','Rs 999 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/cap/500/400" onclick="openProduct('Caps','https://picsum.photos/seed/cap/500/400','Rs 650 / pc')"><h3>Caps Printing ⭐</h3><p>Custom Cap Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 800 / pc</span><br><span class="new">Rs 650 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Caps','https://picsum.photos/seed/cap/500/400','Rs 650 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/hoodie/500/400" onclick="openProduct('Hoodies','https://picsum.photos/seed/hoodie/500/400','Rs 2,200 / pc')"><h3>Hoodies ⭐</h3><p>Custom Hoodie Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 2,500 / pc</span><br><span class="new">Rs 2,200 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Hoodies','https://picsum.photos/seed/hoodie/500/400','Rs 2,200 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/idcard/500/400" onclick="openProduct('ID Cards','https://picsum.photos/seed/idcard/500/400','Rs 250 / pc')"><h3>ID Cards ⭐</h3><p>PVC ID + Lanyard</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 300 / pc</span><br><span class="new">Rs 250 / pc</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('ID Cards','https://picsum.photos/seed/idcard/500/400','Rs 250 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/cert/500/400" onclick="openProduct('Certificates','https://picsum.photos/seed/cert/500/400','Rs 150 / pc')"><h3>Certificates ⭐</h3><p>Premium Certificate</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 200 / pc</span><br><span class="new">Rs 150 / pc</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Certificates','https://picsum.photos/seed/cert/500/400','Rs 150 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/wedding/500/400" onclick="openProduct('Wedding Cards','https://picsum.photos/seed/wedding/500/400','Rs 120 / pc')"><h3>Wedding Cards ⭐</h3><p>Luxury Invitation</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 150 / pc</span><br><span class="new">Rs 120 / pc</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Wedding Cards','https://picsum.photos/seed/wedding/500/400','Rs 120 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/shadi/500/400" onclick="openProduct('Shadi Cards','https://picsum.photos/seed/shadi/500/400','Rs 80 / pc')"><h3>Shadi Cards Urdu ⭐</h3><p>Urdu / English</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 100 / pc</span><br><span class="new">Rs 80 / pc</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Shadi Cards','https://picsum.photos/seed/shadi/500/400','Rs 80 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/menu/500/400" onclick="openProduct('Menu Cards','https://picsum.photos/seed/menu/500/400','Rs 400 / pc')"><h3>Menu Cards ⭐</h3><p>Restaurant Menu</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 500 / pc</span><br><span class="new">Rs 400 / pc</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Menu Cards','https://picsum.photos/seed/menu/500/400','Rs 400 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/calendar/500/400" onclick="openProduct('Calendars','https://picsum.photos/seed/calendar/500/400','Rs 400 / pc')"><h3>Calendars ⭐</h3><p>Wall / Desk Calendar</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 500 / pc</span><br><span class="new">Rs 400 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Calendars','https://picsum.photos/seed/calendar/500/400','Rs 400 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/diary/500/400" onclick="openProduct('Diaries','https://picsum.photos/seed/diary/500/400','Rs 650 / pc')"><h3>Diaries ⭐</h3><p>Custom Diary Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 800 / pc</span><br><span class="new">Rs 650 / pc</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Diaries','https://picsum.photos/seed/diary/500/400','Rs 650 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/bag/500/400" onclick="openProduct('Shopping Bags','https://picsum.photos/seed/bag/500/400','Rs 95 / pc')"><h3>Shopping Bags ⭐</h3><p>Paper / Cloth Bags</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 120 / pc</span><br><span class="new">Rs 95 / pc</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Shopping Bags','https://picsum.photos/seed/bag/500/400','Rs 95 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/pizza/500/400" onclick="openProduct('Pizza Boxes','https://picsum.photos/seed/pizza/500/400','Rs 50 / pc')"><h3>Pizza Boxes ⭐</h3><p>Custom Pizza Box</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 60 / pc</span><br><span class="new">Rs 50 / pc</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Pizza Boxes','https://picsum.photos/seed/pizza/500/400','Rs 50 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/cakebox/500/400" onclick="openProduct('Cake Boxes','https://picsum.photos/seed/cakebox/500/400','Rs 40 / pc')"><h3>Cake Boxes ⭐</h3><p>Cake / Sweet Box</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 50 / pc</span><br><span class="new">Rs 40 / pc</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Cake Boxes','https://picsum.photos/seed/cakebox/500/400','Rs 40 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">BEST</span><img src="https://picsum.photos/seed/standee/500/400" onclick="openProduct('Standee','https://picsum.photos/seed/standee/500/400','Rs 2,999')"><h3>Standee ⭐</h3><p>Rollup / X-Standee</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 3,500</span><br><span class="new">Rs 2,999</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Standee','https://picsum.photos/seed/standee/500/400','Rs 2,999')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/vinyl/500/400" onclick="openProduct('Vinyl Banner','https://picsum.photos/seed/vinyl/500/400','Rs 150 / sqft')"><h3>Vinyl Banner ⭐</h3><p>Outdoor Banner</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 180 / sqft</span><br><span class="new">Rs 150 / sqft</span><br><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Vinyl Banner','https://picsum.photos/seed/vinyl/500/400','Rs 150 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/acrylic/500/400" onclick="openProduct('Acrylic Board','https://picsum.photos/seed/acrylic/500/400','Rs 650 / sqft')"><h3>Acrylic Sign Board ⭐</h3><p>3D Acrylic Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 800 / sqft</span><br><span class="new">Rs 650 / sqft</span><br><span class="minqty">Min Qty: 2 sqft</span><br><button class="view" onclick="openProduct('Acrylic Board','https://picsum.photos/seed/acrylic/500/400','Rs 650 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/keychain/500/400" onclick="openProduct('Keychains','https://picsum.photos/seed/keychain/500/400','Rs 200 / pc')"><h3>Keychains ⭐</h3><p>Custom Keychain</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 250 / pc</span><br><span class="new">Rs 200 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Keychains','https://picsum.photos/seed/keychain/500/400','Rs 200 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/badge/500/400" onclick="openProduct('Badges','https://picsum.photos/seed/badge/500/400','Rs 120 / pc')"><h3>Badges ⭐</h3><p>Button / Metal Badge</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 150 / pc</span><br><span class="new">Rs 120 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Badges','https://picsum.photos/seed/badge/500/400','Rs 120 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/lanyard/500/400" onclick="openProduct('Lanyards','https://picsum.photos/seed/lanyard/500/400','Rs 160 / pc')"><h3>Lanyards ⭐</h3><p>Custom Lanyard</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 200 / pc</span><br><span class="new">Rs 160 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Lanyards','https://picsum.photos/seed/lanyard/500/400','Rs 160 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/flag/500/400" onclick="openProduct('Flags','https://picsum.photos/seed/flag/500/400','Rs 1,200 / pc')"><h3>Flags ⭐</h3><p>Custom Flag Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 1,500 / pc</span><br><span class="new">Rs 1,200 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Flags','https://picsum.photos/seed/flag/500/400','Rs 1,200 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/frame/500/400" onclick="openProduct('Photo Frames','https://picsum.photos/seed/frame/500/400','Rs 750 / pc')"><h3>Photo Frames ⭐</h3><p>Custom Photo Frame</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 900 / pc</span><br><span class="new">Rs 750 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Photo Frames','https://picsum.photos/seed/frame/500/400','Rs 750 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/canvas/500/400" onclick="openProduct('Canvas Print','https://picsum.photos/seed/canvas/500/400','Rs 1,700 / pc')"><h3>Canvas Print ⭐</h3><p>Canvas Wall Art</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 2,000 / pc</span><br><span class="new">Rs 1,700 / pc</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Canvas Print','https://picsum.photos/seed/canvas/500/400','Rs 1,700 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/album/500/400" onclick="openProduct('Album Printing','https://picsum.photos/seed/album/500/400','Rs 6,500')"><h3>Album Printing ⭐</h3><p>Wedding Album</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 8,000</span><br><span class="new">Rs 6,500</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Album Printing','https://picsum.photos/seed/album/500/400','Rs 6,500')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/invite/500/400" onclick="openProduct('Invitation Cards','https://picsum.photos/seed/invite/500/400','Rs 60 / pc')"><h3>Invitation Cards ⭐</h3><p>Birthday / Event</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 80 / pc</span><br><span class="new">Rs 60 / pc</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Invitation Cards','https://picsum.photos/seed/invite/500/400','Rs 60 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/thanks/500/400" onclick="openProduct('Thank You Cards','https://picsum.photos/seed/thanks/500/400','Rs 40 / pc')"><h3>Thank You Cards ⭐</h3><p>Greeting Cards</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 50 / pc</span><br><span class="new">Rs 40 / pc</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Thank You Cards','https://picsum.photos/seed/thanks/500/400','Rs 40 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/receipt/500/400" onclick="openProduct('Receipt Books','https://picsum.photos/seed/receipt/500/400','Rs 300 / book')"><h3>Receipt Books ⭐</h3><p>Custom Receipt Book</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 350 / book</span><br><span class="new">Rs 300 / book</span><br><span class="minqty">Min Qty: 5</span><br><button class="view" onclick="openProduct('Receipt Books','https://picsum.photos/seed/receipt/500/400','Rs 300 / book')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/folder/500/400" onclick="openProduct('File Folders','https://picsum.photos/seed/folder/500/400','Rs 160 / pc')"><h3>File Folders ⭐</h3><p>Company Folder</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 200 / pc</span><br><span class="new">Rs 160 / pc</span><br><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('File Folders','https://picsum.photos/seed/folder/500/400','Rs 160 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/notepad/500/400" onclick="openProduct('Notepads','https://picsum.photos/seed/notepad/500/400','Rs 200 / pc')"><h3>Notepads ⭐</h3><p>Custom Notepad</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 250 / pc</span><br><span class="new">Rs 200 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Notepads','https://picsum.photos/seed/notepad/500/400','Rs 200 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/book/500/400" onclick="openProduct('Book Printing','https://picsum.photos/seed/book/500/400','Rs 400 / book')"><h3>Book Printing ⭐</h3><p>Book / Magazine</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 500 / book</span><br><span class="new">Rs 400 / book</span><br><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Book Printing','https://picsum.photos/seed/book/500/400','Rs 400 / book')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/panaflex/500/400" onclick="openProduct('Panaflex Board','https://picsum.photos/seed/panaflex/500/400','Rs 280 / sqft')"><h3>Panaflex Board ⭐</h3><p>Shop Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 350 / sqft</span><br><span class="new">Rs 280 / sqft</span><br><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Panaflex Board','https://picsum.photos/seed/panaflex/500/400','Rs 280 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/carsticker/500/400" onclick="openProduct('Car Stickers','https://picsum.photos/seed/carsticker/500/400','Rs 1,200')"><h3>Car Stickers ⭐</h3><p>Car / Bike Stickers</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 1,500</span><br><span class="new">Rs 1,200</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Car Stickers','https://picsum.photos/seed/carsticker/500/400','Rs 1,200')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">10% OFF</span><img src="https://picsum.photos/seed/shutter/500/400" onclick="openProduct('Shutter Print','https://picsum.photos/seed/shutter/500/400','Rs 4,200')"><h3>Shop Shutter Print ⭐</h3><p>Shutter Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 5,000</span><br><span class="new">Rs 4,200</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Shutter Print','https://picsum.photos/seed/shutter/500/400','Rs 4,200')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/tent/500/400" onclick="openProduct('Tent Cards','https://picsum.photos/seed/tent/500/400','Rs 120 / pc')"><h3>Tent Cards ⭐</h3><p>Table Tent Card</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 150 / pc</span><br><span class="new">Rs 120 / pc</span><br><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Tent Cards','https://picsum.photos/seed/tent/500/400','Rs 120 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/kraft/500/400" onclick="openProduct('Kraft Bags','https://picsum.photos/seed/kraft/500/400','Rs 65 / pc')"><h3>Kraft Bags ⭐</h3><p>Kraft Paper Bags</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 80 / pc</span><br><span class="new">Rs 65 / pc</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Kraft Bags','https://picsum.photos/seed/kraft/500/400','Rs 65 / pc')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/vision/500/400" onclick="openProduct('One Way Vision','https://picsum.photos/seed/vision/500/400','Rs 200 / sqft')"><h3>One Way Vision ⭐</h3><p>Shop Glass Sticker</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 250 / sqft</span><br><span class="new">Rs 200 / sqft</span><br><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('One Way Vision','https://picsum.photos/seed/vision/500/400','Rs 200 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/led/500/400" onclick="openProduct('LED Board','https://picsum.photos/seed/led/500/400','Rs 1,200 / sqft')"><h3>LED Sign Board ⭐</h3><p>LED / Neon Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 1,500 / sqft</span><br><span class="new">Rs 1,200 / sqft</span><br><span class="minqty">Min Qty: 2 sqft</span><br><button class="view" onclick="openProduct('LED Board','https://picsum.photos/seed/led/500/400','Rs 1,200 / sqft')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/bunting/500/400" onclick="openProduct('Bunting','https://picsum.photos/seed/bunting/500/400','Rs 1,700')"><h3>Bunting ⭐</h3><p>Event Bunting</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="old">Rs 2,000</span><br><span class="new">Rs 1,700</span><br><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Bunting','https://picsum.photos/seed/bunting/500/400','Rs 1,700')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
+<div class="card"><span class="badge">NEW</span><img src="https://picsum.photos/seed/vcard2/500/400" onclick="openProduct('Premium Cards','https://picsum.photos/seed/vcard2/500/400','Rs 3,000 / 100')"><h3>Premium Cards ⭐</h3><p>Gold Foil / Spot UV</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="old">Rs 3,500 / 100</span><br><span class="new">Rs 3,000 / 100</span><br><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Premium Cards','https://picsum.photos/seed/vcard2/500/400','Rs 3,000 / 100')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
+
 </div>
 
-<div class="cats" id="cats"></div>
-<div class="grid" id="productGrid"></div>
-
-<div class="modal" id="productModal">
-  <div class="modal-box"><img src="" id="modalImage"><h2 id="modalTitle" style="margin:12px 0 5px"></h2><p id="modalDesc" style="color:#666;font-size:14px"></p><h3 id="modalPrice" style="color:#e60000;margin:10px 0"></h3>
-  <div class="qty-box"><button onclick="decreaseQty()">-</button><input type="number" id="qty" value="100"><button onclick="increaseQty()">+</button></div>
-  <button class="order-btn" onclick="orderNow()">Order Now via WhatsApp</button><button class="close-btn" onclick="closeModal()">Close</button></div>
-</div>
+<div class="modal" id="productModal"><div class="modal-box"><img src="" id="modalImage"><h2 id="modalTitle" style="margin:10px 0"></h2><h3 id="modalPrice" style="color:#e60000"></h3><button class="order-btn" onclick="orderNow()">Order Now via WhatsApp</button><button class="close-btn" onclick="closeModal()">Close</button></div></div>
 
 <script>
-const products = [
-{name:"Business Cards",cat:"marketing",desc:"7 Types - UV, Foil, Embossed",old:"Rs 2,000 / 100",new:"Rs 1,800 / 100",min:"Min Qty: 50",img:"business-card.png"},
-{name:"Flyers / Pamphlets",cat:"marketing",desc:"A5 / A4 - Gloss / Matte",old:"Rs 4,000 / 500",new:"Rs 3,500 / 500",min:"Min Qty: 100",img:"Flyer.png"},
-{name:"Brochures",cat:"marketing",desc:"Tri-Fold / Bi-Fold",old:"Rs 9,000 / 500",new:"Rs 8,000 / 500",min:"Min Qty: 100",img:"https://picsum.photos/seed/brochure/500/400"},
-{name:"Letterheads",cat:"office",desc:"100gsm Premium Paper",old:"Rs 2,800 / 100",new:"Rs 2,500 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/letterhead/500/400"},
-{name:"Envelopes",cat:"office",desc:"Custom Printed Envelopes",old:"Rs 1,800 / 100",new:"Rs 1,500 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/envelope/500/400"},
-{name:"Rubber Stamp",cat:"office",desc:"Self Ink / Wooden Stamp",old:"Rs 1,000",new:"Rs 800",min:"Min Qty: 1",img:"https://picsum.photos/seed/stamp/500/400"},
-{name:"Flex Banner",cat:"large",desc:"Panaflex - Any Size",old:"Rs 150 / sqft",new:"Rs 120 / sqft",min:"Min Qty: 10 sqft",img:"https://picsum.photos/seed/banner/500/400"},
-{name:"Stickers / Labels",cat:"large",desc:"Vinyl / Paper Stickers",old:"Rs 2,500 / 500",new:"Rs 2,000 / 500",min:"Min Qty: 100",img:"https://picsum.photos/seed/sticker/500/400"},
-{name:"Product Boxes",cat:"packaging",desc:"Custom Box Packaging",old:"Rs 30 / pc",new:"Rs 25 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/box/500/400"},
-{name:"Posters",cat:"marketing",desc:"A3 / A2 - Gloss",old:"Rs 350 / pc",new:"Rs 300 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/poster/500/400"},
-{name:"Bill Books",cat:"office",desc:"Invoice / Cash Memo",old:"Rs 450 / book",new:"Rs 400 / book",min:"Min Qty: 5",img:"https://picsum.photos/seed/bill/500/400"},
-{name:"Mugs Printing",cat:"apparel",desc:"Custom Photo Mug",old:"Rs 700 / pc",new:"Rs 600 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/mug/500/400"},
-{name:"T-Shirt Printing",cat:"apparel",desc:"Custom T-Shirt Print",old:"Rs 1,200 / pc",new:"Rs 999 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/tshirt/500/400"},
-{name:"Caps Printing",cat:"apparel",desc:"Custom Cap Print",old:"Rs 800 / pc",new:"Rs 650 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/cap/500/400"},
-{name:"Hoodies Printing",cat:"apparel",desc:"Custom Hoodie Print",old:"Rs 2,500 / pc",new:"Rs 2,200 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/hoodie/500/400"},
-{name:"Visiting Cards Premium",cat:"marketing",desc:"Gold Foil / Spot UV",old:"Rs 3,500 / 100",new:"Rs 3,000 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/vcard2/500/400"},
-{name:"ID Cards",cat:"office",desc:"PVC ID Card + Lanyard",old:"Rs 300
+let currentProduct="Business Cards";
+function openProduct(name,img,price){currentProduct=name;document.getElementById('productModal').classList.add('open');document.getElementById('modalTitle').innerText=name;document.getElementById('modalImage').src=img;document.getElementById('modalPrice').innerText=price;}
+function closeModal(){document.getElementById('productModal').classList.remove('open');}
+function orderNow(){let msg="Hello RAVI PRINTER, I want to order "+currentProduct;window.open("https://wa.me/923361465340?text="+encodeURIComponent(msg),'_blank');}
+function searchProduct(){let v=document.getElementById('searchInput').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(v)?'block':'none';});}
+</script>
+
+<footer><p>© 2024 RAVI PRINTER ISB. All Rights Reserved.</p><p>Developed by <a href="https://wa.me/923361465340">WhatsApp Support</a></p></footer>
+</body>
+</html>
