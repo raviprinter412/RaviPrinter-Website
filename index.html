@@ -61,3 +61,99 @@ footer{background:#0f0f0f;color:#fff;text-align:center;padding:25px 15px}footer 
   <div class="qty-box"><button onclick="decreaseQty()">-</button><input type="number" id="qty" value="100"><button onclick="increaseQty()">+</button></div>
   <button class="order-btn" onclick="orderNow()">Order Now via WhatsApp</button><button class="close-btn" onclick="closeModal()">Close</button></div>
 </div>
+
+<script>
+// ==== TUMHARE 50 PRODUCTS ====
+const products = [
+{name:"Business Cards",cat:"marketing",desc:"7 Types - UV, Foil, Embossed",old:"Rs 2,000 / 100",new:"Rs 1,800 / 100",min:"Min Qty: 50",img:"business-card.png"},
+{name:"Flyers / Pamphlets",cat:"marketing",desc:"A5 / A4 - Gloss / Matte",old:"Rs 4,000 / 500",new:"Rs 3,500 / 500",min:"Min Qty: 100",img:"https://picsum.photos/seed/flyer/500/400"},
+{name:"Brochures",cat:"marketing",desc:"Tri-Fold / Bi-Fold",old:"Rs 9,000 / 500",new:"Rs 8,000 / 500",min:"Min Qty: 100",img:"https://picsum.photos/seed/brochure/500/400"},
+{name:"Letterheads",cat:"office",desc:"100gsm Premium Paper",old:"Rs 2,800 / 100",new:"Rs 2,500 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/letterhead/500/400"},
+{name:"Envelopes",cat:"office",desc:"Custom Printed Envelopes",old:"Rs 1,800 / 100",new:"Rs 1,500 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/envelope/500/400"},
+{name:"Rubber Stamp",cat:"office",desc:"Self Ink / Wooden Stamp",old:"Rs 1,000",new:"Rs 800",min:"Min Qty: 1",img:"https://picsum.photos/seed/stamp/500/400"},
+{name:"Flex Banner",cat:"large",desc:"Panaflex - Any Size",old:"Rs 150 / sqft",new:"Rs 120 / sqft",min:"Min Qty: 10 sqft",img:"https://picsum.photos/seed/banner/500/400"},
+{name:"Stickers / Labels",cat:"large",desc:"Vinyl / Paper Stickers",old:"Rs 2,500 / 500",new:"Rs 2,000 / 500",min:"Min Qty: 100",img:"https://picsum.photos/seed/sticker/500/400"},
+{name:"Product Boxes",cat:"packaging",desc:"Custom Box Packaging",old:"Rs 30 / pc",new:"Rs 25 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/box/500/400"},
+{name:"Posters",cat:"marketing",desc:"A3 / A2 - Gloss",old:"Rs 350 / pc",new:"Rs 300 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/poster/500/400"},
+{name:"Bill Books",cat:"office",desc:"Invoice / Cash Memo",old:"Rs 450 / book",new:"Rs 400 / book",min:"Min Qty: 5",img:"https://picsum.photos/seed/bill/500/400"},
+{name:"Mugs Printing",cat:"apparel",desc:"Custom Photo Mug",old:"Rs 700 / pc",new:"Rs 600 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/mug/500/400"},
+{name:"T-Shirt Printing",cat:"apparel",desc:"Custom T-Shirt Print",old:"Rs 1,200 / pc",new:"Rs 999 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/tshirt/500/400"},
+{name:"Caps Printing",cat:"apparel",desc:"Custom Cap Print",old:"Rs 800 / pc",new:"Rs 650 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/cap/500/400"},
+{name:"Hoodies Printing",cat:"apparel",desc:"Custom Hoodie Print",old:"Rs 2,500 / pc",new:"Rs 2,200 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/hoodie/500/400"},
+{name:"Visiting Cards Premium",cat:"marketing",desc:"Gold Foil / Spot UV",old:"Rs 3,500 / 100",new:"Rs 3,000 / 100",min:"Min Qty: 100",img:"https://picsum.photos/seed/vcard2/500/400"},
+{name:"ID Cards",cat:"office",desc:"PVC ID Card + Lanyard",old:"Rs 300 / pc",new:"Rs 250 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/idcard/500/400"},
+{name:"Certificates",cat:"office",desc:"Premium Certificate Print",old:"Rs 200 / pc",new:"Rs 150 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/cert/500/400"},
+{name:"Wedding Cards",cat:"wedding",desc:"Luxury Wedding Invitation",old:"Rs 150 / pc",new:"Rs 120 / pc",min:"Min Qty: 50",img:"https://picsum.photos/seed/wedding/500/400"},
+{name:"Shadi Cards Urdu",cat:"wedding",desc:"Urdu / English Shadi Card",old:"Rs 100 / pc",new:"Rs 80 / pc",min:"Min Qty: 50",img:"https://picsum.photos/seed/shadi/500/400"},
+{name:"Menu Cards",cat:"marketing",desc:"Restaurant Menu Card",old:"Rs 500 / pc",new:"Rs 400 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/menu/500/400"},
+{name:"Tent Cards",cat:"marketing",desc:"Table Tent Card",old:"Rs 150 / pc",new:"Rs 120 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/tent/500/400"},
+{name:"Calendars",cat:"marketing",desc:"Wall / Desk Calendar",old:"Rs 500 / pc",new:"Rs 400 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/calendar/500/400"},
+{name:"Diaries / Notebooks",cat:"office",desc:"Custom Diary Print",old:"Rs 800 / pc",new:"Rs 650 / pc",min:"Min Qty: 10",img:"https://picsum.photos/seed/diary/500/400"},
+{name:"Shopping Bags",cat:"packaging",desc:"Paper / Cloth Bags",old:"Rs 120 / pc",new:"Rs 95 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/bag/500/400"},
+{name:"Paper Bags Kraft",cat:"packaging",desc:"Kraft Paper Bags",old:"Rs 80 / pc",new:"Rs 65 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/kraft/500/400"},
+{name:"Pizza Boxes",cat:"packaging",desc:"Custom Pizza Box",old:"Rs 60 / pc",new:"Rs 50 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/pizza/500/400"},
+{name:"Cake Boxes",cat:"packaging",desc:"Cake / Sweet Box",old:"Rs 50 / pc",new:"Rs 40 / pc",min:"Min Qty: 100",img:"https://picsum.photos/seed/cakebox/500/400"},
+{name:"Standee",cat:"large",desc:"Rollup / X-Standee",old:"Rs 3,500",new:"Rs 2,999",min:"Min Qty: 1",img:"https://picsum.photos/seed/standee/500/400"},
+{name:"Vinyl Banner",cat:"large",desc:"Outdoor Vinyl Banner",old:"Rs 180 / sqft",new:"Rs 150 / sqft",min:"Min Qty: 10 sqft",img:"https://picsum.photos/seed/vinyl/500/400"},
+{name:"One Way Vision",cat:"large",desc:"Shop Glass Sticker",old:"Rs 250 / sqft",new:"Rs 200 / sqft",min:"Min Qty: 10 sqft",img:"https://picsum.photos/seed/vision/500/400"},
+{name:"Acrylic Sign Board",cat:"large",desc:"3D Acrylic Board",old:"Rs 800 / sqft",new:"Rs 650 / sqft",min:"Min Qty: 2 sqft",img:"https://picsum.photos/seed/acrylic/500/400"},
+{name:"LED Sign Board",cat:"large",desc:"LED / Neon Board",old:"Rs 1,500 / sqft",new:"Rs 1,200 / sqft",min:"Min Qty: 2 sqft",img:"https://picsum.photos/seed/led/500/400"},
+{name:"Keychains",cat:"apparel",desc:"Custom Keychain",old:"Rs 250 / pc",new:"Rs 200 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/keychain/500/400"},
+{name:"Badges",cat:"apparel",desc:"Button / Metal Badge",old:"Rs 150 / pc",new:"Rs 120 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/badge/500/400"},
+{name:"Lanyards",cat:"apparel",desc:"Custom Lanyard Print",old:"Rs 200 / pc",new:"Rs 160 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/lanyard/500/400"},
+{name:"Flags",cat:"large",desc:"Custom Flag Print",old:"Rs 1,500 / pc",new:"Rs 1,200 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/flag/500/400"},
+{name:"Bunting / Pennants",cat:"large",desc:"Event Bunting",old:"Rs 2,000",new:"Rs 1,700",min:"Min Qty: 1",img:"https://picsum.photos/seed/bunting/500/400"},
+{name:"Photo Frames",cat:"wedding",desc:"Custom Photo Frame",old:"Rs 900 / pc",new:"Rs 750 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/frame/500/400"},
+{name:"Canvas Print",cat:"wedding",desc:"Canvas Wall Art",old:"Rs 2,000 / pc",new:"Rs 1,700 / pc",min:"Min Qty: 1",img:"https://picsum.photos/seed/canvas/500/400"},
+{name:"Album Printing",cat:"wedding",desc:"Wedding Album",old:"Rs 8,000",new:"Rs 6,500",min:"Min Qty: 1",img:"https://picsum.photos/seed/album/500/400"},
+{name:"Invitation Cards",cat:"wedding",desc:"Birthday / Event Invite",old:"Rs 80 / pc",new:"Rs 60 / pc",min:"Min Qty: 50",img:"https://picsum.photos/seed/invite/500/400"},
+{name:"Thank You Cards",cat:"wedding",desc:"Thank You / Greeting",old:"Rs 50 / pc",new:"Rs 40 / pc",min:"Min Qty: 50",img:"https://picsum.photos/seed/thanks/500/400"},
+{name:"Receipt Books",cat:"office",desc:"Custom Receipt Book",old:"Rs 350 / book",new:"Rs 300 / book",min:"Min Qty: 5",img:"https://picsum.photos/seed/receipt/500/400"},
+{name:"File Folders",cat:"office",desc:"Company File Folder",old:"Rs 200 / pc",new:"Rs 160 / pc",min:"Min Qty: 50",img:"https://picsum.photos/seed/folder/500/400"},
+{name:"Notepads",cat:"office",desc:"Custom Notepad",old:"Rs 250 / pc",new:"Rs 200 / pc",min:"Min Qty: 20",img:"https://picsum.photos/seed/notepad/500/400"},
+{name:"Book Printing",cat:"office",desc:"Book / Magazine Print",old:"Rs 500 / book",new:"Rs 400 / book",min:"Min Qty: 10",img:"https://picsum.photos/seed/book/500/400"},
+{name:"Panaflex Board",cat:"large",desc:"Shop Panaflex Board",old:"Rs 350 / sqft",new:"Rs 280 / sqft",min:"Min Qty: 10 sqft",img:"https://picsum.photos/seed/panaflex/500/400"},
+{name:"Car Stickers",cat:"large",desc:"Car / Bike Stickers",old:"Rs 1,500",new:"Rs 1,200",min:"Min Qty: 1",img:"https://picsum.photos/seed/carsticker/500/400"},
+{name:"Shop Shutter Print",cat:"large",desc:"Shutter Painting / Print",old:"Rs 5,000",new:"Rs 4,200",min:"Min Qty: 1",img:"https://picsum.photos/seed/shutter/500/400"},
+];
+
+let currentCat='all', cart=0, currentProduct=products[0];
+const cats=[['all','All'],['marketing','Marketing'],['office','Office'],['large','Large Format'],['packaging','Packaging'],['apparel','Apparel'],['wedding','Wedding']];
+
+function renderCats(){
+  document.getElementById('cats').innerHTML=cats.map(c=>`<button class="${currentCat===c[0]?'active':''}" onclick="setCat('${c[0]}')">${c[1]}</button>`).join('');
+}
+function setCat(c){currentCat=c;render();}
+function render(){
+  renderCats();
+  let q=(document.getElementById('searchInput').value||'').toLowerCase();
+  let list=products.filter(p=>(currentCat==='all'||p.cat===currentCat)&&p.name.toLowerCase().includes(q));
+  document.getElementById('productGrid').innerHTML=list.map((p,i)=>`
+  <div class="card">
+    <span class="badge">10% OFF</span>
+    <img src="${p.img}" onclick="openProduct(${products.indexOf(p)})">
+    <h3>${p.name} ⭐</h3><p>${p.desc}</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div>
+    <span class="old">${p.old}</span><br><span class="new">${p.new}</span><br><span class="minqty">${p.min}</span><br>
+    <button class="view" onclick="openProduct(${products.indexOf(p)})">View Types →</button>
+    <button class="add-cart" onclick="quickAdd()">+ Add To Cart</button>
+  </div>`).join('');
+}
+function openProduct(i){
+  currentProduct=products[i];
+  document.getElementById('productModal').classList.add('open');
+  document.getElementById('modalTitle').innerText=currentProduct.name;
+  document.getElementById('modalImage').src=currentProduct.img;
+  document.getElementById('modalDesc').innerText=currentProduct.desc;
+  document.getElementById('modalPrice').innerText=currentProduct.new;
+}
+function closeModal(){document.getElementById('productModal').classList.remove('open');}
+function quickAdd(){cart++;document.getElementById('cartCount').innerText=cart;alert('Added to Cart!');}
+function increaseQty(){let q=document.getElementById('qty');q.value=parseInt(q.value)+1;}
+function decreaseQty(){let q=document.getElementById('qty');if(q.value>1)q.value=parseInt(q.value)-1;}
+function orderNow(){let qty=document.getElementById('qty').value;let msg="Hello RAVI PRINTER, I want to order "+qty+" pcs of "+currentProduct.name;window.open("https://wa.me/923361465340?text="+encodeURIComponent(msg),'_blank');}
+render();
+</script>
+
+<footer><p>© 2024 RAVI PRINTER ISB. All Rights Reserved.</p><p>Developed by <a href="https://wa.me/923361465340">WhatsApp Support</a></p></footer>
+</body>
+</html>
