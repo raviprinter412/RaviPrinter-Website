@@ -1,178 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAVI PRINTER ISB - Premium Printing</title>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAVI PRINTER ISB - All Products</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f8f8f8}
-header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100}
-.logo-area{display:flex;align-items:center;gap:10px}
-.logo-area img{height:48px;border-radius:8px;border:2px solid #ffcc00;background:#fff;padding:2px}
-.logo-area h1{font-size:20px}.logo-area h1 span{color:#ffcc00}.logo-area small{font-size:11px;color:#aaa}
-nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
-.wa-btn{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}
-.cart-btn{background:#fff;color:#111;border:none;padding:8px 14px;border-radius:20px;font-weight:bold}
-.banner{position:relative;width:100%;height:300px;overflow:hidden;background:#111}
-.slide{position:absolute;top:0;left:0;width:100%;height:100%;opacity:0;transition:opacity 0.8s}
-.slide.active{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover}
-.slide-text{position:absolute;bottom:0;left:0;width:100%;padding:25px 20px;background:linear-gradient(transparent,rgba(0,0,0,0.85));color:#fff}
-.slide-text h2{font-size:26px}.slide-text h2 span{color:#ffcc00}
-.slide-text p{font-size:14px;color:#ddd;margin:6px 0 10px}
-.slide-text a{background:#ffcc00;color:#111;padding:8px 16px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px;display:inline-block}
-.banner-count{position:absolute;top:10px;right:12px;background:rgba(0,0,0,0.6);color:#fff;padding:5px 10px;border-radius:15px;font-size:12px;z-index:10}
-.hero{background:#111;color:#fff;text-align:center;padding:25px 15px}.hero h2{font-size:24px}.hero h2 span{color:#ffcc00}.hero p{margin:10px 0;color:#ccc}
-.hero input{width:90%;max-width:500px;padding:12px;border-radius:25px;border:none;outline:none;text-align:center}
-.grid{max-width:1100px;margin:15px auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:15px;padding:0 15px 30px}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);text-align:center;padding-bottom:12px;position:relative}
-.card img{width:100%;height:160px;object-fit:cover;background:#eee}
-.badge{position:absolute;top:8px;left:8px;background:#e60000;color:#fff;padding:4px 8px;border-radius:10px;font-size:11px;font-weight:bold}
-.card h3{font-size:15px;margin:10px 5px 3px}.card p{font-size:12px;color:#888}.stars{color:#ffaa00;font-size:12px;margin:4px 0}
-.minqty{font-size:11px;background:#fff3cd;padding:3px 8px;border-radius:10px;display:inline-block;margin-top:5px}
-.card button{border:none;padding:8px 12px;border-radius:20px;cursor:pointer;margin-top:8px;width:85%;font-size:13px}
-.view{background:#ffcc00;color:#111;font-weight:bold}.add-cart{background:#fff;color:#111;border:1.5px solid #111}
-.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:center;padding:15px}
-.modal.open{display:flex}.modal-box{background:#fff;width:100%;max-width:480px;border-radius:20px;padding:20px;text-align:center}
-.modal-box img{width:100%;height:220px;object-fit:cover;border-radius:12px}
-.order-btn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer;margin-top:10px}
-.close-btn{background:#eee;border:none;width:100%;padding:10px;border-radius:20px;margin-top:8px;cursor:pointer}
-footer{background:#0f0f0f;color:#fff;text-align:center;padding:25px 15px}footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
-</style>
-</head>
-<body>
-
-<header>
-<div class="logo-area"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div>
-<nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-<div><button class="cart-btn">🛒 Cart 0</button> <a class="wa-btn" href="https://wa.me/923361465340">WhatsApp</a></div>
-</header>
-
-<div class="banner" id="banner">
-<div class="banner-count" id="bannerCount">1 / 50</div>
-<div class="slide active"><img src="BusinessCards.png"><div class="slide-text"><h2>Premium <span>Business Cards</span></h2><p>UV, Foil, Embossed - Apni Pehchan Banayen</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Flyers.png"><div class="slide-text"><h2>Flyers & <span>Pamphlets</span></h2><p>A5 / A4 - Gloss / Matte - Fast Delivery</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Brochures.png"><div class="slide-text"><h2>Brochures <span>Tri-Fold / Bi-Fold</span></h2><p>Premium Brochure Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Letterheads.png"><div class="slide-text"><h2>Letterheads <span>Premium Paper</span></h2><p>100gsm Premium Paper</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Envelopes.png"><div class="slide-text"><h2>Envelopes <span>Custom Printed</span></h2><p>Apne Naam / Logo Ke Sath</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="RubberStamp.png"><div class="slide-text"><h2>Rubber Stamp <span>Self Ink</span></h2><p>Self Ink / Wooden Stamp</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="FlexBanner.png"><div class="slide-text"><h2>Flex Banner <span>Any Size</span></h2><p>Panaflex - Shop Board - Outdoor</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Stickers.png"><div class="slide-text"><h2>Stickers / <span>Labels</span></h2><p>Vinyl / Paper - Any Shape</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="ProductBoxes.png"><div class="slide-text"><h2>Product Boxes <span>Custom Packaging</span></h2><p>Apni Packaging Ko Premium Banayen</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Posters.png"><div class="slide-text"><h2>Posters <span>A3 / A2</span></h2><p>Gloss Poster Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="BillBooks.png"><div class="slide-text"><h2>Bill Books <span>Invoice</span></h2><p>Invoice / Cash Memo / Bill Book</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Mugs.png"><div class="slide-text"><h2>Mugs <span>Photo Mug</span></h2><p>Custom Photo Mug Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="T-Shirt.png"><div class="slide-text"><h2>T-Shirt <span>Custom Print</span></h2><p>Apni Design Wali T-Shirt</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Caps.png"><div class="slide-text"><h2>Caps <span>Custom Print</span></h2><p>Custom Cap Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Hoodies.png"><div class="slide-text"><h2>Hoodies <span>Custom Print</span></h2><p>Custom Hoodie Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="IDCards.png"><div class="slide-text"><h2>ID Cards <span>PVC + Lanyard</span></h2><p>PVC ID Card Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Certificates.png"><div class="slide-text"><h2>Certificates <span>Premium</span></h2><p>Premium Certificate Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="WeddingCards.png"><div class="slide-text"><h2>Wedding Cards <span>Luxury</span></h2><p>Luxury Invitation Cards</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="ShadiCards.png"><div class="slide-text"><h2>Shadi Cards <span>Urdu / English</span></h2><p>Urdu / English Shadi Cards</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="MenuCards.png"><div class="slide-text"><h2>Menu Cards <span>Restaurant</span></h2><p>Restaurant Menu Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Calendars.png"><div class="slide-text"><h2>Calendars <span>Wall / Desk</span></h2><p>Wall / Desk Calendar</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Diaries.png"><div class="slide-text"><h2>Diaries <span>Custom</span></h2><p>Custom Diary Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="ShoppingBags.png"><div class="slide-text"><h2>Shopping Bags <span>Paper / Cloth</span></h2><p>Paper / Cloth Shopping Bags</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="PizzaBoxes.png"><div class="slide-text"><h2>Pizza Boxes <span>Custom</span></h2><p>Custom Pizza Box Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="CakeBoxes.png"><div class="slide-text"><h2>Cake Boxes <span>Sweet Box</span></h2><p>Cake / Sweet Box Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Standee.png"><div class="slide-text"><h2>Standee <span>Rollup / X-Standee</span></h2><p>Rollup / X-Standee</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="VinylBanner.png"><div class="slide-text"><h2>Vinyl Banner <span>Outdoor</span></h2><p>Outdoor Vinyl Banner</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="AcrylicBoard.png"><div class="slide-text"><h2>Acrylic Board <span>3D</span></h2><p>3D Acrylic Sign Board</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Keychains.png"><div class="slide-text"><h2>Keychains <span>Custom</span></h2><p>Custom Keychain Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Badges.png"><div class="slide-text"><h2>Badges <span>Button / Metal</span></h2><p>Button / Metal Badge</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Lanyards.png"><div class="slide-text"><h2>Lanyards <span>Custom</span></h2><p>Custom Lanyard Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Flags.png"><div class="slide-text"><h2>Flags <span>Custom Print</span></h2><p>Custom Flag Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="PhotoFrames.png"><div class="slide-text"><h2>Photo Frames <span>Custom</span></h2><p>Custom Photo Frame</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="CanvasPrint.png"><div class="slide-text"><h2>Canvas Print <span>Wall Art</span></h2><p>Canvas Wall Art Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="AlbumPrinting.png"><div class="slide-text"><h2>Album Printing <span>Wedding Album</span></h2><p>Wedding Album Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="InvitationCards.png"><div class="slide-text"><h2>Invitation Cards <span>Birthday / Event</span></h2><p>Birthday / Event Invitation</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="ThankYouCards.png"><div class="slide-text"><h2>Thank You Cards <span>Greeting</span></h2><p>Greeting / Thank You Cards</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="ReceiptBooks.png"><div class="slide-text"><h2>Receipt Books <span>Custom</span></h2><p>Custom Receipt Book</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="FileFolders.png"><div class="slide-text"><h2>File Folders <span>Company</span></h2><p>Company File Folder</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Notepads.png"><div class="slide-text"><h2>Notepads <span>Custom</span></h2><p>Custom Notepad Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="BookPrinting.png"><div class="slide-text"><h2>Book Printing <span>Magazine</span></h2><p>Book / Magazine Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="PanaflexBoard.png"><div class="slide-text"><h2>Panaflex Board <span>Shop Board</span></h2><p>Shop Panaflex Board</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="CarStickers.png"><div class="slide-text"><h2>Car Stickers <span>Car / Bike</span></h2><p>Car / Bike Stickers</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="RollingShutter.png"><div class="slide-text"><h2>Rolling Shutter <span>Print</span></h2><p>Shop Shutter Print</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="TentCards.png"><div class="slide-text"><h2>Tent Cards <span>Table</span></h2><p>Table Tent Card</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="KraftBags.png"><div class="slide-text"><h2>Kraft Bags <span>Paper Bags</span></h2><p>Kraft Paper Bags</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="OneWayVision.png"><div class="slide-text"><h2>One Way Vision <span>Glass Sticker</span></h2><p>Shop Glass Sticker</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="LEDBoard.png"><div class="slide-text"><h2>LED Board <span>Neon</span></h2><p>LED / Neon Sign Board</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="Bunting.png"><div class="slide-text"><h2>Bunting <span>Event</span></h2><p>Event Bunting Printing</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
-<div class="slide"><img src="PremiumCards.png"><div class="slide-text"><h2>Premium Cards <span>Gold Foil</span></h2><p>Gold Foil / Spot UV Premium Cards</p><a href="https://wa.me/923361465340">Order Now →</a></div></div>
+body{font-family:Arial;margin:0;background:#f5f5f5;text-align:center}
+.top{background:#0b3d91;color:white;padding:25px}
+.top h1{margin:5px}
+.banner{width:100%;max-width:700px;border-radius:12px;margin:10px}
+.cats{padding:10px}
+.cats button{padding:10px 14px;margin:4px;border:none;border-radius:20px;background:#0b3d91;color:white;font-weight:bold;cursor:pointer}
+.cats button.active{background:#ff6600}
+.grid{display:flex;flex-wrap:wrap;justify-content:center}
+.box{background:white;width:160px;margin:8px;border-radius:12px;padding:10px;box-shadow:0 2px 8px #ddd}
+.box img{width:100%;height:110px;object-fit:cover;border-radius:10px}
+.box h3{font-size:15px;margin:8px 0 4px}
+.box p{font-size:12px;color:#666;margin:0}
+.btn{display:block;background:#25D366;color:white;padding:9px;margin-top:8px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:bold}
+.back{background:#333;color:white;padding:12px;margin:15px;border-radius:10px;display:block;text-decoration:none}
+</style></head><body>
+<div class="top"><h1>RAVI PRINTER ISB</h1><p>Premium Printing - All Products | Islamabad</p><p>📞 0336-1465340</p></div>
+<img class="banner" src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=800">
+<div class="cats">
+<button onclick="filterCat('all',this)" class="active">All Products</button>
+<button onclick="filterCat('mug',this)">Mugs</button>
+<button onclick="filterCat('card',this)">Business Cards</button>
+<button onclick="filterCat('wedding',this)">Wedding Cards</button>
+<button onclick="filterCat('letter',this)">Letterheads</button>
+<button onclick="filterCat('bill',this)">Bill Books</button>
+<button onclick="filterCat('flyer',this)">Flyers</button>
+<button onclick="filterCat('envelope',this)">Envelopes</button>
+<button onclick="filterCat('stamp',this)">Stamps</button>
+<button onclick="filterCat('key',this)">Key Chains</button>
+<button onclick="filterCat('shirt',this)">T-Shirts</button>
+<button onclick="filterCat('banner',this)">Banners</button>
+<button onclick="filterCat('print',this)">Printing</button>
+<button onclick="filterCat('extra',this)">Poster / Other</button>
 </div>
-
-<div class="hero"><h2>Premium Printing <span>Delivered Fast</span></h2><p>50+ Products - Business Cards, Flyers, Banners, Stamps & More</p><input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProduct()"></div>
-
-<div class="grid" id="productGrid">
-
-<div class="card"><span class="badge">BEST</span><img src="BusinessCards.png" onclick="openProduct('Business Cards','BusinessCards.png')"><h3>Business Cards ⭐</h3><p>7 Types - UV, Foil, Embossed</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Business Cards','BusinessCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">HOT</span><img src="Flyers.png" onclick="openProduct('Flyers','Flyers.png')"><h3>Flyers / Pamphlets ⭐</h3><p>A5 / A4 - Gloss / Matte</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Flyers','Flyers.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Brochures.png" onclick="openProduct('Brochures','Brochures.png')"><h3>Brochures ⭐</h3><p>Tri-Fold / Bi-Fold</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Brochures','Brochures.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Letterheads.png" onclick="openProduct('Letterheads','Letterheads.png')"><h3>Letterheads ⭐</h3><p>100gsm Premium Paper</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Letterheads','Letterheads.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Envelopes.png" onclick="openProduct('Envelopes','Envelopes.png')"><h3>Envelopes ⭐</h3><p>Custom Printed</p><div class="stars">⭐⭐⭐⭐⭐ (4.7)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Envelopes','Envelopes.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">BEST</span><img src="RubberStamp.png" onclick="openProduct('Rubber Stamp','RubberStamp.png')"><h3>Rubber Stamp ⭐</h3><p>Self Ink / Wooden</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Rubber Stamp','RubberStamp.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">HOT</span><img src="FlexBanner.png" onclick="openProduct('Flex Banner','FlexBanner.png')"><h3>Flex Banner ⭐</h3><p>Panaflex - Any Size</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Flex Banner','FlexBanner.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Stickers.png" onclick="openProduct('Stickers','Stickers.png')"><h3>Stickers / Labels ⭐</h3><p>Vinyl / Paper</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Stickers','Stickers.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="ProductBoxes.png" onclick="openProduct('Product Boxes','ProductBoxes.png')"><h3>Product Boxes ⭐</h3><p>Custom Packaging</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Product Boxes','ProductBoxes.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Posters.png" onclick="openProduct('Posters','Posters.png')"><h3>Posters ⭐</h3><p>A3 / A2 - Gloss</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Posters','Posters.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="BillBooks.png" onclick="openProduct('Bill Books','BillBooks.png')"><h3>Bill Books ⭐</h3><p>Invoice / Cash Memo</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 5</span><br><button class="view" onclick="openProduct('Bill Books','BillBooks.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Mugs.png" onclick="openProduct('Mugs','Mugs.png')"><h3>Mugs Printing ⭐</h3><p>Custom Photo Mug</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Mugs','Mugs.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="T-Shirt.png" onclick="openProduct('T-Shirt','T-Shirt.png')"><h3>T-Shirt Printing ⭐</h3><p>Custom T-Shirt Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('T-Shirt','T-Shirt.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Caps.png" onclick="openProduct('Caps','Caps.png')"><h3>Caps Printing ⭐</h3><p>Custom Cap Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Caps','Caps.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Hoodies.png" onclick="openProduct('Hoodies','Hoodies.png')"><h3>Hoodies ⭐</h3><p>Custom Hoodie Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Hoodies','Hoodies.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="IDCards.png" onclick="openProduct('ID Cards','IDCards.png')"><h3>ID Cards ⭐</h3><p>PVC ID + Lanyard</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('ID Cards','IDCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Certificates.png" onclick="openProduct('Certificates','Certificates.png')"><h3>Certificates ⭐</h3><p>Premium Certificate</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Certificates','Certificates.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="WeddingCards.png" onclick="openProduct('Wedding Cards','WeddingCards.png')"><h3>Wedding Cards ⭐</h3><p>Luxury Invitation</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Wedding Cards','WeddingCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="ShadiCards.png" onclick="openProduct('Shadi Cards','ShadiCards.png')"><h3>Shadi Cards Urdu ⭐</h3><p>Urdu / English</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Shadi Cards','ShadiCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="MenuCards.png" onclick="openProduct('Menu Cards','MenuCards.png')"><h3>Menu Cards ⭐</h3><p>Restaurant Menu</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Menu Cards','MenuCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Calendars.png" onclick="openProduct('Calendars','Calendars.png')"><h3>Calendars ⭐</h3><p>Wall / Desk Calendar</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Calendars','Calendars.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Diaries.png" onclick="openProduct('Diaries','Diaries.png')"><h3>Diaries ⭐</h3><p>Custom Diary Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Diaries','Diaries.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="ShoppingBags.png" onclick="openProduct('Shopping Bags','ShoppingBags.png')"><h3>Shopping Bags ⭐</h3><p>Paper / Cloth Bags</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Shopping Bags','ShoppingBags.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="PizzaBoxes.png" onclick="openProduct('Pizza Boxes','PizzaBoxes.png')"><h3>Pizza Boxes ⭐</h3><p>Custom Pizza Box</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Pizza Boxes','PizzaBoxes.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="CakeBoxes.png" onclick="openProduct('Cake Boxes','CakeBoxes.png')"><h3>Cake Boxes ⭐</h3><p>Cake / Sweet Box</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Cake Boxes','CakeBoxes.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">BEST</span><img src="Standee.png" onclick="openProduct('Standee','Standee.png')"><h3>Standee ⭐</h3><p>Rollup / X-Standee</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Standee','Standee.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="VinylBanner.png" onclick="openProduct('Vinyl Banner','VinylBanner.png')"><h3>Vinyl Banner ⭐</h3><p>Outdoor Banner</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Vinyl Banner','VinylBanner.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="AcrylicBoard.png" onclick="openProduct('Acrylic Board','AcrylicBoard.png')"><h3>Acrylic Sign Board ⭐</h3><p>3D Acrylic Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 2 sqft</span><br><button class="view" onclick="openProduct('Acrylic Board','AcrylicBoard.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Keychains.png" onclick="openProduct('Keychains','Keychains.png')"><h3>Keychains ⭐</h3><p>Custom Keychain</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Keychains','Keychains.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Badges.png" onclick="openProduct('Badges','Badges.png')"><h3>Badges ⭐</h3><p>Button / Metal Badge</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Badges','Badges.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Lanyards.png" onclick="openProduct('Lanyards','Lanyards.png')"><h3>Lanyards ⭐</h3><p>Custom Lanyard</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Lanyards','Lanyards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Flags.png" onclick="openProduct('Flags','Flags.png')"><h3>Flags ⭐</h3><p>Custom Flag Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Flags','Flags.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="PhotoFrames.png" onclick="openProduct('Photo Frames','PhotoFrames.png')"><h3>Photo Frames ⭐</h3><p>Custom Photo Frame</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Photo Frames','PhotoFrames.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="CanvasPrint.png" onclick="openProduct('Canvas Print','CanvasPrint.png')"><h3>Canvas Print ⭐</h3><p>Canvas Wall Art</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Canvas Print','CanvasPrint.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="AlbumPrinting.png" onclick="openProduct('Album Printing','AlbumPrinting.png')"><h3>Album Printing ⭐</h3><p>Wedding Album</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Album Printing','AlbumPrinting.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="InvitationCards.png" onclick="openProduct('Invitation Cards','InvitationCards.png')"><h3>Invitation Cards ⭐</h3><p>Birthday / Event</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Invitation Cards','InvitationCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="ThankYouCards.png" onclick="openProduct('Thank You Cards','ThankYouCards.png')"><h3>Thank You Cards ⭐</h3><p>Greeting Cards</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('Thank You Cards','ThankYouCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="ReceiptBooks.png" onclick="openProduct('Receipt Books','ReceiptBooks.png')"><h3>Receipt Books ⭐</h3><p>Custom Receipt Book</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 5</span><br><button class="view" onclick="openProduct('Receipt Books','ReceiptBooks.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="FileFolders.png" onclick="openProduct('File Folders','FileFolders.png')"><h3>File Folders ⭐</h3><p>Company Folder</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 50</span><br><button class="view" onclick="openProduct('File Folders','FileFolders.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Notepads.png" onclick="openProduct('Notepads','Notepads.png')"><h3>Notepads ⭐</h3><p>Custom Notepad</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Notepads','Notepads.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="BookPrinting.png" onclick="openProduct('Book Printing','BookPrinting.png')"><h3>Book Printing ⭐</h3><p>Book / Magazine</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10</span><br><button class="view" onclick="openProduct('Book Printing','BookPrinting.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="PanaflexBoard.png" onclick="openProduct('Panaflex Board','PanaflexBoard.png')"><h3>Panaflex Board ⭐</h3><p>Shop Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('Panaflex Board','PanaflexBoard.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="CarStickers.png" onclick="openProduct('Car Stickers','CarStickers.png')"><h3>Car Stickers ⭐</h3><p>Car / Bike Stickers</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Car Stickers','CarStickers.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="RollingShutter.png" onclick="openProduct('Rolling Shutter','RollingShutter.png')"><h3>Rolling Shutter Print ⭐</h3><p>Shutter Print</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Rolling Shutter','RollingShutter.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="TentCards.png" onclick="openProduct('Tent Cards','TentCards.png')"><h3>Tent Cards ⭐</h3><p>Table Tent Card</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 20</span><br><button class="view" onclick="openProduct('Tent Cards','TentCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="KraftBags.png" onclick="openProduct('Kraft Bags','KraftBags.png')"><h3>Kraft Bags ⭐</h3><p>Kraft Paper Bags</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Kraft Bags','KraftBags.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="OneWayVision.png" onclick="openProduct('One Way Vision','OneWayVision.png')"><h3>One Way Vision ⭐</h3><p>Shop Glass Sticker</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 10 sqft</span><br><button class="view" onclick="openProduct('One Way Vision','OneWayVision.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="LEDBoard.png" onclick="openProduct('LED Board','LEDBoard.png')"><h3>LED Sign Board ⭐</h3><p>LED / Neon Board</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 2 sqft</span><br><button class="view" onclick="openProduct('LED Board','LEDBoard.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="Bunting.png" onclick="openProduct('Bunting','Bunting.png')"><h3>Bunting ⭐</h3><p>Event Bunting</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><span class="minqty">Min Qty: 1</span><br><button class="view" onclick="openProduct('Bunting','Bunting.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-<div class="card"><span class="badge">NEW</span><img src="PremiumCards.png" onclick="openProduct('Premium Cards','PremiumCards.png')"><h3>Premium Cards ⭐</h3><p>Gold Foil / Spot UV</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><span class="minqty">Min Qty: 100</span><br><button class="view" onclick="openProduct('Premium Cards','PremiumCards.png')">View Types →</button><button class="add-cart">+ Add To Cart</button></div>
-
-</div>
-
-<div class="modal" id="productModal"><div class="modal-box"><img src="" id="modalImage"><h2 id="modalTitle" style="margin:10px 0"></h2><p style="color:#666;font-size:14px">WhatsApp pe order karein, price wahan bata di jayegi.</p><button class="order-btn" onclick="orderNow()">Order Now via WhatsApp</button><button class="close-btn" onclick="closeModal()">Close</button></div></div>
-
+<div class="grid" id="grid"></div>
+<a class="back" href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">WhatsApp Pe Order Karein - 0336-1465340</a>
 <script>
-let currentProduct="Business Cards";
-let currentSlide=0;
-function openProduct(name,img){currentProduct=name;document.getElementById('productModal').classList.add('open');document.getElementById('modalTitle').innerText=name;document.getElementById('modalImage').src=img;}
-function closeModal(){document.getElementById('productModal').classList.remove('open');}
-function orderNow(){let msg="Hello RAVI PRINTER, I want to order "+currentProduct;window.open("https://wa.me/923361465340?text="+encodeURIComponent(msg),'_blank');}
-function searchProduct(){let v=document.getElementById('searchInput').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(v)?'block':'none';});}
-function showSlide(n){let slides=document.querySelectorAll('.slide');slides.forEach(s=>s.classList.remove('active'));slides[n].classList.add('active');document.getElementById('bannerCount').innerText=(n+1)+" / "+slides.length;currentSlide=n;}
-setInterval(()=>{let total=document.querySelectorAll('.slide').length;let next=(currentSlide+1)%total;showSlide(next);},3000);
-</script>
-
-<footer><p>© 2024 RAVI PRINTER ISB. All Rights Reserved.</p><p>Developed by <a href="https://wa.me/923361465340">WhatsApp Support</a></p></footer>
-</body>
-                                                                                                                                                                                                  </html>
+const P=[
+// MUGS - Yahan jitni marzi add kar do, koi limit nahi
+['mug','White Mug','Photo Wala Classic Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
+['mug','Magic Mug','Garam Hone Pe Photo Aayegi','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=400'],
+['mug','Patch Mug','White Patch Mug','https://images.unsplash.com/photo-1572119865084-43c285814d63?w=400'],
+['mug','Gold Mug','Golden Premium Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
+['mug','Silver Mug','Silver Premium Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
+['mug','Color Mug','Red Blue Pink Yellow Green etc','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=400'],
+// BUSINESS CARDS
+['card','Standard Card','400 GSM Business Card','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+['card','Premium Matte Card','Soft Touch Matte','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+['card','Glossy Card','Shine Wala Card','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+['card','Spot UV Card','Premium Spot UV','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+// WEDDING CARDS
+['wedding','Single Page Card','Wedding Single Page','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
+['wedding','Double Page Card','Wedding Double Page','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
+['wedding','Golden Card','Golden Wedding Card','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
+['wedding','Premium Card','Premium Wedding Card','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
+// LETTERHEADS
+['letter','Single Color Letterhead','1 Color Letterhead','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['letter','Full Color Letterhead','Full Color Letterhead','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['letter','Premium Letterhead','100 GSM Premium','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+// BILL BOOKS
+['bill','Single Bill Book','Single Copy Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
+['bill','2 Copy Bill Book','Duplicate Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
+['bill','3 Copy Bill Book','Triplicate Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
+// FLYERS
+['flyer','A5 Flyer','A5 Size Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['flyer','A4 Flyer','A4 Size Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['flyer','Single Side Flyer','1 Side Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['flyer','Double Side Flyer','2 Side Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+// ENVELOPES
+['envelope','Simple Envelope','Simple Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['envelope','Window Envelope','Window Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['envelope','Premium Envelope','Premium Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+// STAMPS
+['stamp','Round Stamp','Gol Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['stamp','Rectangle Stamp','Chokor Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['stamp','Self Ink Stamp','Self Ink Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['stamp','Date Stamp','Date Wala Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+// KEY CHAINS
+['key','Acrylic Key Chain','Acrylic Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+['key','Metal Key Chain','Metal Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+['key','Photo Key Chain','Photo Wala Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
+// T-SHIRTS
+['shirt','White T-Shirt','White Print T-Shirt','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
+['shirt','Black T-Shirt','Black Print T-Shirt','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
+['shirt','Color T-Shirt','Color T-Shirt Print','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
+['shirt','Polo T-Shirt','Polo Shirt Print','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
+// BANNERS
+['banner','Flex Banner','Flex Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['banner','Panaflex Banner','Panaflex Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['banner','Standee Banner','Standee Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['banner','Vinyl Banner','Vinyl Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+// PRINTING
+['print','Color Printing','Color Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['print','Black & White Printing','B/W Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['print','Large Format Printing','Bara Size Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['print','DTF Printing','DTF Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+// POSTER / OTHER
+['extra','Poster','Poster Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['extra','Brochure','Brochure Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['extra','Calendar','Calendar Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
+['extra','ID Card','ID Card Print','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+];
+function show(cat){let g=document.getElementById('grid');g.innerHTML='';P.forEach(p=>{if(cat==='all'||p[0]===cat){g.innerHTML+=`<div class="box"><img src="${p[3]}"><h3>${p[1]}</h3><p>${p[2]}</p><a class="btn" href="https://wa.me/923361465340?text=Salam, Mujhe ${encodeURIComponent(p[1])} chahiye">WhatsApp Pe Order</a></div>`}})}
+function filterCat(c,btn){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');show(c)}
+show('all');
+</script></body></html>
