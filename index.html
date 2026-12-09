@@ -1,109 +1,102 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RAVI PRINTER ISB - All Products</title>
+<title>RAVI PRINTER ISB - Premium Printing</title>
 <style>
-body{font-family:Arial;margin:0;background:#f5f5f5;text-align:center}
-.top{background:#0b3d91;color:white;padding:25px}
-.top h1{margin:5px}
-.banner{width:100%;max-width:700px;border-radius:12px;margin:10px}
-.cats{padding:10px}
-.cats button{padding:10px 14px;margin:4px;border:none;border-radius:20px;background:#0b3d91;color:white;font-weight:bold;cursor:pointer}
-.cats button.active{background:#ff6600}
-.grid{display:flex;flex-wrap:wrap;justify-content:center}
-.box{background:white;width:160px;margin:8px;border-radius:12px;padding:10px;box-shadow:0 2px 8px #ddd}
-.box img{width:100%;height:110px;object-fit:cover;border-radius:10px}
-.box h3{font-size:15px;margin:8px 0 4px}
-.box p{font-size:12px;color:#666;margin:0}
-.btn{display:block;background:#25D366;color:white;padding:9px;margin-top:8px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:bold}
-.back{background:#333;color:white;padding:12px;margin:15px;border-radius:10px;display:block;text-decoration:none}
+*{box-sizing:border-box}body{font-family:Arial;margin:0;background:#f5f5f5}
+.top{background:#111;color:white;padding:12px}.logo-row{display:flex;align-items:center;gap:10px}.logo-row img{width:62px;background:white;border-radius:8px;padding:2px}.logo-row h1{margin:0;font-size:20px}.logo-row h1 span{color:#ffcc00}.logo-row p{margin:0;font-size:11px;color:#aaa}
+.nav{display:flex;gap:18px;margin-top:10px;font-size:14px}.nav a{color:white;text-decoration:none}.nav b{color:#ffcc00}
+.top-btns{display:flex;gap:8px;margin-top:10px}.top-btns a{padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px;background:white;color:black}.top-btns a.yellow{background:#ffcc00;color:black}
+.hero{background:#111;color:white;text-align:center;padding:20px 12px 25px}.hero h2{margin:0;font-size:24px}.hero h2 span{color:#ffcc00}.hero p{color:#ccc;font-size:13px;margin:8px 0 15px}.hero input{width:100%;max-width:500px;padding:13px;border-radius:25px;border:none;outline:none;text-align:center;font-size:14px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px;background:white;white-space:nowrap;position:sticky;top:0;z-index:10}.cats button{padding:8px 14px;border:none;border-radius:20px;background:#eee;font-weight:bold;cursor:pointer;white-space:nowrap}.cats button.active{background:#ffcc00}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;padding:8px}
+.card{background:white;width:48%;max-width:230px;margin:4px;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px #ddd;position:relative}
+.card img{width:100%;height:140px;object-fit:cover}
+.badge{position:absolute;top:8px;left:8px;background:red;color:white;padding:3px 8px;border-radius:10px;font-size:11px;font-weight:bold}
+.card-body{padding:10px;text-align:center}.card-body h3{margin:5px 0 2px;font-size:15px}.card-body p{margin:0;font-size:12px;color:#888}.stars{color:#ffcc00;font-size:12px}.min{display:inline-block;background:#fff3cd;padding:4px 10px;border-radius:15px;font-size:12px;margin:6px 0}
+.view{display:block;background:#ffcc00;color:black;padding:10px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:14px;margin:6px 0}
+.add{font-size:13px;color:#333;text-decoration:none}
+.about{background:white;margin:12px;padding:18px;border-radius:14px;text-align:center}.about h2{color:#0b3d91}.about p{color:#555;font-size:14px;line-height:1.6}
+.contact{background:#111;color:white;padding:20px;text-align:center}.contact a{display:block;background:#25D366;color:white;padding:14px;margin:10px;border-radius:10px;text-decoration:none;font-weight:bold}
+.footer{background:#000;color:#aaa;padding:12px;text-align:center;font-size:12px}
 </style></head><body>
-<div class="top"><h1>RAVI PRINTER ISB</h1><p>Premium Printing - All Products | Islamabad</p><p>📞 0336-1465340</p></div>
-<img class="banner" src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=800">
-<div class="cats">
-<button onclick="filterCat('all',this)" class="active">All Products</button>
-<button onclick="filterCat('mug',this)">Mugs</button>
-<button onclick="filterCat('card',this)">Business Cards</button>
-<button onclick="filterCat('wedding',this)">Wedding Cards</button>
-<button onclick="filterCat('letter',this)">Letterheads</button>
-<button onclick="filterCat('bill',this)">Bill Books</button>
-<button onclick="filterCat('flyer',this)">Flyers</button>
-<button onclick="filterCat('envelope',this)">Envelopes</button>
-<button onclick="filterCat('stamp',this)">Stamps</button>
-<button onclick="filterCat('key',this)">Key Chains</button>
-<button onclick="filterCat('shirt',this)">T-Shirts</button>
-<button onclick="filterCat('banner',this)">Banners</button>
-<button onclick="filterCat('print',this)">Printing</button>
-<button onclick="filterCat('extra',this)">Poster / Other</button>
-</div>
+<div class="top"><div class="logo-row"><img src="https://via.placeholder.com/100x60?text=RAVI"><div><h1>RAVI <span>PRINTER</span> ISB</h1><p>PREMIUM PRINTING • SINCE 2010</p></div></div>
+<div class="nav"><a href="#"><b>Home</b></a><a href="#grid">Products</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="top-btns"><a href="#">🛒 Cart <span id="cartCount">0</span></a><a class="yellow" href="https://wa.me/923361465340">WhatsApp</a></div></div>
+<div class="hero"><h2>Our <span>All Products</span></h2><p>Har Product Ki Apni Asli Photo - Price Ke Liye WhatsApp Karein</p><input id="search" placeholder="Search products..." oninput="doSearch(this.value)"></div>
+<div class="cats" id="cats"></div>
 <div class="grid" id="grid"></div>
-<a class="back" href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">WhatsApp Pe Order Karein - 0336-1465340</a>
+<div class="about" id="about"><h2>About RAVI PRINTER ISB</h2><p>Hum Islamabad me 2010 se Premium Printing kar rahe hain. Business Cards, Wedding Cards, Mugs, Banners, Stamps, T-Shirts - sab kuch ek jagah, best quality aur fast delivery ke sath. Apni photo, apna design, apni marzi - hum print kar denge.</p><p>📍 Islamabad | 📞 0336-1465340 | 🕐 Subah 9 - Raat 10</p></div>
+<div class="contact" id="contact"><h2>Contact Us</h2><p>Order ke liye WhatsApp karein, hum foran jawab denge.</p><a href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">WhatsApp Pe Order Karein - 0336-1465340</a><a style="background:#0b3d91" href="tel:03361465340">📞 Call Karein</a></div>
+<div class="footer">© RAVI PRINTER ISB - All Rights Reserved | Price Ke Liye WhatsApp Karein</div>
 <script>
+let cart=0;
+const CATS=[['all','All'],['mug','Mugs'],['card','Business Cards'],['wedding','Wedding Cards'],['letter','Letterheads'],['bill','Bill Books'],['flyer','Flyers'],['envelope','Envelopes'],['stamp','Stamps'],['key','Key Chains'],['shirt','T-Shirts'],['banner','Banners'],['print','Printing'],['extra','Poster / Other']];
 const P=[
-// MUGS - Yahan jitni marzi add kar do, koi limit nahi
-['mug','White Mug','Photo Wala Classic Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
-['mug','Magic Mug','Garam Hone Pe Photo Aayegi','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=400'],
-['mug','Patch Mug','White Patch Mug','https://images.unsplash.com/photo-1572119865084-43c285814d63?w=400'],
-['mug','Gold Mug','Golden Premium Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
-['mug','Silver Mug','Silver Premium Mug','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400'],
-['mug','Color Mug','Red Blue Pink Yellow Green etc','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=400'],
-// BUSINESS CARDS
-['card','Standard Card','400 GSM Business Card','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-['card','Premium Matte Card','Soft Touch Matte','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-['card','Glossy Card','Shine Wala Card','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-['card','Spot UV Card','Premium Spot UV','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-// WEDDING CARDS
-['wedding','Single Page Card','Wedding Single Page','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
-['wedding','Double Page Card','Wedding Double Page','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
-['wedding','Golden Card','Golden Wedding Card','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
-['wedding','Premium Card','Premium Wedding Card','https://images.unsplash.com/photo-1519741497674-611481863552?w=400'],
-// LETTERHEADS
-['letter','Single Color Letterhead','1 Color Letterhead','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['letter','Full Color Letterhead','Full Color Letterhead','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['letter','Premium Letterhead','100 GSM Premium','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-// BILL BOOKS
-['bill','Single Bill Book','Single Copy Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
-['bill','2 Copy Bill Book','Duplicate Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
-['bill','3 Copy Bill Book','Triplicate Bill Book','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400'],
-// FLYERS
-['flyer','A5 Flyer','A5 Size Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['flyer','A4 Flyer','A4 Size Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['flyer','Single Side Flyer','1 Side Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['flyer','Double Side Flyer','2 Side Flyer','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-// ENVELOPES
-['envelope','Simple Envelope','Simple Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['envelope','Window Envelope','Window Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['envelope','Premium Envelope','Premium Envelope','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-// STAMPS
-['stamp','Round Stamp','Gol Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['stamp','Rectangle Stamp','Chokor Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['stamp','Self Ink Stamp','Self Ink Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-['stamp','Date Stamp','Date Wala Stamp','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
-// KEY CHAINS
-['key','Acrylic Key Chain','Acrylic Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-['key','Metal Key Chain','Metal Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-['key','Photo Key Chain','Photo Wala Key Chain','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=400'],
-// T-SHIRTS
-['shirt','White T-Shirt','White Print T-Shirt','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
-['shirt','Black T-Shirt','Black Print T-Shirt','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
-['shirt','Color T-Shirt','Color T-Shirt Print','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
-['shirt','Polo T-Shirt','Polo Shirt Print','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400'],
-// BANNERS
-['banner','Flex Banner','Flex Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['banner','Panaflex Banner','Panaflex Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['banner','Standee Banner','Standee Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['banner','Vinyl Banner','Vinyl Banner','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-// PRINTING
-['print','Color Printing','Color Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['print','Black & White Printing','B/W Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['print','Large Format Printing','Bara Size Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['print','DTF Printing','DTF Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-// POSTER / OTHER
-['extra','Poster','Poster Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['extra','Brochure','Brochure Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['extra','Calendar','Calendar Print','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=400'],
-['extra','ID Card','ID Card Print','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400'],
+['mug','White Mug','Photo Wala Classic Mug','4.9','Min Qty: 1','BEST','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500'],
+['mug','Magic Mug','Garam Hone Pe Photo Aayegi','4.9','Min Qty: 1','HOT','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=500'],
+['mug','Patch Mug','White Patch Mug','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1572119865084-43c285814d63?w=500'],
+['mug','Gold Mug','Golden Premium Mug','4.9','Min Qty: 1','BEST','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500'],
+['mug','Silver Mug','Silver Premium Mug','4.9','Min Qty: 1','NEW','https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500'],
+['mug','Color Mug','Red Blue Pink Yellow Green Orange Purple Navy','4.8','Min Qty: 1','HOT','https://images.unsplash.com/photo-1517142089942-ba376ce32a2e?w=500'],
+['card','Business Cards','UV, Foil, Embossed - 7 Types','4.9','Min Qty: 50','BEST','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['card','Standard Card','400 GSM Standard Card','4.9','Min Qty: 50','NEW','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['card','Premium Matte Card','Soft Touch Matte Card','4.9','Min Qty: 50','HOT','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['card','Glossy Card','Shine Wala Glossy Card','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['card','Spot UV Card','Premium Spot UV Card','4.9','Min Qty: 50','BEST','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['wedding','Wedding Cards','Single, Double, Golden, Premium','4.9','Min Qty: 50','BEST','https://images.unsplash.com/photo-1519741497674-611481863552?w=500'],
+['wedding','Single Page Wedding Card','Single Page Wedding Card','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1519741497674-611481863552?w=500'],
+['wedding','Double Page Wedding Card','Double Page Wedding Card','4.9','Min Qty: 50','HOT','https://images.unsplash.com/photo-1519741497674-611481863552?w=500'],
+['wedding','Golden Wedding Card','Golden Wedding Card','4.9','Min Qty: 50','BEST','https://images.unsplash.com/photo-1519741497674-611481863552?w=500'],
+['letter','Letterheads','Single, Full Color, Premium','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['letter','Single Color Letterhead','1 Color Letterhead','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['letter','Full Color Letterhead','Full Color Letterhead','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['letter','Premium Letterhead','100 GSM Premium Letterhead','4.9','Min Qty: 100','BEST','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['bill','Bill Books','Single, 2 Copy, 3 Copy','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500'],
+['bill','Single Bill Book','Single Copy Bill Book','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500'],
+['bill','2 Copy Bill Book','Duplicate Bill Book','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500'],
+['bill','3 Copy Bill Book','Triplicate Bill Book','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500'],
+['flyer','Flyers / Pamphlets','A5 / A4 - Gloss / Matte','4.8','Min Qty: 100','HOT','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['flyer','A5 Flyer','A5 Size Flyer','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['flyer','A4 Flyer','A4 Size Flyer','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['flyer','Single Side Flyer','Single Side Flyer','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['flyer','Double Side Flyer','Double Side Flyer','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['envelope','Envelopes','Simple, Window, Premium','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['envelope','Simple Envelope','Simple Envelope','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['envelope','Window Envelope','Window Envelope','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['envelope','Premium Envelope','Premium Envelope','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['stamp','Stamps','Round, Rectangle, Self Ink, Date','4.9','Min Qty: 1','HOT','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['stamp','Round Stamp','Gol Stamp','4.9','Min Qty: 1','HOT','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['stamp','Rectangle Stamp','Chokor Stamp','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['stamp','Self Ink Stamp','Self Ink Stamp','4.9','Min Qty: 1','BEST','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['stamp','Date Stamp','Date Wala Stamp','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
+['key','Key Chains','Acrylic, Metal, Photo','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['key','Acrylic Key Chain','Acrylic Key Chain','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['key','Metal Key Chain','Metal Key Chain','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['key','Photo Key Chain','Photo Wala Key Chain','4.9','Min Qty: 10','HOT','https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=500'],
+['shirt','T-Shirts','White, Black, Color, Polo','4.9','Min Qty: 10','HOT','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500'],
+['shirt','White T-Shirt','White Print T-Shirt','4.9','Min Qty: 10','BEST','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500'],
+['shirt','Black T-Shirt','Black Print T-Shirt','4.9','Min Qty: 10','HOT','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500'],
+['shirt','Color T-Shirt','Color T-Shirt Print','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500'],
+['shirt','Polo T-Shirt','Polo Shirt Print','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500'],
+['banner','Banners','Flex, Panaflex, Standee, Vinyl','4.8','Min Qty: 1','BEST','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['banner','Flex Banner','Flex Banner','4.8','Min Qty: 1','BEST','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['banner','Panaflex Banner','Panaflex Banner','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['banner','Standee Banner','Standee Banner','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['banner','Vinyl Banner','Vinyl Banner','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['print','Printing','Color, B/W, Large Format, DTF','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['print','Color Printing','Color Printing','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['print','Black & White Printing','B/W Printing','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['print','Large Format Printing','Bara Size Printing','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['print','DTF Printing','DTF Printing','4.9','Min Qty: 1','HOT','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['extra','Poster','Poster Print','4.8','Min Qty: 1','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['extra','Brochure','Brochure Print','4.8','Min Qty: 100','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['extra','Calendar','Calendar Print','4.8','Min Qty: 50','NEW','https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=500'],
+['extra','ID Card','ID Card Print','4.8','Min Qty: 10','NEW','https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=500'],
 ];
-function show(cat){let g=document.getElementById('grid');g.innerHTML='';P.forEach(p=>{if(cat==='all'||p[0]===cat){g.innerHTML+=`<div class="box"><img src="${p[3]}"><h3>${p[1]}</h3><p>${p[2]}</p><a class="btn" href="https://wa.me/923361465340?text=Salam, Mujhe ${encodeURIComponent(p[1])} chahiye">WhatsApp Pe Order</a></div>`}})}
-function filterCat(c,btn){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');show(c)}
-show('all');
+let cur='all', q='';
+function renderCats(){document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="${c[0]===cur?'active':''}" onclick="setCat('${c[0]}')">${c[1]}</button>`).join('')}
+function setCat(c){cur=c;renderCats();show()}
+function doSearch(v){q=v.toLowerCase();show()}
+function show(){let g=document.getElementById('grid');g.innerHTML='';P.forEach(p=>{if((cur==='all'||p[0]===cur)&&(p[1].toLowerCase().includes(q)||p[2].toLowerCase().includes(q))){g.innerHTML+=`<div class="card"><span class="badge">${p[5]}</span><img src="${p[6]}"><div class="card-body"><h3>${p[1]} ⭐</h3><p>${p[2]}</p><div class="stars">⭐⭐⭐⭐⭐ (${p[3]})</div><span class="min">${p[4]}</span><a class="view" href="https://wa.me/923361465340?text=Salam, Mujhe ${encodeURIComponent(p[1])} chahiye">View Types →</a><a class="add" href="#" onclick="cart++;document.getElementById('cartCount').innerText=cart;return false">+ Add To Cart</a></div></div>`}})}
+renderCats();show();
 </script></body></html>
