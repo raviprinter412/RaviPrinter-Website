@@ -8,11 +8,10 @@ body{background:#f8f8f8}
 .banner div{display:inline-block;animation:move 40s linear infinite;font-weight:bold;font-size:14px;vertical-align:middle}
 .banner img{height:28px;width:28px;object-fit:cover;border-radius:50%;vertical-align:middle;margin:0 4px 0 8px;border:1.5px solid #111;background:#fff}
 @keyframes move{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
-header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:50}
 .logo{display:flex;gap:10px;align-items:center}.logo img{height:48px;background:#fff;border-radius:8px;border:2px solid #ffcc00;padding:2px}.logo h1{font-size:20px}.logo h1 span{color:#ffcc00}.logo small{font-size:11px;color:#aaa}
-nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;padding:6px 10px;border-radius:20px}nav a.on{background:#ffcc00;color:#111}
 .wa{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}.cart{background:#fff;border:none;padding:8px 14px;border-radius:20px;font-weight:bold}
-/* HERO BANNER */
 .hero{background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('FlexBanner.png');background-size:cover;background-position:center;color:#fff;text-align:center;padding:45px 15px 38px}
 .hero h1{font-size:32px;line-height:1.2}.hero h1 span{color:#ffcc00}
 .hero p{color:#ddd;font-size:15px;margin:10px auto;max-width:600px;line-height:1.5}
@@ -31,28 +30,75 @@ nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-weight:600;
 .card button{border:none;padding:9px;border-radius:20px;margin-top:8px;width:88%;font-size:13px}.view{background:#ffcc00;font-weight:bold}.add{background:#fff;border:1.5px solid #111!important}.add.ok{background:#25D366!important;color:#fff;border-color:#25D366!important}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.card img{height:180px}}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:0 10px 20px}.card img{height:150px}.card h3{font-size:14px}}
+.page{display:none}.page.show{display:block}
+.about-wrap{max-width:800px;margin:20px auto;background:#fff;padding:25px;border-radius:16px;text-align:center}
+.about-wrap h2{font-size:26px}.about-wrap h2 span{color:#ffcc00}
+.about-box{background:#f8f8f8;padding:15px;border-radius:12px;margin:12px 0;text-align:left;line-height:1.7;color:#444;font-size:14px}
+.contact-wrap{max-width:600px;margin:20px auto;background:#111;color:#fff;padding:25px;border-radius:16px;text-align:center}
+.contact-wrap a{display:block;background:#25D366;color:#fff;padding:14px;margin:12px 0;border-radius:10px;text-decoration:none;font-weight:bold}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99;justify-content:center;align-items:center;padding:15px}.modal.open{display:flex}.box{background:#fff;width:100%;max-width:460px;border-radius:20px;padding:20px;text-align:center}.box img{width:100%;height:220px;object-fit:cover;border-radius:12px}.obtn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;margin-top:10px}.cbtn{background:#eee;border:none;width:100%;padding:10px;border-radius:20px;margin-top:8px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;border-radius:25px;display:none;z-index:100}.toast.show{display:block}
 footer{background:#0f0f0f;color:#fff;text-align:center;padding:20px}
 </style></head><body>
 <div class="banner"><div>
 <img src="BusinessCards.png"> Business Cards ★ <img src="Flyers.png"> Flyers ★ <img src="Brochures.png"> Brochures ★ <img src="Letterheads.png"> Letterheads ★ <img src="Envelopes.png"> Envelopes ★ <img src="RubberStamp.png"> Rubber Stamp ★ <img src="FlexBanner.png"> Flex Banner ★ <img src="Stickers.png"> Stickers ★ <img src="ProductBoxes.png"> Product Boxes ★ <img src="Posters.png"> Posters ★ <img src="BillBooks.png"> Bill Books ★ <img src="Mugs.png"> Mugs ★ <img src="T-Shirt.png"> T-Shirt ★ <img src="Caps.png"> Caps ★ <img src="Hoodies.png"> Hoodies ★ <img src="IDCards.png"> ID Cards ★ <img src="Certificates.png"> Certificates ★ <img src="WeddingCards.png"> Wedding Cards ★ <img src="ShadiCards.png"> Shadi Cards ★ <img src="MenuCards.png"> Menu Cards ★ <img src="Calendars.png"> Calendars ★ <img src="Diaries.png"> Diaries ★ <img src="ShoppingBags.png"> Shopping Bags ★ <img src="PizzaBoxes.png"> Pizza Boxes ★ <img src="CakeBoxes.png"> Cake Boxes ★ <img src="Standee.png"> Standee ★ <img src="VinylBanner.png"> Vinyl Banner ★ <img src="AcrylicBoard.png"> Acrylic Board ★ <img src="Keychains.png"> Keychains ★ <img src="Badges.png"> Badges ★ <img src="Lanyards.png"> Lanyards ★ <img src="Flags.png"> Flags ★ <img src="PhotoFrames.png"> Photo Frames ★ <img src="CanvasPrint.png"> Canvas Print ★ <img src="AlbumPrinting.png"> Album Printing ★ <img src="InvitationCards.png"> Invitation Cards ★ <img src="ThankYouCards.png"> Thank You Cards ★ <img src="ReceiptBooks.png"> Receipt Books ★ <img src="FileFolders.png"> File Folders ★ <img src="Notepads.png"> Notepads ★ <img src="BookPrinting.png"> Book Printing ★ <img src="PanaflexBoard.png"> Panaflex Board ★ <img src="CarStickers.png"> Car Stickers ★ <img src="RollingShutter.png"> Rolling Shutter ★ <img src="TentCards.png"> Tent Cards ★ <img src="KraftBags.png"> Kraft Bags ★ <img src="OneWayVision.png"> One Way Vision ★ <img src="LEDBoard.png"> LED Board ★ <img src="Bunting.png"> Bunting ★ <img src="PremiumCards.png"> Premium Cards ★ <img src="Pens.png"> IM Parker Pen ★ <img src="VacuumBottle.jpg"> Vacuum Bottle ★ <img src="TravelMug.jpg"> Travel Mug ★ <img src="FlaskBottle.jpg"> Flask Bottle ★ <img src="BigTumbler.jpg"> Big Tumbler ★ <img src="LeatherDiary.jpg"> Leather Diary ★ <img src="Tumbler40.jpg"> 40oz Tumbler ★ <img src="GlassBottle.jpg"> Glass Bottle ★ <img src="CoffeeMug.jpg"> Coffee Mug ★ <img src="GiftSet.jpg"> Gift Set ★ <img src="RoundKeychain.jpg"> Round Keychain ★ <img src="TripleCapBottle.jpg"> 3-in-1 Bottle ★ <img src="StylusPen.jpg"> Stylus Pen ★ <img src="BlackVacuumBottle.jpg"> Black Bottle ★ <img src="PortfolioFolder.jpg"> Portfolio Folder ★ <img src="BambooTumbler.jpg"> Bamboo Tumbler ★ <img src="SportBottle.jpg"> Sport Bottle ★ <img src="PhoneHolderDiary.jpg"> Phone Diary ★ <img src="ColorPen.jpg"> Color Pen ★ <img src="CeramicMug.jpg"> Ceramic Mug ★ <img src="PremiumDiary.jpg"> Premium Diary ★ <img src="RectangleKeychain.jpg"> Rectangle Keychain ★ <img src="RingDiary.jpg"> Ring Diary ★ <img src="MultiCable.jpg"> Multi Cable ★ <img src="GripTravelMug.jpg"> Grip Mug ★ <img src="BluePen.jpg"> Blue Pen ★ <img src="BlackPen.jpg"> Black Pen ★ <img src="CardHolder.jpg"> Card Holder ★ <img src="SublimationMug.jpg"> Sublimation Mug ★ <img src="MetalPen.jpg"> Metal Pen ★ <img src="GoldKeychain.jpg"> Gold Keychain ★ <img src="BlackTshirt.jpg"> Black T-Shirt ★ <img src="MetalKeychain.jpg"> Metal Keychain ★ <img src="LeatherKeychain.jpg"> Leather Keychain ★ <img src="SpinnerKeychain.jpg"> Spinner Keychain ★ <img src="ClassicKeychain.jpg"> Classic Keychain ★ <img src="ExecutivePen.jpg"> Executive Pen ★
 </div></div>
-<header><div class="logo"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div><nav><a href="#">Home</a><a href="#grid">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav><div><button class="cart" onclick="openCart()">🛒 Cart <span id="cartCount">0</span></button> <a class="wa" href="https://wa.me/923361465340">WhatsApp</a></div></header>
+<header><div class="logo"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div><nav><a id="nav-home" class="on" onclick="showPage('home')">Home</a><a id="nav-products" onclick="showPage('products')">Products</a><a id="nav-about" onclick="showPage('about')">About</a><a id="nav-contact" onclick="showPage('contact')">Contact</a></nav><div><button class="cart" onclick="openCart()">🛒 Cart <span id="cartCount">0</span></button> <a class="wa" href="https://wa.me/923361465340">WhatsApp</a></div></header>
 
+<!-- HOME PAGE -->
+<div id="page-home" class="page show">
 <div class="hero">
 <h1>Islamabad Ki No.1 <span>Printing Service</span><br>Business Cards • Mugs • Banners • Gift Items</h1>
 <p>87+ Premium Products - Apni Photo, Apna Naam, Apna Design - Same Day Delivery in Islamabad. Price ke liye WhatsApp karein.</p>
 <div class="hero-btns">
 <a class="hero-wa" href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">📱 WhatsApp Pe Order Karein</a>
-<a class="hero-view" href="#grid">🛍️ Products Dekhein ↓</a>
+<a class="hero-view" onclick="showPage('products')">🛍️ Products Dekhein ↓</a>
 </div>
 <div class="hero-tags"><span>⭐ 4.9 Rating</span><span>✅ 5000+ Happy Customers</span><span>🚚 Fast Delivery</span><span>🕐 Subah 9 - Raat 10</span></div>
 </div>
-
 <div class="title"><h2>Our <span>All Products - 87</span></h2><p>Har Product Ki Apni Asli Photo - Price Ke Liye WhatsApp Karein</p><input id="searchInput" placeholder="Search products..." onkeyup="render()"></div>
 <div class="cats" id="cats"></div><div class="grid" id="productGrid"></div>
-<div id="about" style="background:#fff;margin:12px;padding:18px;border-radius:14px;text-align:center"><h2>About RAVI PRINTER ISB</h2><p style="color:#555;font-size:14px;margin-top:8px">Hum Islamabad me 2010 se Premium Printing kar rahe hain. Business Cards, Wedding Cards, Mugs, Banners, Stamps, T-Shirts - sab kuch ek jagah.</p><p style="margin-top:8px">📍 Islamabad | 📞 0336-1465340 | 🕐 Subah 9 - Raat 10</p></div>
-<div id="contact" style="background:#111;color:#fff;padding:20px;text-align:center"><h2>Contact Us</h2><a style="display:block;background:#25D366;color:#fff;padding:14px;margin:10px;border-radius:10px;text-decoration:none;font-weight:bold" href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">WhatsApp Pe Order Karein - 0336-1465340</a></div>
+</div>
+
+<!-- PRODUCTS PAGE - Sirf Products -->
+<div id="page-products" class="page">
+<div class="title"><h2>Our <span>All Products - 87</span></h2><p>Har Product Ki Apni Asli Photo - Price Ke Liye WhatsApp Karein</p><input id="searchInput2" placeholder="Search products..." onkeyup="render2()"></div>
+<div class="cats" id="cats2"></div><div class="grid" id="productGrid2"></div>
+</div>
+
+<!-- ABOUT PAGE - Alag -->
+<div id="page-about" class="page">
+<div class="about-wrap">
+<h2>About <span>RAVI PRINTER ISB</span></h2>
+<p style="color:#777;margin-top:6px">Premium Printing • Since 2010 • Islamabad</p>
+<div class="about-box">
+<b>Hum Kaun Hain?</b><br>
+Hum Islamabad me 2010 se Premium Printing kar rahe hain. Business Cards, Wedding Cards, Mugs, Banners, Stamps, T-Shirts, Diaries, Bottles, Pens, Keychains - sab kuch ek jagah.<br><br>
+<b>Hum Kya Karte Hain?</b><br>
+✅ Custom Printing - Apna Naam / Photo / Logo<br>
+✅ Premium Quality - Best Paper, Best Print<br>
+✅ Fast Delivery - Islamabad me Same Day<br>
+✅ Wholesale Rates - Bulk Order pe Special Discount<br><br>
+<b>Humari Timing:</b><br>
+📍 Islamabad<br>
+📞 0336-1465340<br>
+🕐 Subah 9 - Raat 10 (7 Days Open)
+</div>
+<a href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai" style="display:inline-block;background:#25D366;color:#fff;padding:13px 25px;border-radius:25px;text-decoration:none;font-weight:bold">WhatsApp Pe Baat Karein</a>
+</div>
+</div>
+
+<!-- CONTACT PAGE - Alag -->
+<div id="page-contact" class="page">
+<div class="contact-wrap">
+<h2>Contact Us</h2>
+<p style="color:#ccc;margin:10px 0">Koi bhi order ya sawal ho - WhatsApp karein, foran reply milega.</p>
+<a href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">📱 WhatsApp Pe Order Karein - 0336-1465340</a>
+<p>📍 Islamabad</p>
+<p>🕐 Subah 9 - Raat 10</p>
+<p>📞 0336-1465340</p>
+</div>
+</div>
+
 <div class="modal" id="pModal"><div class="box"><img id="mImg"><h2 id="mTitle" style="margin:10px 0"></h2><p id="mDesc" style="color:#666"></p><button class="obtn" onclick="orderNow()">Order Now via WhatsApp</button><button class="cbtn" onclick="closeModal()">Close</button></div></div>
 <div class="modal" id="cModal"><div class="box"><h2>🛒 Your Cart</h2><div id="cartItems" style="text-align:left;margin:15px 0"></div><button class="obtn" onclick="orderCart()">Order All via WhatsApp</button><button class="cbtn" onclick="closeCart()">Close</button></div></div>
 <div class="toast" id="toast"></div>
@@ -148,9 +194,18 @@ const P=[
 ['mug','Classic Metal Keychain - Black & Silver','Classic Metal Keychain - Black & Silver','4.9','Min Qty: 20','NEW','ClassicKeychain.jpg'],
 ['office','Executive Pen - Black / Gold / White','Executive Pen - Black / Gold / White','4.9','Min Qty: 10','NEW','ExecutivePen.jpg'],
 ];
+function showPage(p){
+document.querySelectorAll('.page').forEach(e=>e.classList.remove('show'));
+document.getElementById('page-'+p).classList.add('show');
+document.querySelectorAll('nav a').forEach(e=>e.classList.remove('on'));
+document.getElementById('nav-'+p).classList.add('on');
+window.scrollTo({top:0,behavior:'smooth'});
+if(p==='products'){render2();}
+}
 function renderCats(){document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="${c[0]===cur?'on':''}" onclick="setCat('${c[0]}')">${c[1]}</button>`).join('')}
-function setCat(c){cur=c;renderCats();render()}
+function setCat(c){cur=c;renderCats();render();render2()}
 function render(){let q=document.getElementById('searchInput').value.toLowerCase();let g=document.getElementById('productGrid');g.innerHTML='';P.forEach(p=>{if((cur==='all'||p[0]===cur)&&(p[1].toLowerCase().includes(q))){g.innerHTML+=`<div class="card"><span class="badge">${p[5]}</span><img src="${p[6]}" onclick="openP('${p[1]}','${p[6]}','${p[2]}')"><h3>${p[1]} ⭐</h3><p>${p[2]}</p><div class="stars">⭐⭐⭐⭐⭐ (${p[3]})</div><span class="min">${p[4]}</span><br><button class="view" onclick="openP('${p[1]}','${p[6]}','${p[2]}')">View Types →</button><button class="add" onclick="addC(this,'${p[1]}')">+ Add To Cart</button></div>`}})}
+function render2(){let q=document.getElementById('searchInput2')?document.getElementById('searchInput2').value.toLowerCase():'';let g=document.getElementById('productGrid2');if(!g)return;document.getElementById('cats2').innerHTML=CATS.map(c=>`<button class="${c[0]===cur?'on':''}" onclick="setCat('${c[0]}')">${c[1]}</button>`).join('');g.innerHTML='';P.forEach(p=>{if((cur==='all'||p[0]===cur)&&(p[1].toLowerCase().includes(q))){g.innerHTML+=`<div class="card"><span class="badge">${p[5]}</span><img src="${p[6]}" onclick="openP('${p[1]}','${p[6]}','${p[2]}')"><h3>${p[1]} ⭐</h3><p>${p[2]}</p><div class="stars">⭐⭐⭐⭐⭐ (${p[3]})</div><span class="min">${p[4]}</span><br><button class="view" onclick="openP('${p[1]}','${p[6]}','${p[2]}')">View Types →</button><button class="add" onclick="addC(this,'${p[1]}')">+ Add To Cart</button></div>`}})}
 function openP(n,i,d){cp=n;document.getElementById('pModal').classList.add('open');document.getElementById('mTitle').innerText=n;document.getElementById('mImg').src=i;document.getElementById('mDesc').innerText=d}
 function closeModal(){document.getElementById('pModal').classList.remove('open')}
 function orderNow(){window.open("https://wa.me/923361465340?text="+encodeURIComponent("Hello, I want "+cp),'_blank')}
@@ -158,5 +213,5 @@ function addC(b,n){if(b.classList.contains('ok'))return;cart.push(n);document.ge
 function openCart(){document.getElementById('cartItems').innerHTML=cart.length==0?"<p>Cart khaali hai</p>":cart.map((n,i)=>"<p>"+(i+1)+". "+n+" ✅</p>").join("");document.getElementById('cModal').classList.add('open')}
 function closeCart(){document.getElementById('cModal').classList.remove('open')}
 function orderCart(){if(cart.length==0){alert("Cart khaali hai");return}window.open("https://wa.me/923361465340?text="+encodeURIComponent("Hello, I want:\n"+cart.map((n,i)=>(i+1)+". "+n).join("\n")),'_blank')}
-renderCats();render();
+renderCats();render();render2();
 </script><footer><p>© 2024 RAVI PRINTER ISB. All Rights Reserved.</p></footer></body></html>
