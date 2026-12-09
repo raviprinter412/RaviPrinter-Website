@@ -4,99 +4,27 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f8f8f8}
-header{background:#0f0f0f;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;position:sticky;top:0;z-index:100}
-.logo-area{display:flex;align-items:center;gap:10px}.logo-area img{height:48px;border-radius:8px;border:2px solid #ffcc00;background:#fff;padding:2px}.logo-area h1{font-size:20px}.logo-area h1 span{color:#ffcc00}.logo-area small{font-size:11px;color:#aaa}
-nav{display:flex;gap:15px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+header{background:#0f0f0f;color:#fff;padding:8px 15px;text-align:center;position:sticky;top:0;z-index:100}
+.top-banner{background:#ffcc00;padding:6px 0;overflow:hidden;white-space:nowrap}.top-banner span{font-size:14px;font-weight:bold;margin:0 20px;animation:marquee 50s linear infinite}@keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.logo-area{display:flex;align-items:center;gap:10px;padding:12px 15px}.logo-area img{height:48px;border-radius:8px;border:2px solid #ffcc00;background:#fff;padding:2px}.logo-area h1{font-size:20px}.logo-area h1 span{color:#ffcc00}.logo-area small{font-size:11px;color:#aaa}
+nav{display:flex;gap:15px;padding:0 15px}nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
 .wa-btn{background:#ffcc00;color:#111;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:bold;font-size:13px}
 .cart-btn{background:#fff;color:#111;border:none;padding:8px 14px;border-radius:20px;font-weight:bold}
 .title{text-align:center;padding:25px 15px;background:#111;color:#fff}.title h2{font-size:26px}.title h2 span{color:#ffcc00}.title p{color:#ccc;margin-top:6px}.title input{width:90%;max-width:500px;padding:12px;border-radius:25px;border:none;outline:none;text-align:center;margin-top:12px}
-.cats{display:flex;gap:8px;overflow-x:auto;padding:10px;background:#fff;white-space:nowrap;position:sticky;top:68px;z-index:90}.cats button{padding:8px 14px;border:none;border-radius:20px;background:#eee;font-weight:bold;cursor:pointer;white-space:nowrap}.cats button.active{background:#ffcc00}
-/* COMPUTER VIEW - BARA */
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px;background:#fff;white-space:nowrap;position:sticky;top:110px;z-index:90}.cats button{padding:8px 14px;border:none;border-radius:20px;background:#eee;font-weight:bold;cursor:pointer;white-space:nowrap}.cats button.active{background:#ffcc00}
 .grid{max-width:1450px;margin:15px auto;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;padding:0 20px 30px}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);text-align:center;padding-bottom:14px;position:relative}.card img{width:100%;height:230px;object-fit:cover;background:#eee}.badge{position:absolute;top:8px;left:8px;background:#e60000;color:#fff;padding:4px 8px;border-radius:10px;font-size:11px;font-weight:bold}.card h3{font-size:17px;margin:10px 5px 3px}.card p{font-size:13px;color:#888}.stars{color:#ffaa00;font-size:13px;margin:4px 0}.minqty{font-size:12px;background:#fff3cd;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:5px}.card button{border:none;padding:10px 12px;border-radius:20px;cursor:pointer;margin-top:8px;width:88%;font-size:14px}.view{background:#ffcc00;color:#111;font-weight:bold}.add-cart{background:#fff;color:#111;border:1.5px solid #111}.add-cart.added{background:#25D366;color:#fff;border-color:#25D366}
-/* TABLET - 3 CARDS */
 @media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr);gap:14px}.card img{height:190px}}
-/* MOBILE - 2 CARDS */
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:0 10px 20px}.card img{height:150px}.card h3{font-size:14px}.card p{font-size:11px}.card button{font-size:12px;padding:8px}}
 .modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:center;padding:15px}.modal.open{display:flex}.modal-box{background:#fff;width:100%;max-width:480px;border-radius:20px;padding:20px;text-align:center}.modal-box img{width:100%;height:220px;object-fit:cover;border-radius:12px}.order-btn{background:#25D366;color:#fff;border:none;width:100%;padding:14px;border-radius:25px;font-weight:bold;font-size:16px;cursor:pointer;margin-top:10px}.close-btn{background:#eee;border:none;width:100%;padding:10px;border-radius:20px;margin-top:8px;cursor:pointer}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:12px 20px;border-radius:25px;font-size:14px;display:none;z-index:1000}.toast.show{display:block}
 footer{background:#0f0f0f;color:#fff;text-align:center;padding:25px 15px}footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
 </style></head><body>
-<header><div class="logo-area"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div><nav><a href="#">Home</a><a href="#grid">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav><div><button class="cart-btn" onclick="openCart()">🛒 Cart <span id="cartCount">0</span></button> <a class="wa-btn" href="https://wa.me/923361465340">WhatsApp</a></div></header>
+<header><div class="top-banner"><span>
+Business Cards | Flyers | Brochures | Letterheads | Envelopes | Rubber Stamp | Flex Banner | Stickers | Product Boxes | Posters | Bill Books | Mugs | T-Shirts | Hoodies | ID Cards | Certificates | Wedding Cards | Shadi Cards | Menu Cards | Calendars | Diaries | Shopping Bags | Pizza Boxes | Cake Boxes | Standee | Vinyl Banner | Acrylic Sign Board | Keychains | Badges | Lanyards | Flags | Photo Frames | Canvas Print | Album Printing | Invitation Cards | Thank You Cards | Receipt Books | File Folders | Notepads | Book Printing | Panaflex Board | Car Stickers | Rolling Shutter | Tent Cards | Kraft Bags | One Way Vision | LED Sign Board | Bunting | Premium Cards
+</span></div><div class="logo-area"><img src="logo.jpg"><div><h1>RAVI <span>PRINTER</span> ISB</h1><small>PREMIUM PRINTING • SINCE 2010</small></div></div><nav><a href="#">Home</a><a href="#grid">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav><div><button class="cart-btn" onclick="openCart()">🛒 Cart <span id="cartCount">0</span></button> <a class="wa-btn" href="https://wa.me/923361465340">WhatsApp</a></div></header>
 <div class="title"><h2>Our <span>All Products - 50</span></h2><p>Har Product Ki Apni Asli Photo - Price Ke Liye WhatsApp Karein</p><input type="text" id="searchInput" placeholder="Search products..." onkeyup="doSearch()"></div>
 <div class="cats" id="cats"></div>
 <div class="grid" id="productGrid"></div>
 <div id="about" style="background:#fff;margin:12px;padding:18px;border-radius:14px;text-align:center"><h2>About RAVI PRINTER ISB</h2><p style="color:#555;font-size:14px;line-height:1.6;margin-top:8px">Hum Islamabad me 2010 se Premium Printing kar rahe hain. Business Cards, Wedding Cards, Mugs, Banners, Stamps, T-Shirts - sab kuch ek jagah, best quality aur fast delivery ke sath.</p><p style="margin-top:8px">📍 Islamabad | 📞 0336-1465340 | 🕐 Subah 9 - Raat 10</p></div>
 <div id="contact" style="background:#111;color:#fff;padding:20px;text-align:center"><h2>Contact Us</h2><p style="margin:8px 0">Order ke liye WhatsApp karein.</p><a style="display:block;background:#25D366;color:#fff;padding:14px;margin:10px;border-radius:10px;text-decoration:none;font-weight:bold" href="https://wa.me/923361465340?text=Salam, Mujhe order karna hai">WhatsApp Pe Order Karein - 0336-1465340</a></div>
-<div class="modal" id="productModal"><div class="modal-box"><img id="modalImage"><h2 id="modalTitle" style="margin:10px 0"></h2><p id="modalDesc" style="color:#666;font-size:14px"></p><p style="color:#666;font-size:14px;margin-top:6px">WhatsApp pe order karein, price wahan bata di jayegi.</p><button class="order-btn" onclick="orderNow()">Order Now via WhatsApp</button><button class="close-btn" onclick="closeModal()">Close</button></div></div>
-<div class="modal" id="cartModal"><div class="modal-box"><h2>🛒 Your Cart</h2><div id="cartItems" style="text-align:left;margin:15px 0"></div><button class="order-btn" onclick="orderCart()">Order All via WhatsApp</button><button class="close-btn" onclick="closeCart()">Close</button></div></div>
-<div class="toast" id="toast"></div>
-<script>
-let cart=[];let currentProduct="Business Cards";let cur='all';
-const CATS=[['all','All'],['card','Cards'],['mug','Mugs & Shirts'],['banner','Banners & Boards'],['box','Boxes & Bags'],['wedding','Wedding'],['office','Office']];
-const P=[
-['card','Business Cards','7 Types - UV, Foil, Embossed','4.9','Min Qty: 50','BEST','BusinessCards.png'],
-['card','Flyers / Pamphlets','A5 / A4 - Gloss / Matte','4.8','Min Qty: 100','HOT','Flyers.png'],
-['card','Brochures','Tri-Fold / Bi-Fold','4.9','Min Qty: 100','NEW','Brochures.png'],
-['office','Letterheads','100gsm Premium Paper','4.8','Min Qty: 100','NEW','Letterheads.png'],
-['office','Envelopes','Custom Printed','4.7','Min Qty: 100','NEW','Envelopes.png'],
-['office','Rubber Stamp','Self Ink / Wooden','4.9','Min Qty: 1','BEST','RubberStamp.png'],
-['banner','Flex Banner','Panaflex - Any Size','4.8','Min Qty: 10 sqft','HOT','FlexBanner.png'],
-['card','Stickers / Labels','Vinyl / Paper','4.9','Min Qty: 100','NEW','Stickers.png'],
-['box','Product Boxes','Custom Packaging','4.9','Min Qty: 100','NEW','ProductBoxes.png'],
-['card','Posters','A3 / A2 - Gloss','4.8','Min Qty: 10','NEW','Posters.png'],
-['office','Bill Books','Invoice / Cash Memo','4.8','Min Qty: 5','NEW','BillBooks.png'],
-['mug','Mugs Printing','Custom Photo Mug','4.9','Min Qty: 1','NEW','Mugs.png'],
-['mug','T-Shirt Printing','Custom T-Shirt Print','4.9','Min Qty: 1','NEW','T-Shirt.png'],
-['mug','Caps Printing','Custom Cap Print','4.8','Min Qty: 1','NEW','Caps.png'],
-['mug','Hoodies','Custom Hoodie Print','4.9','Min Qty: 1','NEW','Hoodies.png'],
-['office','ID Cards','PVC ID + Lanyard','4.9','Min Qty: 10','NEW','IDCards.png'],
-['office','Certificates','Premium Certificate','4.8','Min Qty: 10','NEW','Certificates.png'],
-['wedding','Wedding Cards','Luxury Invitation','4.9','Min Qty: 50','NEW','WeddingCards.png'],
-['wedding','Shadi Cards Urdu','Urdu / English','4.9','Min Qty: 50','NEW','ShadiCards.png'],
-['card','Menu Cards','Restaurant Menu','4.8','Min Qty: 10','NEW','MenuCards.png'],
-['office','Calendars','Wall / Desk Calendar','4.8','Min Qty: 20','NEW','Calendars.png'],
-['office','Diaries','Custom Diary Print','4.8','Min Qty: 10','NEW','Diaries.png'],
-['box','Shopping Bags','Paper / Cloth Bags','4.9','Min Qty: 100','NEW','ShoppingBags.png'],
-['box','Pizza Boxes','Custom Pizza Box','4.9','Min Qty: 100','NEW','PizzaBoxes.png'],
-['box','Cake Boxes','Cake / Sweet Box','4.9','Min Qty: 100','NEW','CakeBoxes.png'],
-['banner','Standee','Rollup / X-Standee','4.9','Min Qty: 1','BEST','Standee.png'],
-['banner','Vinyl Banner','Outdoor Banner','4.8','Min Qty: 10 sqft','NEW','VinylBanner.png'],
-['banner','Acrylic Sign Board','3D Acrylic Board','4.9','Min Qty: 2 sqft','NEW','AcrylicBoard.png'],
-['mug','Keychains','Custom Keychain','4.9','Min Qty: 20','NEW','Keychains.png'],
-['mug','Badges','Button / Metal Badge','4.8','Min Qty: 20','NEW','Badges.png'],
-['mug','Lanyards','Custom Lanyard','4.8','Min Qty: 20','NEW','Lanyards.png'],
-['banner','Flags','Custom Flag Print','4.8','Min Qty: 1','NEW','Flags.png'],
-['card','Photo Frames','Custom Photo Frame','4.9','Min Qty: 1','NEW','PhotoFrames.png'],
-['card','Canvas Print','Canvas Wall Art','4.9','Min Qty: 1','NEW','CanvasPrint.png'],
-['wedding','Album Printing','Wedding Album','4.9','Min Qty: 1','NEW','AlbumPrinting.png'],
-['wedding','Invitation Cards','Birthday / Event','4.8','Min Qty: 50','NEW','InvitationCards.png'],
-['wedding','Thank You Cards','Greeting Cards','4.8','Min Qty: 50','NEW','ThankYouCards.png'],
-['office','Receipt Books','Custom Receipt Book','4.8','Min Qty: 5','NEW','ReceiptBooks.png'],
-['office','File Folders','Company Folder','4.8','Min Qty: 50','NEW','FileFolders.png'],
-['office','Notepads','Custom Notepad','4.8','Min Qty: 20','NEW','Notepads.png'],
-['office','Book Printing','Book / Magazine','4.8','Min Qty: 10','NEW','BookPrinting.png'],
-['banner','Panaflex Board','Shop Board','4.8','Min Qty: 10 sqft','NEW','PanaflexBoard.png'],
-['card','Car Stickers','Car / Bike Stickers','4.8','Min Qty: 1','NEW','CarStickers.png'],
-['banner','Rolling Shutter Print','Shutter Print','4.8','Min Qty: 1','NEW','RollingShutter.png'],
-['card','Tent Cards','Table Tent Card','4.8','Min Qty: 20','NEW','TentCards.png'],
-['box','Kraft Bags','Kraft Paper Bags','4.8','Min Qty: 100','NEW','KraftBags.png'],
-['banner','One Way Vision','Shop Glass Sticker','4.8','Min Qty: 10 sqft','NEW','OneWayVision.png'],
-['banner','LED Sign Board','LED / Neon Board','4.9','Min Qty: 2 sqft','NEW','LEDBoard.png'],
-['banner','Bunting','Event Bunting','4.8','Min Qty: 1','NEW','Bunting.png'],
-['card','Premium Cards','Gold Foil / Spot UV','4.9','Min Qty: 100','NEW','PremiumCards.png'],
-];
-function renderCats(){document.getElementById('cats').innerHTML=CATS.map(c=>`<button class="${c[0]===cur?'active':''}" onclick="setCat('${c[0]}')">${c[1]}</button>`).join('')}
-function setCat(c){cur=c;renderCats();render()}
-function doSearch(){render()}
-function render(){let q=document.getElementById('searchInput').value.toLowerCase();let g=document.getElementById('productGrid');g.innerHTML='';P.forEach(p=>{if((cur==='all'||p[0]===cur)&&(p[1].toLowerCase().includes(q)||p[2].toLowerCase().includes(q))){g.innerHTML+=`<div class="card"><span class="badge">${p[5]}</span><img src="${p[6]}" onclick="openProduct('${p[1]}','${p[6]}','${p[2]}')"><h3>${p[1]} ⭐</h3><p>${p[2]}</p><div class="stars">⭐⭐⭐⭐⭐ (${p[3]})</div><span class="minqty">${p[4]}</span><br><button class="view" onclick="openProduct('${p[1]}','${p[6]}','${p[2]}')">View Types →</button><button class="add-cart" onclick="addToCart(this,'${p[1]}')">+ Add To Cart</button></div>`}})}
-function openProduct(name,img,desc){currentProduct=name;document.getElementById('productModal').classList.add('open');document.getElementById('modalTitle').innerText=name;document.getElementById('modalImage').src=img;document.getElementById('modalDesc').innerText=desc;}
-function closeModal(){document.getElementById('productModal').classList.remove('open');}
-function orderNow(){window.open("https://wa.me/923361465340?text="+encodeURIComponent("Hello RAVI PRINTER, I want to order "+currentProduct),'_blank');}
-function addToCart(btn,name){if(btn.classList.contains('added')){showToast(name+" already in cart");return;}cart.push(name);document.getElementById('cartCount').innerText=cart.length;btn.innerText="✓ Added";btn.classList.add('added');showToast(name+" Added to Cart ✓");}
-function showToast(m){let t=document.getElementById('toast');t.innerText=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2000);}
-function openCart(){let box=document.getElementById('cartItems');box.innerHTML=cart.length==0?"<p>Cart khaali hai. Koi product Add karo.</p>":cart.map((n,i)=>"<p>"+(i+1)+". "+n+" ✅</p>").join("");document.getElementById('cartModal').classList.add('open');}
-function closeCart(){document.getElementById('cartModal').classList.remove('open');}
-function orderCart(){if(cart.length==0){alert("Cart khaali hai!");return;}window.open("https://wa.me/923361465340?text="+encodeURIComponent("Hello RAVI PRINTER, I want to order:\n"+cart.map((n,i)=>(i+1)+". "+n).join("\n")),'_blank');}
-renderCats();render();
-</script>
-<footer><p>© 2024 RAVI PRINTER ISB. All Rights Reserved.</p><p>Developed by <a href="https://wa.me/923361465340">WhatsApp Support</a></p></footer></body></html>
+<div class="modal" id="productModal"><div class="modal-box"><img id="modalImage"><h2 id="modalTitle" style="
